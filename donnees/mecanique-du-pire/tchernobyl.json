@@ -1,0 +1,937 @@
+{
+ "slug": "tchernobyl",
+ "numero": "13",
+ "titre": "Tchernobyl",
+ "sous_titre": "26 avril 1986, 1 h 23 : le réacteur n° 4 explose au moment où l’on veut l’arrêter. Un dossier en trois parties.",
+ "description": "Les sources du dossier de La mécanique du pire sur l’accident de Tchernobyl (26 avril 1986), en trois vidéos, passage par passage.",
+ "verifie": "30 nov. 2026",
+ "mise_a_jour": "30 nov. 2026",
+ "avertissement": "La raison exacte de l’appui sur l’AZ-5 à 1 h 23 min 40 s et la cause de la chute de puissance de 0 h 28 n’ont jamais été établies. Sur les responsabilités, la page rapporte, comme la vidéo, les conclusions datées des rapports (commission soviétique de 1991, INSAG-7 de l’AIEA en 1992) ; la partie 3 y revient.",
+ "image_partage": "tchernobyl-partie-1.jpg",
+ "image_entete": "tchernobyl-partie-1.jpg",
+ "image_alt": "Miniature de la partie 1 : « Arrêt d’urgence, puis l’explosion », la centrale de Tchernobyl vue de loin, la nuit, le réacteur n° 4 éventré et sa lueur orange.",
+ "titre_rapports": "Les documents de référence",
+ "parties": [
+  {
+   "id": "partie-1",
+   "numero": 1,
+   "nom": "La nuit du test",
+   "mise_en_ligne": "30 nov. 2026",
+   "youtube": "DRT3s74kFCo",
+   "miniature": "tchernobyl-partie-1.jpg",
+   "note": "partie 1 sur 3 : la partie 2 sort le jeudi 3 décembre, la partie 3 le lundi 7 décembre",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "1 h 23, l’arrêt d’urgence",
+     "items": [
+      {
+       "texte": "Le bouton d’arrêt d’urgence (AZ-5) est enfoncé à 1 h 23 min 40 s ; les témoignages divergent sur la personne qui a appuyé.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-4.9"
+        ],
+        [
+         "wnaSeq"
+        ]
+       ]
+      },
+      {
+       "texte": "Trois secondes plus tard, la puissance dépasse 530 MW thermiques ; deux explosions suivent, la seconde « deux ou trois secondes » après la première.",
+       "sources": [
+        [
+         "wnaSeq"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Deux employés de la centrale meurent dans les premières heures.",
+       "sources": [
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "28 autres personnes, dont six pompiers, meurent du syndrome d’irradiation aiguë avant la fin de juillet 1986, dans les trois mois.",
+       "sources": [
+        [
+         "wnaAcc"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:30",
+     "titre": "Le geste, et un défaut connu",
+     "items": [
+      {
+       "texte": "Pour la commission soviétique de 1991, l’accident a été déclenché par l’appui sur l’AZ-5, sur un réacteur à faible puissance dont trop de barres avaient été retirées.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-4.9 et § 1-4.6.3"
+        ]
+       ]
+      },
+      {
+       "texte": "INSAG-7, plus prudent, voit dans la descente des barres « probably a decisive contributory factor ».",
+       "sources": [
+        [
+         "insag7",
+         "§ 6 (4)"
+        ]
+       ]
+      },
+      {
+       "texte": "Le défaut des barres est observé en novembre-décembre 1983, au démarrage d’Ignalina 1 (un RBMK-1500) et de Tchernobyl 4, près de deux ans et demi avant l’accident ; il n’est pas corrigé.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-3.8 ; § 4.1 et § 6 (4)"
+        ]
+       ]
+      },
+      {
+       "texte": "L’information est envoyée aux centrales (lettre du bureau d’études, le NIKIET, du 2 février 1984), mais le danger n’est pas expliqué au personnel : « no explanations were given to the personnel ».",
+       "sources": [
+        [
+         "insag7",
+         "§ 4.1 ; annexe I, § 1-4.8 et § 1-3.13"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:56",
+     "titre": "La veille, l’essai repoussé",
+     "items": [
+      {
+       "texte": "Le 25 avril à 14 h, le réacteur tourne à 1 600 MW thermiques, la mi-puissance ; il doit encore descendre vers les 700 à 1 000 MW prévus pour l’essai.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, tableau I-I"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Le refroidissement de secours est déconnecté, comme le prévoit le programme de l’essai ; le gestionnaire du réseau de Kyiv demande alors d’attendre : la puissance est nécessaire pour la pointe du soir.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I"
+        ],
+        [
+         "wnaSeq"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "La baisse de puissance reprend à 23 h 10, neuf heures plus tard. L’essai, prévu à 14 h 15 avec l’équipe de jour, sera mené par l’équipe de nuit.",
+       "sources": [
+        [
+         "wnaSeq"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:30",
+     "titre": "Les trois parties",
+     "items": [
+      {
+       "texte": "L’évacuation de Pripiat commence l’après-midi du 27 avril, « almost exactly 36 hours » après l’explosion : c’est le sujet de la partie 2.",
+       "sources": [
+        [
+         "wilson36"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:56",
+     "titre": "La centrale",
+     "items": [
+      {
+       "texte": "Environ 110 km au nord de Kyiv selon la WNA ; quatre réacteurs RBMK-1000.",
+       "sources": [
+        [
+         "wnaAcc"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "La centrale porte le nom de la ville de Tchernobyl, à une quinzaine de kilomètres ; Pripiat, à environ 3 km, compte 49 000 habitants.",
+       "sources": [
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Le réacteur n° 4 démarre en novembre-décembre 1983.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Images d’archives (2:05 et 2:15) : la centrale en hiver 1986, avant l’accident, puis Pripiat avant l’accident ; photos USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fA3"
+        ],
+        [
+         "fA4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:21",
+     "titre": "L’essai",
+     "items": [
+      {
+       "texte": "But : savoir si la turbine, en roue libre, alimenterait les pompes de circulation jusqu’à ce que les diesels de secours prennent le relais, ce qui prend 60 à 75 secondes.",
+       "sources": [
+        [
+         "aen"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Essai déjà tenté en 1982, 1984 et 1985, sans résultat concluant.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Le réacteur n° 4 a été mis en service en décembre 1983 sans avoir été soumis à cet essai.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-4.1"
+        ]
+       ]
+      },
+      {
+       "texte": "Vu comme un essai purement électrique, il n’avait besoin de l’accord ni du concepteur du réacteur ni de l’autorité de sûreté ; la commission de 1991 juge « wrong » de l’avoir vu ainsi.",
+       "sources": [
+        [
+         "wikiDisaster"
+        ],
+        [
+         "insag7",
+         "annexe I, § 1-4.1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:12",
+     "titre": "Le 25 avril",
+     "items": [
+      {
+       "texte": "1 h 06 : début de la baisse de puissance ; 3 h 47 : 1 600 MW thermiques, la mi-puissance, tenue toute la journée.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, tableau I-I"
+        ],
+        [
+         "wnaSeq"
+        ]
+       ]
+      },
+      {
+       "texte": "14 h : refroidissement de secours déconnecté et essai repoussé ; il reste déconnecté jusqu’à l’accident, plus de onze heures.",
+       "sources": [
+        [
+         "insag7",
+         "§ 3 (1)"
+        ],
+        [
+         "wnaSeq"
+        ]
+       ]
+      },
+      {
+       "texte": "Pour la commission de 1991, ce débranchement n’a joué aucun rôle dans l’accident ; INSAG-7 y voit un manque de culture de sûreté : avoir laissé le réacteur fonctionner longtemps sans un système de sûreté vital.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-4.7.9"
+        ],
+        [
+         "insag7",
+         "§ 3 (1) et § 5.2.1"
+        ]
+       ]
+      },
+      {
+       "texte": "La baisse de puissance reprend à 23 h 10.",
+       "sources": [
+        [
+         "wnaSeq"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:53",
+     "titre": "L’équipe de nuit",
+     "items": [
+      {
+       "texte": "Relève à minuit ; l’équipe de nuit a très peu de temps pour se préparer à l’essai.",
+       "sources": [
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Alexandre Akimov, chef de quart ; Leonid Toptounov, 25 ans, ingénieur principal de conduite du réacteur, autonome depuis environ trois mois ; Anatoli Diatlov, ingénieur en chef adjoint, l’un des auteurs de l’essai et le plus haut responsable présent.",
+       "sources": [
+        [
+         "wikiDisaster"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:20",
+     "titre": "Le RBMK",
+     "items": [
+      {
+       "texte": "Un modèle utilisé exclusivement dans les républiques de l’ex-URSS.",
+       "sources": [
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Un cœur d’environ 7 m de haut et 11,8 m de diamètre, en blocs de graphite traversés de canaux de combustible où l’eau bout.",
+       "sources": [
+        [
+         "insag7",
+         "§ 2.6"
+        ],
+        [
+         "aen"
+        ],
+        [
+         "wnaRbmk"
+        ]
+       ]
+      },
+      {
+       "texte": "Coefficient de vide positif : en se changeant en vapeur, l’eau absorbe moins de neutrons, et la réaction s’accélère.",
+       "sources": [
+        [
+         "wnaRbmk"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:02",
+     "titre": "Les réacteurs français, et la basse puissance",
+     "items": [
+      {
+       "texte": "Dans les réacteurs occidentaux à eau, comme les réacteurs français à eau sous pression, l’eau refroidit et ralentit les neutrons : si elle bout, la puissance baisse, « a basic safety feature of most Western reactors ».",
+       "sources": [
+        [
+         "wnaRbmk"
+        ]
+       ]
+      },
+      {
+       "texte": "À pleine puissance, l’effet du combustible qui chauffe, qui freine la réaction, l’emporte ; sous environ 20 % de la puissance maximale, le coefficient de vide domine et le réacteur devient instable.",
+       "sources": [
+        [
+         "aen"
+        ],
+        [
+         "insag7",
+         "§ 6 (2)"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:26",
+     "titre": "Les barres de contrôle",
+     "items": [
+      {
+       "texte": "211 barres de commande.",
+       "sources": [
+        [
+         "aen"
+        ],
+        [
+         "insag7",
+         "annexe I"
+        ]
+       ]
+      },
+      {
+       "texte": "Sur la plupart d’entre elles, sous la partie absorbante : 1,25 m d’eau, un embout de graphite de 4,5 m et, barre complètement relevée, 1,25 m d’eau au fond du canal. 24 barres raccourcies entrent par le bas et 12 barres de régulation automatique n’ont pas d’embout.",
+       "sources": [
+        [
+         "insag7",
+         "§ 2.2"
+        ],
+        [
+         "wikiRbmk"
+        ]
+       ]
+      },
+      {
+       "texte": "L’embout empêche l’eau d’entrer dans l’espace libéré par la barre relevée, ce qui la rend plus efficace.",
+       "sources": [
+        [
+         "insag7",
+         "§ 2.2"
+        ],
+        [
+         "wnaRbmk"
+        ]
+       ]
+      },
+      {
+       "texte": "Descente à 0,4 m/s ; 18 s pour une insertion complète (ramenées à 12 s après l’accident).",
+       "sources": [
+        [
+         "insag7",
+         "§ 2.3 et annexe I"
+        ]
+       ]
+      },
+      {
+       "texte": "En descendant, l’embout chasse l’eau du bas du canal (environ 3 s pour 1,25 m) : la réactivité augmente dans le bas du cœur, et, avec une faible marge de barres, elle reste positive pendant les premières secondes.",
+       "sources": [
+        [
+         "insag7",
+         "§ 4.1"
+        ],
+        [
+         "insag7",
+         "annexe I, § 1-3.4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:14",
+     "titre": "Observé fin 1983",
+     "items": [
+      {
+       "texte": "Effet observé en novembre-décembre 1983, au démarrage d’Ignalina 1, en Lituanie, et de Tchernobyl 4.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-3.8"
+        ]
+       ]
+      },
+      {
+       "texte": "Les commissions de mise en service proposent des corrections, jamais appliquées ; le NIKIET informe les centrales et annonce des modifications, aucune n’est faite ; les consignes de conduite ne changent pas.",
+       "sources": [
+        [
+         "insag7",
+         "§ 4.1 et § 4.2"
+        ],
+        [
+         "insag7",
+         "annexe I, § 1-4.8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:37",
+     "titre": "Les alertes de 1975 et de 1982",
+     "items": [
+      {
+       "texte": "30 novembre 1975, centrale de Leningrad : accident du réacteur n° 1, avec rejet radioactif ; les leçons n’ont conduit qu’à des modifications « very limited ».",
+       "sources": [
+        [
+         "insag7",
+         "§ 5.4 et § 6 (3) ; annexe I"
+        ]
+       ]
+      },
+      {
+       "texte": "9 septembre 1982 : rupture d’un canal du réacteur n° 1 de Tchernobyl (rapport du KGB d’Ukraine du lendemain).",
+       "sources": [
+        [
+         "wilsonKGB"
+        ]
+       ]
+      },
+      {
+       "texte": "Un rejet radioactif tenu secret, avec des mesures « to prevent panic and provocative rumours », d’après des archives du KGB publiées par le service de sécurité ukrainien (SBU) le 26 avril 2021.",
+       "sources": [
+        [
+         "reuters2021"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:12",
+     "titre": "0 h 28, la chute de puissance",
+     "items": [
+      {
+       "texte": "À 0 h 28, au changement de mode de régulation, la puissance tombe à environ 30 MW thermiques, à peine 1 % des 3 200 MW nominaux. Cause discutée : une erreur pour INSAG-1, une cause inconnue ou un défaut pour les rapports suivants.",
+       "sources": [
+        [
+         "insag7",
+         "§ 3 (3)"
+        ],
+        [
+         "wnaSeq"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Le xénon accumulé absorbe les neutrons et rend la remontée difficile ; des barres sont retirées pour compenser.",
+       "sources": [
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Vers 1 h, stabilisation à 200 MW thermiques, sous le minimum de 700 du programme. Fonctionner sous 700 MW « was not proscribed », mais le programme a été modifié sur le moment.",
+       "sources": [
+        [
+         "insag7",
+         "§ 3 (2) et § 5.2.2"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (7:12) : un opérateur devant un pupitre de salle de commande, réacteur et date non précisés (image d’illustration) ; photo USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fA5"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:55",
+     "titre": "La marge de barres",
+     "items": [
+      {
+       "texte": "Le règlement impose une marge d’au moins 15 barres équivalentes (26 à 30 en fonctionnement normal).",
+       "sources": [
+        [
+         "insag7",
+         "§ 4.2 ; annexe I, § 1-3.12"
+        ]
+       ]
+      },
+      {
+       "texte": "À 1 h 22 min 30 s, il n’en reste que 8, d’après les calculs faits après l’accident.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-4.4 et tableau I-I"
+        ]
+       ]
+      },
+      {
+       "texte": "« It is likely that the operator did not know the value » : l’ordinateur qui calculait la marge était devenu peu fiable, et elle n’était pas affichée en continu.",
+       "sources": [
+        [
+         "insag7",
+         "§ 3 (5) et § 4.2"
+        ],
+        [
+         "wnaSeq"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:20",
+     "titre": "L’essai, puis l’AZ-5",
+     "items": [
+      {
+       "texte": "1 h 23 min 04 s : fermeture des vannes d’arrêt de la turbine n° 8, l’essai commence ; les pompes qu’elle alimente ralentissent avec elle.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I"
+        ],
+        [
+         "wnaSeq"
+        ]
+       ]
+      },
+      {
+       "texte": "1 h 23 min 40 s : l’AZ-5 est enfoncé ; la commission de 1991 n’a pas pu établir pourquoi à ce moment-là.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I"
+        ],
+        [
+         "wnaSeq"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:46",
+     "titre": "L’explosion",
+     "items": [
+      {
+       "texte": "Toutes les barres descendent ; à 1 h 23 min 43 s, signaux d’excursion de puissance, plus de 530 MW.",
+       "sources": [
+        [
+         "wnaSeq"
+        ],
+        [
+         "insag7",
+         "annexe II, tableau II-III"
+        ]
+       ]
+      },
+      {
+       "texte": "Des canaux de combustible se rompent ; une première explosion de vapeur, puis une seconde « deux ou trois secondes » plus tard, probablement liée à l’hydrogène selon l’AEN, qui précise que leur cause exacte n’est pas certaine.",
+       "sources": [
+        [
+         "wnaSeq"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "La dalle qui ferme le haut du réacteur est soulevée : 2 000 t pour INSAG-7, 1 000 t pour la WNA. Les barres s’arrêtent avant la fin de leur course.",
+       "sources": [
+        [
+         "insag7",
+         "§ 2.10 ; annexe I, § 1-3.11"
+        ],
+        [
+         "wnaSeq"
+        ]
+       ]
+      },
+      {
+       "texte": "Du graphite et du combustible sont projetés autour du bâtiment.",
+       "sources": [
+        [
+         "wnaSeq"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "La puissance atteint « several tens of times » la nominale pour la commission de 1991 (31 à 64 fois selon les calculs), 100 fois pour l’AEN.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (9:17) : le réacteur n° 4 détruit, vu d’hélicoptère, 1986 ; photo USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fA6"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:30",
+     "titre": "Les faiblesses additionnées",
+     "items": [
+      {
+       "texte": "INSAG-7 retient les caractéristiques physiques du réacteur, qui rendaient possible son comportement instable, et le défaut de conception des barres.",
+       "sources": [
+        [
+         "insag7",
+         "§ 6 (2) et (4)"
+        ]
+       ]
+      },
+      {
+       "texte": "8 barres équivalentes pour 15 exigées : un peu plus de la moitié de la marge.",
+       "sources": [
+        [
+         "insag7",
+         "annexe I, § 1-4.4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:53",
+     "titre": "Les opérateurs, puis la conception",
+     "items": [
+      {
+       "texte": "INSAG-1, en 1986, insistait sur une « remarkable range of human errors » ; la commission de 1991 conteste la version officielle soviétique.",
+       "sources": [
+        [
+         "wnaAcc"
+        ],
+        [
+         "insag7",
+         "annexe I, § 1-4.5"
+        ],
+        [
+         "wikiInvest"
+        ]
+       ]
+      },
+      {
+       "texte": "INSAG-7, en 1992, met en avant la conception du réacteur, sans retirer les erreurs des opérateurs, dont les actions restent « most ill judged ».",
+       "sources": [
+        [
+         "insag7",
+         "§ 5.8, § 6 (6) et (7)"
+        ],
+        [
+         "wnaAcc"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:15",
+     "titre": "Dans la salle de commande",
+     "items": [
+      {
+       "texte": "Le directeur de la centrale croit le réacteur intact pendant des heures : « I still did not think that the reactor was destroyed ».",
+       "sources": [
+        [
+         "wikiBryukhanov"
+        ],
+        [
+         "wikiFr"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
+  }
+ ],
+ "rapports": [
+  {
+   "pays": "AIEA",
+   "date": "1992",
+   "nom": "INSAG-7, « The Chernobyl Accident: Updating of INSAG-1 »",
+   "resume": "Le rapport du groupe consultatif de l’AIEA pour la sûreté nucléaire, qui révise celui de 1986 ; son annexe I reprend le rapport de la commission soviétique de 1991. La page cite ses paragraphes.",
+   "liens": [
+    [
+     "PDF",
+     "insag7"
+    ]
+   ]
+  },
+  {
+   "pays": "Agence de l’OCDE pour l’énergie nucléaire",
+   "date": "2002",
+   "nom": "Tchernobyl : évaluation des incidences radiologiques et sanitaires",
+   "resume": "Chapitre I, « Le site et la séquence accidentelle » : la centrale, le réacteur et la nuit de l’accident, en français.",
+   "liens": [
+    [
+     "Chapitre I",
+     "aen"
+    ]
+   ]
+  }
+ ],
+ "plus_loin": [],
+ "visuels": "Hors images d’archives, reconstitutions schématiques faites pour la vidéo ; les plans en 3D du cœur et des barres sont illustratifs (pas à l’échelle, temps ralenti). Quatre images d’archives du fonds de l’AIEA sur Flickr (IAEA Imagebank, photos de la Société ukrainienne d’amitié et de relations culturelles avec l’étranger, USFCRFC), sous licence CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0), créditées passage par passage.",
+ "corrections": [],
+ "sources": {
+  "insag7": {
+   "nom": "AIEA, rapport INSAG-7 (1992)",
+   "domaine": "iaea.org",
+   "url": "https://www-pub.iaea.org/MTCD/publications/PDF/Pub913e_web.pdf",
+   "officielle": true,
+   "pdf": true
+  },
+  "aen": {
+   "nom": "Agence de l’OCDE pour l’énergie nucléaire, Tchernobyl (2002), chapitre I",
+   "domaine": "oecd-nea.org",
+   "url": "https://www.oecd-nea.org/rp/chernobyl/fr/c01.html",
+   "langue": "FR",
+   "officielle": true
+  },
+  "wnaAcc": {
+   "nom": "World Nuclear Association, « Chernobyl Accident 1986 »",
+   "domaine": "world-nuclear.org",
+   "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"
+  },
+  "wnaSeq": {
+   "nom": "World Nuclear Association, « Chernobyl Accident Appendix 1: Sequence of Events »",
+   "domaine": "world-nuclear.org",
+   "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/appendices/chernobyl-accident-appendix-1-sequence-of-events"
+  },
+  "wnaRbmk": {
+   "nom": "World Nuclear Association, « RBMK Reactors »",
+   "domaine": "world-nuclear.org",
+   "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/appendices/rbmk-reactors"
+  },
+  "wikiDisaster": {
+   "nom": "Wikipédia (en anglais), « Chernobyl disaster »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+  },
+  "wikiRbmk": {
+   "nom": "Wikipédia (en anglais), « RBMK »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/RBMK"
+  },
+  "wikiInvest": {
+   "nom": "Wikipédia (en anglais), « Investigations into the Chernobyl disaster »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Investigations_into_the_Chernobyl_disaster"
+  },
+  "wikiBryukhanov": {
+   "nom": "Wikipédia (en anglais), « Viktor Bryukhanov »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Viktor_Bryukhanov"
+  },
+  "wikiFr": {
+   "nom": "Wikipédia, « Catastrophe nucléaire de Tchernobyl »",
+   "domaine": "fr.wikipedia.org",
+   "url": "https://fr.wikipedia.org/wiki/Catastrophe_nucl%C3%A9aire_de_Tchernobyl",
+   "langue": "FR"
+  },
+  "reuters2021": {
+   "nom": "Reuters, « Unsealed Soviet archives reveal cover-ups at Chernobyl plant before disaster », 26 avril 2021 (repris par Yahoo News)",
+   "domaine": "yahoo.com",
+   "url": "https://www.yahoo.com/news/unsealed-soviet-archives-reveal-cover-163117179.html"
+  },
+  "wilsonKGB": {
+   "nom": "Wilson Center, Digital Archive : rapport du KGB d’Ukraine sur la rupture d’un canal du réacteur n° 1 (10 septembre 1982)",
+   "domaine": "digitalarchive.wilsoncenter.org",
+   "url": "https://digitalarchive.wilsoncenter.org/document/121675"
+  },
+  "wilson36": {
+   "nom": "Wilson Center, « Explosion occurred in Power Unit No. 4 »",
+   "domaine": "wilsoncenter.org",
+   "url": "https://wilsoncenter.org/blog-post/explosion-occurred-power-unit-no-4-the-story-chernobyl-documents"
+  },
+  "fA3": {
+   "nom": "IAEA Imagebank (Flickr), la centrale en hiver 1986 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5612542985"
+  },
+  "fA4": {
+   "nom": "IAEA Imagebank (Flickr), Pripiat avant l’accident (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5613123694"
+  },
+  "fA5": {
+   "nom": "IAEA Imagebank (Flickr), une salle de commande (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5612540377"
+  },
+  "fA6": {
+   "nom": "IAEA Imagebank (Flickr), le réacteur n° 4 détruit, 1986 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5613115146"
+  }
+ }
+}
