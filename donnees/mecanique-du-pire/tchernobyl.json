@@ -4,12 +4,12 @@
  "titre": "Tchernobyl",
  "sous_titre": "26 avril 1986, 1 h 23 : le réacteur n° 4 explose au moment où l’on veut l’arrêter. Un dossier en trois parties.",
  "description": "Les sources du dossier de La mécanique du pire sur l’accident de Tchernobyl (26 avril 1986), en trois vidéos, passage par passage.",
- "verifie": "30 nov. 2026",
- "mise_a_jour": "30 nov. 2026",
+ "verifie": "3 déc. 2026",
+ "mise_a_jour": "3 déc. 2026",
  "avertissement": "La raison exacte de l’appui sur l’AZ-5 à 1 h 23 min 40 s et la cause de la chute de puissance de 0 h 28 n’ont jamais été établies. Sur les responsabilités, la page rapporte, comme la vidéo, les conclusions datées des rapports (commission soviétique de 1991, INSAG-7 de l’AIEA en 1992) ; la partie 3 y revient.",
+ "illustration": "plaques.jpg",
  "image_partage": "tchernobyl-partie-1.jpg",
- "image_entete": "tchernobyl-partie-1.jpg",
- "image_alt": "Miniature de la partie 1 : « Arrêt d’urgence, puis l’explosion », la centrale de Tchernobyl vue de loin, la nuit, le réacteur n° 4 éventré et sa lueur orange.",
+ "image_alt": "Quatre plaques percées ; un faisceau rouge passe par un trou de chacune.",
  "titre_rapports": "Les documents de référence",
  "parties": [
   {
@@ -19,7 +19,7 @@
    "mise_en_ligne": "30 nov. 2026",
    "youtube": "DRT3s74kFCo",
    "miniature": "tchernobyl-partie-1.jpg",
-   "note": "partie 1 sur 3 : la partie 2 sort le jeudi 3 décembre, la partie 3 le lundi 7 décembre",
+   "note": "",
    "passages": [
     {
      "t": "00:00",
@@ -811,6 +811,688 @@
      "nuances": []
     }
    ]
+  },
+  {
+   "id": "partie-2",
+   "numero": 2,
+   "nom": "Les 36 heures",
+   "mise_en_ligne": "3 déc. 2026",
+   "youtube": "8rDnmISbY5w",
+   "miniature": "tchernobyl-partie-2.jpg",
+   "note": "partie 2 sur 3 : la partie 3 sort le lundi 7 décembre",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "Les bus de Pripiat",
+     "items": [
+      {
+       "texte": "Le 27 avril à 4 h, 1 125 bus et 250 camions sont rassemblés autour de la ville de Tchernobyl, selon le rapport du ministère ukrainien des Transports automobiles ; l’historien Serhii Plokhy donne 1 200 bus et 200 camions.",
+       "sources": [
+        [
+         "volkov"
+        ],
+        [
+         "plokhy"
+        ]
+       ]
+      },
+      {
+       "texte": "On annonce aux habitants un départ de quelques jours : « to move us away for three days », raconte une habitante.",
+       "sources": [
+        [
+         "mt2011"
+        ],
+        [
+         "wikiFr"
+        ]
+       ]
+      },
+      {
+       "texte": "Pripiat reste abandonnée ; sa population est relogée, notamment à Slavoutytch, construite pour elle.",
+       "sources": [
+        [
+         "wikiPripyat"
+        ]
+       ]
+      },
+      {
+       "texte": "Les bus partent à partir de 14 h, « almost exactly 36 hours after the initial explosion ».",
+       "sources": [
+        [
+         "wilson36"
+        ],
+        [
+         "plokhy"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:32",
+     "titre": "Ce qui a retardé l’évacuation",
+     "items": [
+      {
+       "texte": "La direction de la centrale assure que la situation est « under control » ; les dosimètres de forte gamme manquent.",
+       "sources": [
+        [
+         "wikiBryukhanov"
+        ]
+       ]
+      },
+      {
+       "texte": "Selon Plokhy, le règlement soviétique de 1963 n’impose d’évacuer qu’à partir de 75 roentgens accumulés.",
+       "sources": [
+        [
+         "plokhy"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:55",
+     "titre": "Les pompiers arrivent",
+     "items": [
+      {
+       "texte": "Les 14 premiers pompiers arrivent à 1 h 28 : « The first 14 firemen arrive at 01:28 ».",
+       "sources": [
+        [
+         "wnaSeq"
+        ]
+       ]
+      },
+      {
+       "texte": "Ils interviennent sans équipement particulier contre les radiations.",
+       "sources": [
+        [
+         "wikiFr"
+        ]
+       ]
+      },
+      {
+       "texte": "Les feux ont été allumés par des blocs de graphite et des débris brûlants projetés hors du cœur, dont au moins cinq sur le toit du réacteur n° 3.",
+       "sources": [
+        [
+         "wnaSeq"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:24",
+     "titre": "Sur les toits",
+     "items": [
+      {
+       "texte": "Le lieutenant Volodymyr Pravyk, 23 ans, mène les pompiers de la caserne de la centrale ; le lieutenant Viktor Kibenok, 23 ans, ceux de Pripiat, arrivés vers 1 h 35.",
+       "sources": [
+        [
+         "wikiPravyk"
+        ],
+        [
+         "wikiKibenok"
+        ]
+       ]
+      },
+      {
+       "texte": "Ils combattent les feux sur les toits de la salle des machines et du bloc 3 ; le réacteur n° 3 tourne encore cette nuit-là, et la centrale n’est arrêtée que le 27 avril.",
+       "sources": [
+        [
+         "wikiPravyk"
+        ],
+        [
+         "wikiFr"
+        ],
+        [
+         "gladouch"
+        ]
+       ]
+      },
+      {
+       "texte": "Le major Leonid Teliatnikov, chef de la caserne de la centrale, prend le commandement.",
+       "sources": [
+        [
+         "wikiTelyatnikov"
+        ]
+       ]
+      },
+      {
+       "texte": "Les feux des toits sont circonscrits à 2 h 10 et 2 h 20, et éteints à 5 h.",
+       "sources": [
+        [
+         "wnaSeq"
+        ],
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Le feu du réacteur est éteint le 9 mai selon l’AEN ; ce qui brûlait exactement est discuté, la WNA doutant que ce soit le graphite lui-même.",
+       "sources": [
+        [
+         "aen"
+        ],
+        [
+         "wnaAcc"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:02",
+     "titre": "Dans la salle de commande",
+     "items": [
+      {
+       "texte": "Le chef de quart Alexandre Akimov ne croit pas aux rapports de destruction ; jusqu’au matin, avec son équipe, il essaie d’envoyer de l’eau dans le cœur, en ouvrant des vannes à la main dans le bâtiment du réacteur.",
+       "sources": [
+        [
+         "wikiAkimov"
+        ]
+       ]
+      },
+      {
+       "texte": "À 2 h 30, le directeur juge le réacteur intact, en se fiant aux déclarations d’Akimov.",
+       "sources": [
+        [
+         "wikiFr"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:19",
+     "titre": "Le directeur",
+     "items": [
+      {
+       "texte": "Viktor Brioukhanov déclenche l’alerte générale et prévient Moscou ; vers 3 h, il appelle chez lui le responsable du nucléaire au Comité central et lui dit que la situation est « under control ».",
+       "sources": [
+        [
+         "wikiBryukhanov"
+        ]
+       ]
+      },
+      {
+       "texte": "« I still did not think that the reactor was destroyed », dira-t-il, alors qu’il avait vu le haut du bâtiment arraché.",
+       "sources": [
+        [
+         "wikiBryukhanov"
+        ]
+       ]
+      },
+      {
+       "texte": "Faute d’appareils de forte gamme, le dosimètre militaire de la défense civile est au bout de son échelle, à 200 roentgens par heure (une seule source trouvée).",
+       "sources": [
+        [
+         "wikiBryukhanov"
+        ]
+       ]
+      },
+      {
+       "texte": "Après 10 h, un rapport officiel signé compte un mort et un disparu ; la radioactivité y est « dramatically underestimated ».",
+       "sources": [
+        [
+         "wilson36"
+        ]
+       ]
+      },
+      {
+       "texte": "Dans la nuit du 26 au 27 avril, 26 hospitalisés sont envoyés à Moscou par avion spécial.",
+       "sources": [
+        [
+         "gladouch"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:01",
+     "titre": "Pripiat, le samedi",
+     "items": [
+      {
+       "texte": "Un mariage est célébré, et filmé, ce jour-là ; l’après-midi, des véhicules militaires et des policiers masqués passent, et les enfants, renvoyés de l’école avec des comprimés d’iode, sont priés de rester à l’intérieur.",
+       "sources": [
+        [
+         "plokhy"
+        ]
+       ]
+      },
+      {
+       "texte": "« Only after lunch we were told to stay inside », raconte une habitante, qui attendait les fêtes de mai.",
+       "sources": [
+        [
+         "mt2011"
+        ]
+       ]
+      },
+      {
+       "texte": "Selon Plokhy, la radioactivité de l’air monte au fil des heures ; les calculs de l’époque donnent environ 4,5 roentgens par jour, alors que la règle de 1963 n’impose d’évacuer qu’à partir de 75 roentgens accumulés.",
+       "sources": [
+        [
+         "plokhy"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:34",
+     "titre": "La commission",
+     "items": [
+      {
+       "texte": "La commission gouvernementale, menée par Boris Chtcherbina, arrive vers 20 h, plus de 18 heures après l’explosion.",
+       "sources": [
+        [
+         "plokhy"
+        ]
+       ]
+      },
+      {
+       "texte": "Le chimiste Valeri Legassov en fait partie.",
+       "sources": [
+        [
+         "wikiFr"
+        ],
+        [
+         "wnaAcc"
+        ]
+       ]
+      },
+      {
+       "texte": "Le médecin de la commission hésite, le seuil n’étant pas atteint ; vers minuit, des scientifiques pressent Chtcherbina ; Nikolaï Ryjkov, chef du gouvernement, donne son accord : « Evacuation tomorrow ».",
+       "sources": [
+        [
+         "plokhy"
+        ]
+       ]
+      },
+      {
+       "texte": "Dès 20 h, le gouvernement ukrainien a ordonné en secret de rassembler des bus ; à 4 h, 1 125 bus et 250 camions attendent autour de Tchernobyl.",
+       "sources": [
+        [
+         "volkov"
+        ],
+        [
+         "wilson36"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (3:59) : Nikolaï Ryjkov sur le site lors d’une visite en 1986 ; photo USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fB3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:18",
+     "titre": "L’évacuation",
+     "items": [
+      {
+       "texte": "Le message diffusé dans la ville annonce une évacuation temporaire, à partir de 14 h, immeuble par immeuble.",
+       "sources": [
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Selon Plokhy, les habitants ont une cinquantaine de minutes de préavis, et vers 16 h 30, la ville est presque vide.",
+       "sources": [
+        [
+         "plokhy"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (4:37) : Pripiat après l’accident, des immeubles vides derrière des barbelés ; photo USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fB4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:42",
+     "titre": "Les hélicoptères",
+     "items": [
+      {
+       "texte": "« There is no secure containment in the sense accepted in the West » : le RBMK n’a pas d’enceinte de confinement au sens occidental.",
+       "sources": [
+        [
+         "wnaRbmk"
+        ]
+       ]
+      },
+      {
+       "texte": "Largages à partir du 27 avril : 150 t le premier jour, 1 900 t le 1er mai, près de 5 000 t en tout, en environ 1 800 passages.",
+       "sources": [
+        [
+         "aen"
+        ]
+       ]
+      },
+      {
+       "texte": "Pendant une dizaine de jours, le vent tourne et entraîne les rejets dans toutes les directions.",
+       "sources": [
+        [
+         "irsn"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (vers 4:50, à côté du plan 3D) : un hélicoptère au-dessus de la centrale, 1986 ; photo USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fB2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:18",
+     "titre": "Forsmark",
+     "items": [
+      {
+       "texte": "Lundi 28 avril au matin, à la centrale suédoise de Forsmark, à plus de 1 000 km, les portiques de contrôle sonnent au passage des employés qui sortent.",
+       "sources": [
+        [
+         "ssi",
+         "p. 2"
+        ],
+        [
+         "wikiForsmark"
+        ]
+       ]
+      },
+      {
+       "texte": "Leurs chaussures sont contaminées.",
+       "sources": [
+        [
+         "sr"
+        ]
+       ]
+      },
+      {
+       "texte": "Alerte, évacuation d’une partie du personnel, rien d’anormal dans les réacteurs suédois ; d’autres stations, en Suède, en Finlande et au Danemark, mesurent la même hausse.",
+       "sources": [
+        [
+         "ssi",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "À 12 h 15, l’analyse conclut à « a reactor accident » quelque part ; vers 13 h, les trajectoires des vents remontent vers les pays baltes, la Biélorussie et l’Ukraine.",
+       "sources": [
+        [
+         "ssi",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "La Suède demande des explications à Moscou.",
+       "sources": [
+        [
+         "bowdoin"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Mémo de la CIA du 31 juillet 1986 : « Spurred by the Swedish announcement and international concern the Soviets announced there had been an accident ».",
+       "sources": [
+        [
+         "cia"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:05",
+     "titre": "L’annonce soviétique",
+     "items": [
+      {
+       "texte": "À 21 h, heure de Moscou, le journal Vremia lit une dépêche de l’agence TASS : « An accident has occurred at the Chernobyl atomic power plant… ».",
+       "sources": [
+        [
+         "lenta"
+        ],
+        [
+         "upi"
+        ],
+        [
+         "rferl"
+        ]
+       ]
+      },
+      {
+       "texte": "Une lecture très courte : « a 20-second announcement » selon Wikipédia, 14 secondes selon Ukrinform.",
+       "sources": [
+        [
+         "wikiDisaster"
+        ],
+        [
+         "ukrinform"
+        ]
+       ]
+      },
+      {
+       "texte": "Landsat 5, 29 avril 1986 : « no warmth in the cooling pond », signe que la centrale ne tourne plus ; elle a été arrêtée le 27 avril.",
+       "sources": [
+        [
+         "usgsLandsat"
+        ],
+        [
+         "usgsEarthview"
+        ],
+        [
+         "gladouch"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (6:28) : l’image du satellite Landsat 5 du 29 avril 1986, annotée par l’USGS ; domaine public.",
+       "sources": [
+        [
+         "usgsLandsat"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:37",
+     "titre": "Le secret continue",
+     "items": [
+      {
+       "texte": "Selon Plokhy, la direction du parti maintient le défilé du 1er mai à Kyiv.",
+       "sources": [
+        [
+         "plokhy"
+        ]
+       ]
+      },
+      {
+       "texte": "Les villages à moins de 10 km sont évacués dans les jours suivants ; la zone passe à 30 km début mai ; « By 14 May 1986, about 116,000 people within that radius had been evacuated ».",
+       "sources": [
+        [
+         "tassFactbox"
+        ],
+        [
+         "wnaAcc"
+        ],
+        [
+         "wikiFr"
+        ]
+       ]
+      },
+      {
+       "texte": "Des écoliers de Kyiv sont envoyés loin de la ville jusqu’à l’automne ; les premiers départs d’enfants ont lieu dès le 3 mai.",
+       "sources": [
+        [
+         "plokhy"
+        ],
+        [
+         "svoboda"
+        ]
+       ]
+      },
+      {
+       "texte": "Hans Blix, directeur général de l’AIEA, est invité à Moscou et dans la région de Tchernobyl début mai.",
+       "sources": [
+        [
+         "iaeaDomaratzki"
+        ]
+       ]
+      },
+      {
+       "texte": "Mikhaïl Gorbatchev parle à la télévision le 14 mai, dix-huit jours après l’accident (« my television speech on 14 May », écrit-il à Hans Blix).",
+       "sources": [
+        [
+         "infcirc334"
+        ],
+        [
+         "suspilne"
+        ]
+       ]
+      },
+      {
+       "texte": "Images d’archives (6:42 et 6:54) : Kyiv, le 1er mai 1986, une rue lavée à l’eau ; une route de la zone, panneau de radioactivité et sens interdit ; photos USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fB5"
+        ],
+        [
+         "fB6"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:25",
+     "titre": "Les liquidateurs",
+     "items": [
+      {
+       "texte": "Environ 200 000 personnes en 1986 et 1987, plus de 600 000 au total.",
+       "sources": [
+        [
+         "wnaAcc"
+        ]
+       ]
+      },
+      {
+       "texte": "Le sarcophage est construit de juin à fin novembre 1986.",
+       "sources": [
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Images d’archives (7:33 et 7:47) : travaux contre la poussière sur les toits des blocs 3 et 4 ; préparatifs du montage du sarcophage, 1986 ; photos USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fB7"
+        ],
+        [
+         "fB8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:51",
+     "titre": "Le bilan des premières semaines",
+     "items": [
+      {
+       "texte": "Le syndrome d’irradiation aiguë est confirmé chez 134 personnes, membres du personnel et intervenants ; 28 en meurent, dont six pompiers, avant la fin de juillet 1986, dans les trois mois.",
+       "sources": [
+        [
+         "wnaAcc"
+        ],
+        [
+         "wikiDisaster"
+        ]
+       ]
+      },
+      {
+       "texte": "Volodymyr Pravyk et Viktor Kibenok meurent le 11 mai 1986 à Moscou et sont faits héros de l’Union soviétique à titre posthume ; Leonid Teliatnikov, héros de l’Union soviétique, meurt en 2004.",
+       "sources": [
+        [
+         "wikiPravyk"
+        ],
+        [
+         "wikiKibenok"
+        ],
+        [
+         "wikiTelyatnikov"
+        ]
+       ]
+      },
+      {
+       "texte": "Alexandre Akimov meurt le 10 mai 1986, Leonid Toptounov le 14 mai.",
+       "sources": [
+        [
+         "wikiAkimov"
+        ],
+        [
+         "wikiToptunov"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:44",
+     "titre": "Le nuage, vers la France",
+     "items": [
+      {
+       "texte": "« Ce sont les rejets du 27 avril qui touchent la France entre le 30 avril et le 5 mai 1986 ».",
+       "sources": [
+        [
+         "irsn"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
   }
  ],
  "rapports": [
@@ -818,7 +1500,7 @@
    "pays": "AIEA",
    "date": "1992",
    "nom": "INSAG-7, « The Chernobyl Accident: Updating of INSAG-1 »",
-   "resume": "Le rapport du groupe consultatif de l’AIEA pour la sûreté nucléaire, qui révise celui de 1986 ; son annexe I reprend le rapport de la commission soviétique de 1991. La page cite ses paragraphes.",
+   "resume": "Le rapport du groupe consultatif de l’AIEA pour la sûreté nucléaire, qui révise celui de 1986 ; son annexe I reprend le rapport de la commission soviétique de 1991. La partie 1 cite ses paragraphes.",
    "liens": [
     [
      "PDF",
@@ -830,17 +1512,45 @@
    "pays": "Agence de l’OCDE pour l’énergie nucléaire",
    "date": "2002",
    "nom": "Tchernobyl : évaluation des incidences radiologiques et sanitaires",
-   "resume": "Chapitre I, « Le site et la séquence accidentelle » : la centrale, le réacteur et la nuit de l’accident, en français.",
+   "resume": "Chapitre I, « Le site et la séquence accidentelle » : la centrale, le réacteur, la nuit de l’accident et les largages, en français.",
    "liens": [
     [
      "Chapitre I",
      "aen"
     ]
    ]
+  },
+  {
+   "pays": "Wilson Center",
+   "date": "27 avril 1986",
+   "nom": "Rapports ukrainiens du jour de l’évacuation",
+   "resume": "Les bus et camions rassemblés (ministère des Transports automobiles), les hospitalisés envoyés à Moscou et l’arrêt de la centrale (ministère de l’Intérieur).",
+   "liens": [
+    [
+     "Rapport Volkov",
+     "volkov"
+    ],
+    [
+     "Rapport Gladouch",
+     "gladouch"
+    ]
+   ]
+  },
+  {
+   "pays": "Institut suédois de radioprotection",
+   "date": "août 1986",
+   "nom": "Chernobyl – its impact on Sweden (SSI-rapport 86-12)",
+   "resume": "L’alarme de Forsmark le 28 avril et l’enquête qui a remonté les vents jusqu’à l’URSS.",
+   "liens": [
+    [
+     "Rapport",
+     "ssi"
+    ]
+   ]
   }
  ],
  "plus_loin": [],
- "visuels": "Hors images d’archives, reconstitutions schématiques faites pour la vidéo ; les plans en 3D du cœur et des barres sont illustratifs (pas à l’échelle, temps ralenti). Quatre images d’archives du fonds de l’AIEA sur Flickr (IAEA Imagebank, photos de la Société ukrainienne d’amitié et de relations culturelles avec l’étranger, USFCRFC), sous licence CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0), créditées passage par passage.",
+ "visuels": "Hors images d’archives, reconstitutions schématiques faites pour la vidéo ; les plans en 3D (le cœur et les barres, les toits, le cœur à ciel ouvert, le sarcophage) sont illustratifs, pas à l’échelle. Images d’archives créditées passage par passage : photos du fonds de l’AIEA sur Flickr (IAEA Imagebank, photos de la Société ukrainienne d’amitié et de relations culturelles avec l’étranger, USFCRFC), sous licence CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0), et une image du satellite Landsat 5 (USGS, domaine public).",
  "corrections": [],
  "sources": {
   "insag7": {
@@ -912,6 +1622,190 @@
    "nom": "Wilson Center, « Explosion occurred in Power Unit No. 4 »",
    "domaine": "wilsoncenter.org",
    "url": "https://wilsoncenter.org/blog-post/explosion-occurred-power-unit-no-4-the-story-chernobyl-documents"
+  },
+  "plokhy": {
+   "nom": "Serhii Plokhy, « Chernobyl: The Cover-Up », History.com (2018, mis à jour en 2025)",
+   "domaine": "history.com",
+   "url": "https://www.history.com/articles/chernobyl-disaster-coverup"
+  },
+  "volkov": {
+   "nom": "Wilson Center, Digital Archive : rapport de P. P. Volkov, ministère ukrainien des Transports automobiles (27 avril 1986)",
+   "domaine": "digitalarchive.wilsoncenter.org",
+   "url": "https://digitalarchive.wilsoncenter.org/document/pp-volkovs-report-central-committee-ukrainian-communist-party",
+   "officielle": true
+  },
+  "gladouch": {
+   "nom": "Rapport d’I. Gladouch, ministre ukrainien de l’Intérieur (27 avril 1986)",
+   "domaine": "digitalarchive.umd.edu",
+   "url": "https://digitalarchive.umd.edu/document/102674/download",
+   "officielle": true
+  },
+  "ssi": {
+   "nom": "Institut suédois de radioprotection, rapport SSI 86-12 (1er août 1986)",
+   "domaine": "stralsakerhetsmyndigheten.se",
+   "url": "https://www.stralsakerhetsmyndigheten.se/contentassets/66f4f029351d4baea989543f24414795/198612-chernobyl---its-impact-on-sweden",
+   "officielle": true
+  },
+  "irsn": {
+   "nom": "IRSN, « Les conséquences de l’accident de Tchernobyl en France », fiche 1",
+   "domaine": "irsn.fr",
+   "url": "https://www.irsn.fr/FR/connaissances/Installations_nucleaires/Les-accidents-nucleaires/accident-tchernobyl-1986/librairie-Tchernobyl/Documents/irsn_tchernobyl_fiche1.pdf",
+   "langue": "FR",
+   "officielle": true,
+   "pdf": true
+  },
+  "mt2011": {
+   "nom": "The Moscow Times, « The Day a Soviet Paradise Stood Still », 21 avril 2011",
+   "domaine": "themoscowtimes.com",
+   "url": "https://www.themoscowtimes.com/2011/04/21/the-day-a-soviet-paradise-stood-still-a6499"
+  },
+  "sr": {
+   "nom": "Sveriges Radio, « 25 years after Chernobyl: How Sweden found out »",
+   "domaine": "sverigesradio.se",
+   "url": "https://sverigesradio.se/artikel/25-years-after-chernobyl-how-sweden-found-out"
+  },
+  "bowdoin": {
+   "nom": "Bowdoin College, dossier de cours citant The New York Times (1986)",
+   "domaine": "courses.bowdoin.edu",
+   "url": "https://courses.bowdoin.edu/history-2203-fall-2020-chavig/?p=45"
+  },
+  "cia": {
+   "nom": "Mémo de la CIA du 31 juillet 1986 (transcription du National Security Archive)",
+   "domaine": "nsarchive.gwu.edu",
+   "url": "https://nsarchive.gwu.edu/media/20276/ocr",
+   "officielle": true
+  },
+  "lenta": {
+   "nom": "Lenta.ru, 17 avril 2006",
+   "domaine": "lenta.ru",
+   "url": "https://lenta.ru/articles/2006/04/17/smi/",
+   "langue": "RU"
+  },
+  "upi": {
+   "nom": "UPI, « Soviets say reactor damaged in Ukraine nuclear accident », 28 avril 1986",
+   "domaine": "upi.com",
+   "url": "https://www.upi.com/Archives/1986/04/28/Soviets-say-reactor-damaged-in-Ukraine-nuclear-accident/6828141957128/"
+  },
+  "rferl": {
+   "nom": "Radio Free Europe/Radio Liberty",
+   "domaine": "rferl.org",
+   "url": "https://www.rferl.org/a/1067974.html"
+  },
+  "ukrinform": {
+   "nom": "Ukrinform, « Chornobyl: fourteen seconds that shook an empire »",
+   "domaine": "ukrinform.net",
+   "url": "https://ukrinform.net/rubric-polytics/4116679-chornobyl-fourteen-seconds-that-shook-an-empire.html"
+  },
+  "usgsLandsat": {
+   "nom": "USGS, « 1986 Landsat 5 image of Chernobyl after » (domaine public)",
+   "domaine": "usgs.gov",
+   "url": "https://www.usgs.gov/media/images/1986-landsat-5-image-chernobyl-after",
+   "officielle": true
+  },
+  "usgsEarthview": {
+   "nom": "USGS, « EarthView: Chernobyl 30 years later »",
+   "domaine": "usgs.gov",
+   "url": "https://www.usgs.gov/news/earthview-chernobyl-30-years-later",
+   "officielle": true
+  },
+  "tassFactbox": {
+   "nom": "TASS, « Factbox: Chernobyl nuclear power plant disaster »",
+   "domaine": "tass.com",
+   "url": "https://tass.com/society/2122483"
+  },
+  "svoboda": {
+   "nom": "Radio Svoboda (service ukrainien de Radio Free Europe)",
+   "domaine": "radiosvoboda.org",
+   "url": "https://www.radiosvoboda.org/a/16799664.html",
+   "langue": "UK"
+  },
+  "iaeaDomaratzki": {
+   "nom": "AIEA, déclaration de K. Domaratzki",
+   "domaine": "iaea.org",
+   "url": "https://www.iaea.org/NewsCenter/Statements/formerdg/domaratzki_sp.shtml",
+   "officielle": true
+  },
+  "infcirc334": {
+   "nom": "AIEA, INFCIRC/334 : lettre de Mikhaïl Gorbatchev à Hans Blix",
+   "domaine": "iaea.org",
+   "url": "https://www.iaea.org/sites/default/files/infcirc334.pdf",
+   "officielle": true,
+   "pdf": true
+  },
+  "suspilne": {
+   "nom": "Suspilne, médiathèque",
+   "domaine": "mediateka.suspilne.media",
+   "url": "https://mediateka.suspilne.media/en/media/6199"
+  },
+  "wikiPravyk": {
+   "nom": "Wikipédia (en anglais), « Volodymyr Pravyk »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Volodymyr_Pravyk"
+  },
+  "wikiKibenok": {
+   "nom": "Wikipédia (en anglais), « Viktor Kibenok »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Viktor_Kibenok"
+  },
+  "wikiTelyatnikov": {
+   "nom": "Wikipédia (en anglais), « Leonid Telyatnikov »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Leonid_Telyatnikov"
+  },
+  "wikiAkimov": {
+   "nom": "Wikipédia (en anglais), « Aleksandr Akimov »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Aleksandr_Akimov"
+  },
+  "wikiToptunov": {
+   "nom": "Wikipédia (en anglais), « Leonid Toptunov »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Leonid_Toptunov"
+  },
+  "wikiPripyat": {
+   "nom": "Wikipédia (en anglais), « Pripyat »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Pripyat"
+  },
+  "wikiForsmark": {
+   "nom": "Wikipédia (en anglais), « Forsmark Nuclear Power Plant »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Forsmark_Nuclear_Power_Plant"
+  },
+  "fB2": {
+   "nom": "IAEA Imagebank (Flickr), un hélicoptère au-dessus de la centrale, 1986 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5613126700"
+  },
+  "fB3": {
+   "nom": "IAEA Imagebank (Flickr), Nikolaï Ryjkov sur le site, 1986 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5612549777"
+  },
+  "fB4": {
+   "nom": "IAEA Imagebank (Flickr), Pripiat après l’accident (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5612545017"
+  },
+  "fB5": {
+   "nom": "IAEA Imagebank (Flickr), Kyiv, 1er mai 1986 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5613114630"
+  },
+  "fB6": {
+   "nom": "IAEA Imagebank (Flickr), une route de la zone (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5613123428"
+  },
+  "fB7": {
+   "nom": "IAEA Imagebank (Flickr), travaux sur les toits des blocs 3 et 4 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5613114278"
+  },
+  "fB8": {
+   "nom": "IAEA Imagebank (Flickr), préparatifs du sarcophage, 1986 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5612554065"
   },
   "fA3": {
    "nom": "IAEA Imagebank (Flickr), la centrale en hiver 1986 (USFCRFC, CC BY-SA 2.0)",
