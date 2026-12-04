@@ -1,0 +1,733 @@
+{
+ "slug": "debarquement",
+ "numero": "09",
+ "titre": "Et si le Débarquement avait échoué ?",
+ "sous_titre": "5 juin 1944 : Eisenhower lance le Débarquement et écrit le communiqué de sa défaite. Et s’il avait dû le lire ?",
+ "description": "Les sources de l’uchronie de Carte & Cachet sur un Débarquement qui échoue (juin 1944), passage par passage.",
+ "verifie": "4 déc. 2026",
+ "mise_a_jour": "4 déc. 2026",
+ "avertissement": "Uchronie. Jusqu’à la bascule (4:19), tout est authentique ; ensuite, la vidéo raconte un monde qui n’a pas eu lieu, d’après les historiens qui l’ont imaginé, et les documents marqués « Uchronie » sont inventés pour elle. Après la bascule, la page source les faits réels et les avis de chaque historien, qui restent des avis. Les citations sont traduites de l’anglais par la chaîne.",
+ "image_partage": "debarquement.jpg",
+ "image_entete": "debarquement.jpg",
+ "image_alt": "Miniature de la vidéo : « Sa défaite était déjà écrite », le message manuscrit d’Eisenhower, daté « July 5 » entouré de rouge, posé sur une carte de la Manche avec un cachet de cire sur Portsmouth.",
+ "titre_rapports": "Les documents d’époque",
+ "parties": [
+  {
+   "id": "video",
+   "numero": 1,
+   "nom": "Et si le Débarquement avait échoué ?",
+   "mise_en_ligne": "6 janv. 2027",
+   "youtube": "XXXXXXXXXXX",
+   "miniature": "debarquement.jpg",
+   "note": "",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "Le message en cas d’échec",
+     "items": [
+      {
+       "texte": "Le 5 juin 1944, vers 4 h, à Southwick House, près de Portsmouth, Eisenhower donne l’ordre du Débarquement ; l’heure varie selon les témoins (4 h, 4 h 15, 4 h 30).",
+       "sources": [
+        [
+         "prologue"
+        ]
+       ]
+      },
+      {
+       "texte": "Dans la journée, il écrit à la main, sur une feuille de bloc-notes, un message pour le cas où le Débarquement échouerait : « Our landings in the Cherbourg-Havre area have failed to gain a satisfactory foothold and I have withdrawn the troops. »",
+       "sources": [
+        [
+         "nara"
+        ],
+        [
+         "eisenhowerLib"
+        ]
+       ]
+      },
+      {
+       "texte": "Dernière phrase : « If any blame or fault attaches to the attempt it is mine alone. » Les traductions de la vidéo sont celles de la chaîne.",
+       "sources": [
+        [
+         "nara"
+        ]
+       ]
+      },
+      {
+       "texte": "Le message n’a jamais été rendu public. Eisenhower l’a daté par erreur du 5 juillet ; en 1966, il annote : « This was written about June 5. The July 5 date must have been a careless error. »",
+       "sources": [
+        [
+         "bochum"
+        ],
+        [
+         "eisenhowerLib"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:53",
+     "titre": "Le météorologue",
+     "items": [
+      {
+       "texte": "Il faut une marée basse peu après l’aube, de la lune pour les parachutistes, une mer et un ciel assez calmes : en juin 1944, seuls les 5, 6 et 7 conviennent ; la fenêtre suivante tombe autour du 19 (du 18 au 20 ou du 19 au 21 selon les sources).",
+       "sources": [
+        [
+         "metoffice"
+        ],
+        [
+         "iwmDelay"
+        ],
+        [
+         "ambroseWhatIf"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 3 juin au soir, le météorologue en chef, James Stagg, annonce une tempête ; le 4 au matin, Eisenhower repousse tout de 24 heures.",
+       "sources": [
+        [
+         "metoffice"
+        ],
+        [
+         "rmets"
+        ],
+        [
+         "prologue"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:41",
+     "titre": "La prévision de Stagg",
+     "items": [
+      {
+       "texte": "Le 4 juin à 21 h 30, à Southwick House : un navire, à environ 600 milles à l’ouest de l’Irlande, a relevé une remontée de la pression ; Stagg annonce une accalmie d’environ 36 heures, sans garantie.",
+       "sources": [
+        [
+         "rmets"
+        ],
+        [
+         "metoffice"
+        ],
+        [
+         "prologue"
+        ]
+       ]
+      },
+      {
+       "texte": "Eisenhower dit que l’ordre doit être donné ; les navires les plus lents appareillent à titre provisoire, et la décision finale attend le matin.",
+       "sources": [
+        [
+         "prologue"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:15",
+     "titre": "L’ordre, et le message",
+     "items": [
+      {
+       "texte": "Le 5 juin vers 4 h, Stagg confirme ; Montgomery, Ramsay et Leigh-Mallory sont pour ; Eisenhower donne l’ordre.",
+       "sources": [
+        [
+         "prologue"
+        ],
+        [
+         "metoffice"
+        ]
+       ]
+      },
+      {
+       "texte": "Ses mots exacts ne sont pas connus : quatre témoins les rapportent, chacun autrement, et Eisenhower lui-même en a donné une dizaine de versions.",
+       "sources": [
+        [
+         "prologue"
+        ]
+       ]
+      },
+      {
+       "texte": "Sur le message, « the troops have been withdrawn » est barré et remplacé par « I have withdrawn the troops ».",
+       "sources": [
+        [
+         "nara"
+        ],
+        [
+         "commonsMsg"
+        ]
+       ]
+      },
+      {
+       "texte": "Le soir, il rend visite aux parachutistes de la 101e division aéroportée.",
+       "sources": [
+        [
+         "prologue"
+        ],
+        [
+         "eisenhowerLib"
+        ]
+       ]
+      },
+      {
+       "texte": "Les météorologues allemands jugent la mer trop forte pour un débarquement ; Rommel est parti en Allemagne, pour l’anniversaire de sa femme, le 6, et pour voir Hitler.",
+       "sources": [
+        [
+         "metoffice"
+        ],
+        [
+         "ambroseDday"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:02",
+     "titre": "Omaha Beach",
+     "items": [
+      {
+       "texte": "Devant Omaha, 29 chars amphibies du 741e bataillon sont mis à l’eau à environ 6 000 yards (5,5 km) du rivage ; 2 atteignent la plage.",
+       "sources": [
+        [
+         "culture"
+        ]
+       ]
+      },
+      {
+       "texte": "Bradley, à bord de l’Augusta : « Privately, I considered evacuating the beachhead and directing the follow-up troops to Utah Beach or the British beaches. » Le livre a été écrit par Clay Blair après la mort de Bradley (1981), d’après ses papiers et ses entretiens.",
+       "sources": [
+        [
+         "bradley",
+         "p. 251"
+        ]
+       ]
+      },
+      {
+       "texte": "Le message de 13 h 30, qui annonce que les hommes montent vers les hauteurs, vient du général Gerow (Ve corps).",
+       "sources": [
+        [
+         "bradley"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:41",
+     "titre": "La tempête du 19 juin",
+     "items": [
+      {
+       "texte": "Le soir du 6 juin, environ 156 000 hommes ont débarqué ou sauté sur la Normandie ; environ 4 400 morts alliés (4 414 selon l’estimation de la National D-Day Memorial Foundation).",
+       "sources": [
+        [
+         "iwmDelay"
+        ],
+        [
+         "ddmf"
+        ]
+       ]
+      },
+      {
+       "texte": "Du 19 au 22 juin, une tempête détruit le port artificiel d’Omaha (Mulberry A) ; celui d’Arromanches résiste.",
+       "sources": [
+        [
+         "iwmDelay"
+        ],
+        [
+         "metoffice"
+        ]
+       ]
+      },
+      {
+       "texte": "Rapport de Stagg du 21 juin : un vent « almost continuously prohibitive » pour débarquer ; Eisenhower y ajoute à la main : « Thanks — & thank the gods of war we went when we did! ».",
+       "sources": [
+        [
+         "staggReport"
+        ],
+        [
+         "metoffice"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:19",
+     "titre": "La bascule",
+     "items": [
+      {
+       "texte": "Le scénario est celui de Stephen Ambrose, « D Day Fails: Atomic Alternatives in Europe », dans What If? (1999) : une tempête qui ne se calme pas le 6 juin. Pour lui, une uchronie ne tient que si une force échappe aux hommes, ici le temps.",
+       "sources": [
+        [
+         "ambroseWhatIf",
+         "p. 343-345"
+        ]
+       ]
+      },
+      {
+       "texte": "Ambrose voit dans la prévision de Stagg autant d’intuition que de science.",
+       "sources": [
+        [
+         "ambroseWhatIf"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:55",
+     "titre": "Le 6 juin dans la tempête",
+     "items": [
+      {
+       "texte": "Les barges ballottées, les parachutistes dispersés, les vagues suivantes annulées, les hommes débarqués tués ou faits prisonniers comme à Dieppe en 1942 : le scénario d’Ambrose.",
+       "sources": [
+        [
+         "ambroseWhatIf"
+        ]
+       ]
+      },
+      {
+       "texte": "Le communiqué rendu public le soir du 6 juin est un document inventé pour la vidéo ; il reprend le vrai texte du message, dont la phrase « My decision to attack at this time and place was based upon the best information available ».",
+       "sources": [
+        [
+         "nara"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:36",
+     "titre": "Ni Eisenhower, ni plan de rechange",
+     "items": [
+      {
+       "texte": "Pour Ambrose, Eisenhower perd son commandement, et il le savait ; les Américains, qui apportent « the major contribution », ne veulent pas de Montgomery ; il cite Patton ou Marshall pour le remplacer.",
+       "sources": [
+        [
+         "ambroseWhatIf"
+        ]
+       ]
+      },
+      {
+       "texte": "Pas de plan de rechange, et un enlisement dans la vallée du Rhône après le débarquement de Provence, comme en Italie : Ambrose. « Paris reste occupé » est la déduction de la vidéo à partir de ce scénario.",
+       "sources": [
+        [
+         "ambroseWhatIf"
+        ]
+       ]
+      },
+      {
+       "texte": "Un second débarquement au nord, « probably not before 1945 » pour Max Hastings ; au moins un an plus tard, jusqu’à « well into the summer of 1945 », pour Alistair Horne.",
+       "sources": [
+        [
+         "hastings"
+        ],
+        [
+         "deste"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:28",
+     "titre": "Londres et les V1",
+     "items": [
+      {
+       "texte": "Les premières V1 partent vers Londres le 13 juin 1944, depuis le nord de la France ; dans la réalité, les tirs depuis la France cessent début septembre, quand l’avance alliée atteint les rampes.",
+       "sources": [
+        [
+         "britannicaV1"
+        ],
+        [
+         "herodoteV1"
+        ]
+       ]
+      },
+      {
+       "texte": "Pour Ambrose, le gouvernement Churchill aurait pu tomber ; pour Horne, l’Angleterre aurait été « hammered » par les armes V.",
+       "sources": [
+        [
+         "ambroseWhatIf"
+        ],
+        [
+         "deste"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:43",
+     "titre": "Jusqu’où l’Armée rouge ?",
+     "items": [
+      {
+       "texte": "Le 20 mars 1944, Hitler dit à ses commandants de l’Ouest qu’une invasion repoussée ne serait pas retentée et que 45 divisions pourraient partir vers l’est (cité par Ambrose).",
+       "sources": [
+        [
+         "ambroseDday",
+         "chap. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "En juin 1944, 58 divisions allemandes sont en France, en Belgique et aux Pays-Bas.",
+       "sources": [
+        [
+         "iwmGerman"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 22 juin 1944, l’Armée rouge lance l’opération Bagration contre le groupe d’armées Centre.",
+       "sources": [
+        [
+         "wikiBagration"
+        ]
+       ]
+      },
+      {
+       "texte": "Pour Hastings, il est « profoundly unlikely, indeed almost impossible » qu’un échec ait changé l’issue de la guerre ; Carlo D’Este juge « not inconceivable » une impasse sanglante à l’est ; Ambrose envisage un nouvel accord entre Staline et Hitler.",
+       "sources": [
+        [
+         "hastings"
+        ],
+        [
+         "deste"
+        ],
+        [
+         "americanHeritage"
+        ]
+       ]
+      },
+      {
+       "texte": "Jusqu’où ? « Who can say where the Red Army might have ended up? » (Hastings) ; « nowhere short of the Rhine » pour Horne ; une Europe de l’Ouest communiste dans l’un des scénarios d’Ambrose.",
+       "sources": [
+        [
+         "hastings"
+        ],
+        [
+         "deste"
+        ],
+        [
+         "ambroseWhatIf"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:41",
+     "titre": "Une guerre plus longue",
+     "items": [
+      {
+       "texte": "Du 15 mai au 9 juillet 1944, environ 440 000 Juifs sont déportés de Hongrie, la plupart vers Auschwitz-Birkenau, où la majorité est assassinée dans les chambres à gaz dès l’arrivée.",
+       "sources": [
+        [
+         "ushmmHu"
+        ]
+       ]
+      },
+      {
+       "texte": "Les gazages cessent début novembre 1944 ; l’Armée rouge libère le camp le 27 janvier 1945.",
+       "sources": [
+        [
+         "nww2"
+        ],
+        [
+         "ushmm1945"
+        ]
+       ]
+      },
+      {
+       "texte": "Pour Alistair Horne, un échec en Normandie aurait laissé aux nazis le temps d’achever ce qu’ils appelaient la « solution finale » (cité par Carlo D’Este).",
+       "sources": [
+        [
+         "deste"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:20",
+     "titre": "La bombe, une hypothèse",
+     "items": [
+      {
+       "texte": "Mémo du général Groves du 30 décembre 1944, présenté au président : la première bombe sera prête « about 1 August 1945 ».",
+       "sources": [
+        [
+         "frus"
+        ]
+       ]
+      },
+      {
+       "texte": "La question de Roosevelt (l’utiliser contre l’Allemagne) ne vient que du récit de Groves, après la guerre ; il dit avoir répondu que ce serait « very difficult », et aucun plan précis n’a été fait.",
+       "sources": [
+        [
+         "wellerstein"
+        ]
+       ]
+      },
+      {
+       "texte": "Horne : les premières bombes « almost certainly » sur l’Allemagne à l’été 1945 (d’après D’Este) ; Ambrose l’écrit dans D-Day (1994).",
+       "sources": [
+        [
+         "deste"
+        ],
+        [
+         "ambroseDday",
+         "chap. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "En 1964, Eisenhower raye d’un article du Spiegel, avant sa publication, la phrase selon laquelle les Alliés auraient lancé des bombes atomiques sur l’Allemagne si l’invasion avait échoué.",
+       "sources": [
+        [
+         "prologue",
+         "p. 40"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:21",
+     "titre": "Ce qu’il reste du message",
+     "items": [
+      {
+       "texte": "Le 11 juillet 1944, Eisenhower montre le message à son aide de camp Harry Butcher ; il dit en avoir écrit un pour chaque débarquement et avoir déchiré les autres ; Butcher le colle dans son journal.",
+       "sources": [
+        [
+         "butcher"
+        ],
+        [
+         "bochum"
+        ]
+       ]
+      },
+      {
+       "texte": "Sur la feuille, trois mots sont barrés (« have been withdrawn »), parmi d’autres ratures.",
+       "sources": [
+        [
+         "nara"
+        ],
+        [
+         "commonsMsg"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
+  }
+ ],
+ "rapports": [
+  {
+   "pays": "Archives nationales américaines",
+   "date": "5 juin 1944",
+   "nom": "Le message « In case of failure »",
+   "resume": "La feuille manuscrite d’Eisenhower, datée par erreur du 5 juillet, avec ses ratures.",
+   "liens": [
+    [
+     "Catalogue",
+     "nara"
+    ],
+    [
+     "Image",
+     "commonsMsg"
+    ]
+   ]
+  },
+  {
+   "pays": "Met Office",
+   "date": "21 juin 1944",
+   "nom": "Rapport de J. M. Stagg sur le temps du 17 au 21 juin",
+   "resume": "Le vent de la fenêtre suivante, « almost continuously prohibitive », et la note d’Eisenhower.",
+   "liens": [
+    [
+     "PDF",
+     "staggReport"
+    ]
+   ]
+  },
+  {
+   "pays": "Foreign Relations of the United States",
+   "date": "30 décembre 1944",
+   "nom": "Mémo du général Groves",
+   "resume": "La première bombe atomique annoncée pour « about 1 August 1945 ».",
+   "liens": [
+    [
+     "Document 262",
+     "frus"
+    ]
+   ]
+  }
+ ],
+ "plus_loin": [],
+ "visuels": "Cartes, relief, maquettes en 3D et documents marqués « Uchronie » faits pour la vidéo. Archives (domaine public) : le message d’Eisenhower (NARA 186470) ; Eisenhower et les parachutistes de la 101e aéroportée, 5 juin 1944 (U.S. Army Signal Corps, Library of Congress, cph.3a26521) ; « Into the Jaws of Death », Robert F. Sargent (U.S. Coast Guard, NARA 26-G-2343) ; Bradley et l’amiral Kirk sur l’Augusta (U.S. Navy, 80-G-252940) ; carte de situation du 6 juin 1944 (Library of Congress, 2004629028) ; la tempête de juin 1944 (U.S. Coast Guard, NARA 26-G-2963) ; le mémo du général Groves (FRUS, doc. 262). Portraits (domaine public) : Eisenhower (U.S. Army Signal Corps, USA C-2175), James Stagg (RAF, Imperial War Museum, CH 14235), Leslie Groves (NARA 535931), Harry Butcher (U.S. Army Signal Corps, 111-SC-27259). Cartes météo des 4 et 5 juin 1944 et rapport de Stagg : © Crown copyright, Met Office, Open Government Licence v3.0. Littoral © OpenStreetMap contributors ; Natural Earth. Relief : AWS Terrain Tiles (SRTM et GMTED2010, USGS ; ETOPO1, NOAA ; EU-DEM, Copernicus ; Environment Agency 2015). Papier : ambientCG (CC0).",
+ "corrections": [],
+ "sources": {
+  "nara": {
+   "nom": "Archives nationales américaines, le message « In case of failure » (NAID 186470)",
+   "domaine": "catalog.archives.gov",
+   "url": "https://catalog.archives.gov/id/186470",
+   "officielle": true
+  },
+  "eisenhowerLib": {
+   "nom": "Eisenhower Presidential Library, documents du Débarquement",
+   "domaine": "eisenhowerlibrary.gov",
+   "url": "https://www.eisenhowerlibrary.gov/research/online-documents/world-war-ii-d-day-invasion-normandy",
+   "officielle": true
+  },
+  "bochum": {
+   "nom": "Ruhr-Universität Bochum, recueil de sources : le message et la note de 1966",
+   "domaine": "ruhr-uni-bochum.de",
+   "url": "https://www.ruhr-uni-bochum.de/gna/Quellensammlung/09/09_eisenhowersorderoftheday_1944_failuremessage_bild2.html",
+   "langue": "DE"
+  },
+  "commonsMsg": {
+   "nom": "Wikimedia Commons, le manuscrit du message",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Eisenhowerfailurenoticeoverlord.jpg"
+  },
+  "prologue": {
+   "nom": "Archives nationales américaines, « OK, We’ll Go », Prologue, printemps 2014",
+   "domaine": "archives.gov",
+   "url": "https://www.archives.gov/publications/prologue/2014/spring/d-day-ok-well-go",
+   "officielle": true
+  },
+  "metoffice": {
+   "nom": "Met Office, la prévision du Débarquement",
+   "domaine": "metoffice.gov.uk",
+   "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/met-office-d-day-weather-forecast",
+   "officielle": true
+  },
+  "rmets": {
+   "nom": "Royal Meteorological Society, « How a weather forecast made history »",
+   "domaine": "rmets.org",
+   "url": "https://rmets.org/resource/how-weather-forecast-made-history-d-day-landings"
+  },
+  "iwmDelay": {
+   "nom": "Imperial War Museum, « How D-Day was delayed by a weather forecast »",
+   "domaine": "iwm.org.uk",
+   "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-delayed-by-a-weather-forecast"
+  },
+  "iwmGerman": {
+   "nom": "Imperial War Museum, « The German response to D-Day »",
+   "domaine": "iwm.org.uk",
+   "url": "https://www.iwm.org.uk/history/second-world-war/d-day/the-german-response-to-d-day"
+  },
+  "staggReport": {
+   "nom": "Met Office, rapport de J. M. Stagg du 21 juin 1944, avec la note d’Eisenhower",
+   "domaine": "metoffice.gov.uk",
+   "url": "https://www.metoffice.gov.uk/api/assets/file/stagg_papers_210644_god_of_war_notepdf?prefix=assets",
+   "officielle": true,
+   "pdf": true
+  },
+  "ambroseWhatIf": {
+   "nom": "Stephen E. Ambrose, « D Day Fails: Atomic Alternatives in Europe », dans Robert Cowley (dir.), What If?, Putnam, 1999, p. 341 et suivantes",
+   "domaine": "livre"
+  },
+  "ambroseDday": {
+   "nom": "Stephen E. Ambrose, D-Day, June 6, 1944, Simon & Schuster, 1994",
+   "domaine": "livre"
+  },
+  "americanHeritage": {
+   "nom": "Stephen E. Ambrose, « When Ike Said “Okay, Let’s Go” », American Heritage, mai-juin 1998",
+   "domaine": "americanheritage.com",
+   "url": "https://www.americanheritage.com/moment-century"
+  },
+  "deste": {
+   "nom": "Carlo D’Este, « What if D-Day Had Failed? », Armchair General, 2005 (avec Alistair Horne, Monty: The Lonely Leader, 1994)",
+   "domaine": "armchairgeneral.com",
+   "url": "https://armchairgeneral.com/?p=2218"
+  },
+  "hastings": {
+   "nom": "Max Hastings, « D-Day: Decisive Moment of the Second World War in the West », conférence du Liddell Hart Centre, King’s College London, 1994",
+   "domaine": "kcl.ac.uk",
+   "url": "https://www.kcl.ac.uk/library/assets/archives/1994-lecture.pdf",
+   "pdf": true
+  },
+  "culture": {
+   "nom": "Ministère de la Culture, archéologie des épaves du Débarquement, « Des chars qui flottent »",
+   "domaine": "archeologie.culture.gouv.fr",
+   "url": "https://archeologie.culture.gouv.fr/epaves-debarquement/en/des-chars-qui-flottent",
+   "officielle": true
+  },
+  "bradley": {
+   "nom": "Omar N. Bradley et Clay Blair, A General’s Life, 1983",
+   "domaine": "livre"
+  },
+  "ddmf": {
+   "nom": "National D-Day Memorial Foundation, estimation des morts alliés du 6 juin 1944",
+   "domaine": "estimation"
+  },
+  "frus": {
+   "nom": "Foreign Relations of the United States, Malte et Yalta, doc. 262 : mémo du général Groves (30 décembre 1944)",
+   "domaine": "history.state.gov",
+   "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d262",
+   "officielle": true
+  },
+  "wellerstein": {
+   "nom": "Alex Wellerstein, Restricted Data (blog d’histoire du nucléaire)",
+   "domaine": "blog.nuclearsecrecy.com",
+   "url": "https://blog.nuclearsecrecy.com/?p=4581"
+  },
+  "ushmmHu": {
+   "nom": "United States Holocaust Memorial Museum, la déportation des Juifs de Hongrie",
+   "domaine": "encyclopedia.ushmm.org",
+   "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/deportation-of-hungarian-jews"
+  },
+  "ushmm1945": {
+   "nom": "United States Holocaust Memorial Museum, dates clés de 1945",
+   "domaine": "encyclopedia.ushmm.org",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/1945-key-dates"
+  },
+  "nww2": {
+   "nom": "The National WWII Museum, « The Liberation of Auschwitz »",
+   "domaine": "nationalww2museum.org",
+   "url": "https://www.nationalww2museum.org/war/articles/liberation-auschwitz"
+  },
+  "butcher": {
+   "nom": "Harry C. Butcher, My Three Years with Eisenhower, 1946, entrée du 11 juillet 1944",
+   "domaine": "livre"
+  },
+  "britannicaV1": {
+   "nom": "Encyclopædia Britannica, « V-1 missile »",
+   "domaine": "britannica.com",
+   "url": "https://www.britannica.com/technology/V-1-missile"
+  },
+  "herodoteV1": {
+   "nom": "Hérodote, « 13 juin 1944 : premières V1 sur Londres »",
+   "domaine": "herodote.net",
+   "url": "https://www.herodote.net/13_juin_1944-evenement-19440613.php",
+   "langue": "FR"
+  },
+  "wikiBagration": {
+   "nom": "Wikipédia, « Opération Bagration »",
+   "domaine": "fr.wikipedia.org",
+   "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Bagration",
+   "langue": "FR"
+  }
+ }
+}
