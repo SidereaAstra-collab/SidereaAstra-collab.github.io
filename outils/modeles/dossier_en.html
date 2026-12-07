@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% from "morceaux_en.html" import entete, pied, correction %}
+{% block corps %}
+{{ entete(chaine) }}
+<main>
+<section class="wrap hero{{ '' if (d.illustration or d.image_entete) else ' sans-image' }}">
+<div class="hero-text">
+{% set mot_max = d.titre.split(' ')|map('length')|max %}<h1{% if d.titre|length > 20 %} class="long tres-long"{% elif d.titre|length > 12 or mot_max > 7 %} class="long"{% endif %}>{% for mot in d.titre.split(' ') %}<span class="mot">{{ mot }}</span>{{ ' ' if not loop.last }}{% endfor %}</h1>
+<p class="sub">{{ d.sous_titre }}</p>
+<p class="meta">{{ d.unite }}&nbsp;{{ d.numero }}{% if d.parties|length > 1 %}, in {{ d.parties|length|en_mots }} videos{% endif %}. {{ d.nb_sources }} sources, checked {{ d.verifie|nbsp }}.</p>
+{% if d.avertissement %}<p class="note">{{ d.avertissement }}</p>{% endif %}
+{% if d.suivi %}<p class="signal-maj"><a href="#mise-a-jour">{{ d.suivi.titre }}</a></p>{% endif %}
+{% if d.nb_corrections %}<p class="signal-corr"><a href="#corrections">{{ 'One correction' if d.nb_corrections == 1 else d.nb_corrections ~ ' corrections' }} since publication</a></p>{% endif %}
+</div>
+{% if d.illustration %}<img class="hero-art" src="/assets/img/{{ d.illustration }}" alt="{{ d.image_alt }}" width="1072" height="480">{% elif d.image_entete and d.parties|length == 1 %}{% set p0 = d.parties[0] %}<div class="hero-video" data-video="{{ p0.youtube }}" data-titre="{{ p0.nom }}">
+<div class="hero-cadre"><a class="hero-lien" href="https://www.youtube.com/watch?v={{ p0.youtube }}" rel="noopener"><img class="hero-img" src="/assets/img/{{ d.image_entete }}" alt="{{ d.image_alt }}" width="960" height="540"></a></div>
+<p class="hero-legende"><a class="hero-lire" href="https://www.youtube.com/watch?v={{ p0.youtube }}" rel="noopener"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true"><path d="M0.5 0.8L7.5 5L0.5 9.2Z" fill="currentColor"/></svg>Watch the video</a></p>
+</div>{% elif d.image_entete %}<img class="hero-img" src="/assets/img/{{ d.image_entete }}" alt="{{ d.image_alt }}" width="960" height="540">{% endif %}
+</section>
+
+{% if d.suivi %}<section id="mise-a-jour" class="wrap suivi" aria-labelledby="suivi-titre">
+<h2 id="suivi-titre" class="sec-title">{{ d.suivi.titre }}</h2>
+<p class="suivi-intro">{{ d.suivi.intro }}</p>
+<div class="suivi-points">
+{% for pt in d.suivi.points %}<div class="item">
+<p class="dit"><strong>{{ pt.titre }}.</strong> {{ pt.texte }}</p>
+<ul class="srcs">
+{% for src in pt.sources %}<li>{% if src.url %}<a class="src" href="{{ src.url }}" rel="noopener"><span class="src-n">{{ src.nom }}</span><span class="src-m">{{ src.meta }}</span></a>{% else %}<span class="src"><span class="src-n">{{ src.nom }}</span><span class="src-m">{{ src.meta }}</span></span>{% endif %}</li>
+{% endfor %}</ul>
+</div>
+{% endfor %}</div>
+</section>
+
+{% endif %}<section id="sources" class="wrap sources" aria-labelledby="sources-titre">
+<h2 id="sources-titre" class="sec-title">Sources, passage by passage</h2>
+{% if d.parties|length > 1 %}
+<nav class="picker" aria-label="Choose the video">
+{% for p in d.parties %}<a class="pick" href="#{{ p.id }}">
+<img src="/assets/img/{{ p.miniature }}" alt="" width="160" height="90" loading="lazy">
+<span class="pick-txt"><span class="pick-k">Part {{ p.numero }}</span><span class="pick-t">{{ p.nom }}</span></span>
+</a>
+{% endfor %}</nav>
+{% endif %}
+{% for p in d.parties %}
+<section class="part" id="{{ p.id }}" aria-label="{% if d.parties|length > 1 %}Part {{ p.numero }}: {% endif %}{{ p.nom }}">
+<div class="bar">
+<p>{% if p.note %}{{ p.note[:1]|upper }}{{ p.note[1:] }}.{% endif %}</p>
+<div class="bar-act">
+<button type="button" class="btn-voir" data-video="{{ p.youtube }}" data-titre="{{ p.nom }}" hidden>Watch here</button>
+<a href="https://www.youtube.com/watch?v={{ p.youtube }}" rel="noopener">Watch on YouTube</a>
+<button type="button" class="btn-all" hidden>Open all</button>
+</div>
+</div>
+{% for s in p.passages %}
+<details class="pas{{ ' a-corr' if s.corrections }}" id="{{ s.ancre }}">
+<summary>
+<span class="s-t">{{ s.t }}</span>
+<span class="s-title">{{ s.titre }}</span>
+<span class="s-n">{% if s.corrections %}<span class="s-corr">Corrected</span>{% endif %}{{ s.nb }} source{{ 's' if s.nb > 1 }}</span>
+<svg class="chev" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</summary>
+<div class="panel">
+{% for c in s.corrections %}{{ correction(c) }}
+{% endfor %}{% for it in s['items'] %}<div class="item">
+<p class="dit">{{ it.texte }}</p>
+<ul class="srcs">
+{% for src in it.sources %}<li>{% if src.url %}<a class="src" href="{{ src.url }}" rel="noopener"><span class="src-n">{{ src.nom }}</span><span class="src-m">{{ src.meta }}</span></a>{% else %}<span class="src"><span class="src-n">{{ src.nom }}</span><span class="src-m">{{ src.meta }}</span></span>{% endif %}</li>
+{% endfor %}</ul>
+</div>
+{% endfor %}{% if s.nuances %}<div class="nuance">{% for x in s.nuances %}<p>{% if loop.first %}<strong>Caveat.</strong> {% endif %}{{ x }}</p>{% endfor %}</div>
+{% endif %}<a class="again" href="https://youtu.be/{{ p.youtube }}?t={{ s.secondes }}" data-video="{{ p.youtube }}" data-titre="{{ p.nom }}" data-t="{{ s.secondes }}" rel="noopener"><svg class="ico" width="8" height="10" viewBox="0 0 8 10" aria-hidden="true"><path d="M0.5 0.8L7.5 5L0.5 9.2Z" fill="currentColor"/></svg>Replay this passage at {{ s.t }}</a>
+</div>
+</details>
+{% endfor %}
+</section>
+{% endfor %}
+</section>
+
+{% if d.rapports %}<section class="wrap rapports" aria-labelledby="rapports-titre">
+<h2 id="rapports-titre" class="sec-title">{{ d.titre_rapports if d.titre_rapports else ('The three official reports' if d.rapports|length == 3 else 'The official reports') }}</h2>
+<div class="raps">
+{% for r in d.rapports %}<article class="rap">
+<h3>{{ r.nom }}</h3>
+<p class="rap-k">{{ r.pays }}, {{ r.date|nbsp }}</p>
+<p class="r">{{ r.resume }}</p>
+<p class="rap-links">{% for l in r.liens %}<a href="{{ l.url }}" rel="noopener">{{ l.label }}</a>{% endfor %}</p>
+</article>
+{% endfor %}</div>
+{% if d.plus_loin %}<p class="more">Further reading: {% for l in d.plus_loin %}<a href="{{ l.url }}" rel="noopener">{{ l.label }}</a> ({{ l.nom }}){{ ', ' if not loop.last else '.' }}{% endfor %}</p>{% endif %}
+</section>
+{% endif %}
+
+<section id="corrections" class="wrap corrections" aria-labelledby="corrections-titre">
+<h2 id="corrections-titre" class="sec-title">Corrections</h2>
+{% if d.corrections %}{% for c in d.corrections %}{{ correction(c) }}
+{% endfor %}{% else %}<p class="vide">No corrections so far.</p>{% endif %}
+<p class="signaler">Spotted an error in the video or on this page? Say so in the comments under the video, by email to <a href="mailto:{{ site.contact }}?subject={{ (d.titre ~ ': an error')|urlencode }}">{{ site.contact }}</a>, or <a href="{{ d.lien_signaler }}" rel="noopener">by opening an issue on GitHub</a>. Corrections are published here, in the passage concerned.</p>
+<p class="credits">Images in the video. {{ d.visuels }}</p>
+</section>
+</main>
+{{ pied(chaine) }}
+{% endblock %}

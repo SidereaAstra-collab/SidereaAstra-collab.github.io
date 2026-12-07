@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="{{ lang|default('fr') }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,8 +13,8 @@
 {% endif %}<link rel="stylesheet" href="/assets/site.css?v={{ version }}">
 <link rel="canonical" href="{{ site.url }}{{ chemin }}">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:site_name" content="Les sources">
+<meta property="og:locale" content="{{ locale|default('fr_FR') }}">
+<meta property="og:site_name" content="{{ nom_site|default('Les sources') }}">
 <meta property="og:title" content="{{ titre_page }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ site.url }}{{ chemin }}">

@@ -2,6 +2,7 @@
    Sans JavaScript, la page reste complète : les deux parties s'affichent l'une après l'autre. */
 (function () {
   "use strict";
+  var EN = document.documentElement.lang === "en";
   var parts = Array.prototype.slice.call(document.querySelectorAll(".part"));
   if (!parts.length) { return; }
   var picks = Array.prototype.slice.call(document.querySelectorAll(".pick"));
@@ -26,7 +27,7 @@
     if (!btn) { return; }
     var all = part.querySelectorAll("details.pas");
     var open = part.querySelectorAll("details.pas[open]");
-    btn.textContent = all.length && open.length === all.length ? "Tout fermer" : "Tout ouvrir";
+    btn.textContent = all.length && open.length === all.length ? (EN ? "Close all" : "Tout fermer") : (EN ? "Open all" : "Tout ouvrir");
   }
 
   function fromHash(scroll) {
@@ -95,6 +96,7 @@
    lecteur lui-même si la lecture a déjà été lancée, sinon en le rechargeant calé sur le passage. */
 (function () {
   "use strict";
+  var EN = document.documentElement.lang === "en";
   var boutons = Array.prototype.slice.call(document.querySelectorAll(".btn-voir"));
   var tete = document.querySelector(".hero-video");
   if ((!boutons.length && !tete) || !window.postMessage) { return; }
@@ -105,7 +107,7 @@
     lecteur = document.createElement("div");
     lecteur.className = "lecteur";
     lecteur.setAttribute("role", "region");
-    lecteur.setAttribute("aria-label", "Lecteur de la vidéo");
+    lecteur.setAttribute("aria-label", EN ? "Video player" : "Lecteur de la vidéo");
     var barre = document.createElement("div");
     barre.className = "lecteur-barre";
     titre = document.createElement("span");
@@ -113,7 +115,7 @@
     var fermer = document.createElement("button");
     fermer.type = "button";
     fermer.className = "lecteur-fermer";
-    fermer.textContent = "Fermer";
+    fermer.textContent = EN ? "Close" : "Fermer";
     fermer.addEventListener("click", fermerLecteur);
     barre.appendChild(titre);
     barre.appendChild(fermer);
@@ -142,7 +144,7 @@
     var f = document.createElement("iframe");
     f.src = ORIGINE + "/embed/" + encodeURIComponent(id) + "?enablejsapi=1&rel=0&playsinline=1&origin=" +
       encodeURIComponent(window.location.origin) + (t > 0 ? "&start=" + t : "");
-    f.title = nom + " (lecteur YouTube)";
+    f.title = nom + (EN ? " (YouTube player)" : " (lecteur YouTube)");
     f.setAttribute("allow", "encrypted-media; picture-in-picture; fullscreen");
     f.setAttribute("allowfullscreen", "");
     f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");

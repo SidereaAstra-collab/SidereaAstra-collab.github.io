@@ -43,6 +43,8 @@ def secondes(t):
     return s
 
 
+# Langue d'une source, dite seulement quand elle n'est pas celle de la page.
+LANGUES_EN = {"EN": "", "FR": "in French", "DE": "in German", "ES": "in Spanish", "IT": "in Italian", "JA": "in Japanese", "KO": "in Korean", "NL": "in Dutch", "PT": "in Portuguese", "RO": "in Romanian", "RU": "in Russian", "UK": "in Ukrainian"}
 LANGUES = {"EN": "en anglais", "FR": "", "DE": "en allemand", "ES": "en espagnol", "IT": "en italien", "JA": "en japonais", "KO": "en coréen", "NL": "en néerlandais", "PT": "en portugais", "RO": "en roumain", "RU": "en russe", "UK": "en ukrainien"}
 
 
@@ -72,6 +74,8 @@ def preparer_dossier(d, chaine, site):
         d.setdefault(cle, "")
     d.setdefault("suivi", None)
     d["chaine"] = chaine
+    en = chaine.get("lang") == "en"
+    langues = LANGUES_EN if en else LANGUES
     S = d["sources"]
     urls = set()
 
@@ -83,7 +87,7 @@ def preparer_dossier(d, chaine, site):
         morceaux = [b["domaine"]]
         if precision:
             morceaux.append(precision)
-        langue = LANGUES.get(b.get("langue", "EN"), "")
+        langue = langues.get(b.get("langue", "EN"), "")
         if langue:
             morceaux.append(langue)
         if b.get("pdf"):
@@ -140,8 +144,11 @@ def preparer_dossier(d, chaine, site):
     d["nb_sources"] = len(urls)
     # Unité du dossier : celle de la chaîne (« Dossier n° », « Épisode »), sauf pour un hors-série (« unite » dans le fichier du dossier).
     d["unite"] = d.get("unite") or chaine["unite"]
-    titre = "%s, %s %s de %s : les sources" % (d["titre"], d["unite"].lower(), d["numero"], chaine["nom"])
-    d["lien_signaler"] = "%s/issues/new?title=%s" % (site["depot"], (d["titre"] + " : ").replace(" ", "%20").replace(":", "%3A"))
+    if en:
+        titre = "%s, %s %s of %s: sources" % (d["titre"], d["unite"], d["numero"], chaine["nom"])
+    else:
+        titre = "%s, %s %s de %s : les sources" % (d["titre"], d["unite"].lower(), d["numero"], chaine["nom"])
+    d["lien_signaler"] = "%s/issues/new?title=%s" % (site["depot"], (d["titre"] + (": " if en else " : ")).replace(" ", "%20").replace(":", "%3A"))
     d["titre_page"] = titre
     # Les sources déclarées mais jamais citées sont signalées (pas bloquantes).
     citees = set()
@@ -162,11 +169,16 @@ def main():
     env.globals["site"] = site
     env.filters["nbsp"] = lambda x: str(x).replace(" ", "\u00a0")
     env.filters["en_lettres"] = lambda n: {1: "une", 2: "deux", 3: "trois", 4: "quatre", 5: "cinq"}.get(n, str(n))
+    env.filters["en_mots"] = lambda n: {1: "one", 2: "two", 3: "three", 4: "four", 5: "five"}.get(n, str(n))
     version = time.strftime("%Y%m%d%H%M")
     commun = {"version": version, "image": None, "script": False}
     erreurs = []
+    # Les chaînes en anglais (« lang »: "en", sous /mecanique-du-pire/en/) ont leurs propres gabarits (*_en.html) ;
+    # les pages communes (accueil, corrections, mentions, 404) restent celles des chaînes françaises.
+    toutes = site["chaines"]
+    site["chaines"] = [c for c in toutes if c.get("lang", "fr") == "fr"]
 
-    for c in site["chaines"]:
+    for c in toutes:
         c["liste"] = []
         for slug in c["dossiers"]:
             fichier = os.path.join(DONNEES, c["slug"], slug + ".json")
@@ -179,8 +191,26 @@ def main():
         print("\n".join(erreurs))
         sys.exit(1)
 
-    for c in site["chaines"]:
+    for c in toutes:
         if not c["liste"]:
+            continue
+        if c.get("lang") == "en":
+            en = dict(lang="en", locale="en_US", nom_site="Sources")
+            for d in c["liste"]:
+                chemin = "/%s/%s/" % (c["slug"], d["slug"])
+                html = env.get_template("dossier_en.html").render(
+                    dict(commun, **en), d=d, chaine=c, theme=c["theme"], chemin=chemin, titre_page=d["titre_page"],
+                    description=d["description"], image=d.get("image_partage") or d.get("image_entete"), script=True)
+                ecrire(chemin.strip("/") + "/index.html", html)
+            chemin = "/%s/" % c["slug"]
+            ecrire(chemin.strip("/") + "/index.html", env.get_template("chaine_en.html").render(
+                dict(commun, **en), chaine=c, theme=c["theme"], chemin=chemin,
+                titre_page="%s · the files and their sources" % c["nom"],
+                description="Sources for the files of %s, passage by passage." % c["nom"]))
+            chemin = "/%s/legal/" % c["slug"]
+            ecrire(chemin.strip("/") + "/index.html", env.get_template("legal_en.html").render(
+                dict(commun, **en), chaine=c, theme=c["theme"], chemin=chemin,
+                titre_page="Legal notice · %s sources" % c["nom"], description="Legal notice of the sources site."))
             continue
         for d in c["liste"]:
             chemin = "/%s/%s/" % (c["slug"], d["slug"])
@@ -218,7 +248,7 @@ def main():
     ecrire("404.html", env.get_template("404.html").render(
         commun, theme="neutre", chemin="/404.html", titre_page="Page introuvable · Les sources",
         description="Page introuvable."))
-    for c in site["chaines"]:
+    for c in toutes:
         for d in c["liste"]:
             print("%s · %s : %d sources en ligne" % (c["nom"], d["titre"], d["nb_sources"]))
 

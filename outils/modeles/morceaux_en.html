@@ -1,0 +1,41 @@
+{# English pages (Worst-Case Mechanics): header, footer and correction, in the identity of La mécanique du pire. #}
+{% from "morceaux.html" import marque_mdp %}
+
+{% macro entete(chaine) -%}
+<header class="top">
+<div class="wrap">
+<a class="brand" href="/{{ chaine.slug }}/" aria-label="Worst-Case Mechanics, all files">{{ marque_mdp() }}<span class="brand-name"><em>Worst-Case</em> Mechanics</span></a>
+<nav class="nav" aria-label="Site navigation">
+<a class="nav-opt" href="/{{ chaine.slug }}/">Files</a>
+{% if chaine.youtube %}<a href="{{ chaine.youtube }}" rel="noopener">YouTube</a>
+{% endif %}</nav>
+</div>
+</header>
+{%- endmacro %}
+
+{% macro pied(chaine) -%}
+<footer class="foot">
+<div class="wrap">
+<span class="brand-name"><em>Worst-Case</em> Mechanics</span>
+<nav class="nav" aria-label="Site links">
+<a href="/{{ chaine.slug }}/">All files</a>
+{% if chaine.youtube %}<a href="{{ chaine.youtube }}" rel="noopener">YouTube</a>
+{% endif %}<a href="/{{ chaine.edition_fr }}/" hreflang="fr">French edition</a>
+<a href="/{{ chaine.slug }}/legal/">Legal notice</a>
+</nav>
+</div>
+</footer>
+{%- endmacro %}
+
+{# A correction, erratum style: what the video says, then what is correct. #}
+{% macro correction(c) -%}
+<div class="corr">
+{% if c.dit %}<dl>
+<dt>In the video{% if c.lien_video %}, at <a href="{{ c.lien_video }}" rel="noopener">{{ c.t_affiche }}</a>{% endif %}</dt>
+<dd class="corr-dit">{{ c.dit }}</dd>
+<dt>What is correct</dt>
+<dd>{{ c.juste }}</dd>
+</dl>{% else %}<p>{{ c.texte }}</p>{% endif %}
+<p class="corr-pied">Corrected on {{ c.date|nbsp }}{% if c.sources %}, based on {% for s in c.sources %}{% if s.url %}<a href="{{ s.url }}" rel="noopener">{{ s.nom }}</a>{% else %}{{ s.nom }}{% endif %}{{ ' and ' if loop.revindex == 2 else (', ' if not loop.last) }}{% endfor %}{% endif %}.</p>
+</div>
+{%- endmacro %}
