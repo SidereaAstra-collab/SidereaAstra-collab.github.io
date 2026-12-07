@@ -2,11 +2,11 @@
  "slug": "tchernobyl",
  "numero": "13",
  "titre": "Tchernobyl",
- "sous_titre": "26 avril 1986, 1 h 23 : le réacteur n° 4 explose au moment où l’on veut l’arrêter. Un dossier en trois parties.",
+ "sous_titre": "26 avril 1986, 1 h 23 : le réacteur n° 4 explose au moment où l’on veut l’arrêter. Un dossier en trois parties : la nuit du test, les 36 heures, puis le nuage et les comptes.",
  "description": "Les sources du dossier de La mécanique du pire sur l’accident de Tchernobyl (26 avril 1986), en trois vidéos, passage par passage.",
- "verifie": "3 déc. 2026",
- "mise_a_jour": "3 déc. 2026",
- "avertissement": "La raison exacte de l’appui sur l’AZ-5 à 1 h 23 min 40 s et la cause de la chute de puissance de 0 h 28 n’ont jamais été établies. Sur les responsabilités, la page rapporte, comme la vidéo, les conclusions datées des rapports (commission soviétique de 1991, INSAG-7 de l’AIEA en 1992) ; la partie 3 y revient.",
+ "verifie": "7 déc. 2026",
+ "mise_a_jour": "7 déc. 2026",
+ "avertissement": "La raison exacte de l’appui sur l’AZ-5 à 1 h 23 min 40 s et la cause de la chute de puissance de 0 h 28 n’ont jamais été établies. Sur les responsabilités, la page rapporte, comme la vidéo, les conclusions datées des rapports (explication soviétique d’août 1986, commission soviétique de 1991, INSAG-7 de l’AIEA en 1992), que la partie 3 met côte à côte. Le bilan humain reste discuté : chaque estimation est donnée avec qui la donne et la population comptée. La phrase « le nuage s’est arrêté à la frontière » n’est attribuée à personne : aucune source ne montre qu’elle ait été prononcée.",
  "illustration": "plaques.jpg",
  "image_partage": "tchernobyl-partie-1.jpg",
  "image_alt": "Quatre plaques percées ; un faisceau rouge passe par un trou de chacune.",
@@ -819,7 +819,7 @@
    "mise_en_ligne": "3 déc. 2026",
    "youtube": "8rDnmISbY5w",
    "miniature": "tchernobyl-partie-2.jpg",
-   "note": "partie 2 sur 3 : la partie 3 sort le lundi 7 décembre",
+   "note": "",
    "passages": [
     {
      "t": "00:00",
@@ -1493,6 +1493,735 @@
      "nuances": []
     }
    ]
+  },
+  {
+   "id": "partie-3",
+   "numero": 3,
+   "nom": "Le nuage et les comptes",
+   "mise_en_ligne": "7 déc. 2026",
+   "youtube": "7-laqA_i_1g",
+   "miniature": "tchernobyl-partie-3.jpg",
+   "note": "",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "« Totalement épargné »",
+     "items": [
+      {
+       "texte": "Le 6 mai 1986, communiqué du ministère de l’Agriculture (réf. 86/CAB/010/RR) : « Le territoire français, en raison de son éloignement, a été totalement épargné par les retombées de radionucléides consécutives à l’accident de la centrale de Tchernobyl ».",
+       "sources": [
+        [
+         "schmitt"
+        ],
+        [
+         "quechoisir"
+        ]
+       ]
+      },
+      {
+       "texte": "Les masses d’air contaminées traversent la France du 30 avril au 5 mai 1986.",
+       "sources": [
+        [
+         "irsn"
+        ],
+        [
+         "irsnF2"
+        ]
+       ]
+      },
+      {
+       "texte": "Les bilans vont de moins de 50 morts directement attribués à l’accident à la mi-2005 (OMS) à plusieurs dizaines de milliers (rapport TORCH, Greenpeace) : voir les passages 07:21 à 08:42.",
+       "sources": [
+        [
+         "who2005"
+        ],
+        [
+         "wikiTorch"
+        ],
+        [
+         "irishtimes"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:33",
+     "titre": "Ce qu’on retient, ce qui a existé",
+     "items": [
+      {
+       "texte": "« Le nuage s’est arrêté à la frontière » ne figure dans aucun communiqué connu : Wikipédia qualifie la phrase d’« apocryphe », et pour l’histoire de l’ASN, « no minister, scientist or journalist ever stated or wrote that the cloud “stopped at the French border” ».",
+       "sources": [
+        [
+         "wikiPellerin"
+        ],
+        [
+         "wikiFrance"
+        ],
+        [
+         "asnCahiers"
+        ]
+       ]
+      },
+      {
+       "texte": "Origines évoquées, sans certitude : une remarque mal comprise sur les mesures de part et d’autre de la frontière, le panneau « STOP » de la météo d’Antenne 2, le communiqué du 6 mai et ses reprises.",
+       "sources": [
+        [
+         "asnCahiers"
+        ],
+        [
+         "futura"
+        ],
+        [
+         "schmitt"
+        ]
+       ]
+      },
+      {
+       "texte": "Le procès de 1987 juge six accusés : des responsables de la centrale et un inspecteur de l’autorité de sûreté.",
+       "sources": [
+        [
+         "wikiInvest"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:56",
+     "titre": "Le 30 avril",
+     "items": [
+      {
+       "texte": "Bulletin météo d’Antenne 2 du 30 avril 1986 : l’anticyclone des Açores « restera jusqu’à vendredi prochain, suffisamment puissant pour offrir une véritable barrière de protection ».",
+       "sources": [
+        [
+         "futura"
+        ],
+        [
+         "wikiFrance"
+        ]
+       ]
+      },
+      {
+       "texte": "Le SCPRI annonce une hausse dans le sud-est le 30 avril à minuit, puis le 1er mai sur l’ensemble du territoire.",
+       "sources": [
+        [
+         "schmitt"
+        ],
+        [
+         "wikiPellerin"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:26",
+     "titre": "Le nuage sur l’Europe",
+     "items": [
+      {
+       "texte": "Les rejets durent une dizaine de jours ; le vent tourne et entraîne le panache dans toutes les directions. Le premier monte vers la Scandinavie, puis il est rabattu vers l’Europe centrale et les Balkans ; ce sont les rejets du 27 avril qui touchent la France, du 30 avril au 5 mai.",
+       "sources": [
+        [
+         "irsn"
+        ]
+       ]
+      },
+      {
+       "texte": "Les contaminations les plus fortes sont en Biélorussie, en Ukraine et en Russie.",
+       "sources": [
+        [
+         "wnaAcc"
+        ],
+        [
+         "unscear2018"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (1:43) : les zones les plus contaminées au césium 137, carte du Handbook of International Economic Statistics de la CIA (1996) ; domaine public, University of Texas Libraries.",
+       "sources": [
+        [
+         "utexas"
+        ]
+       ]
+      },
+      {
+       "texte": "En France, les dépôts suivent les fortes pluies du 1er au 5 mai : l’Est est le plus touché, avec environ 50 000 Bq/m² de césium 137 en Corse et dans l’arrière-pays niçois.",
+       "sources": [
+        [
+         "asnr2025"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:01",
+     "titre": "Le SCPRI et les communiqués",
+     "items": [
+      {
+       "texte": "Le SCPRI (Service central de protection contre les rayonnements ionisants), service du ministère de la Santé, est dirigé par le professeur Pierre Pellerin.",
+       "sources": [
+        [
+         "schmitt"
+        ],
+        [
+         "wikiPellerin"
+        ]
+       ]
+      },
+      {
+       "texte": "29 avril : le SCPRI ne relève « aucune élévation significative ».",
+       "sources": [
+        [
+         "schmitt"
+        ],
+        [
+         "wikiFrance"
+        ]
+       ]
+      },
+      {
+       "texte": "Au journal télévisé (le 29 avril selon Wikipédia ; la vidéo dit « ces jours-là ») : « ça ne menace personne actuellement, sauf, peut-être, dans le voisinage immédiat de l’usine ».",
+       "sources": [
+        [
+         "wikiPellerin"
+        ]
+       ]
+      },
+      {
+       "texte": "30 avril, minuit : « une légère hausse de la radioactivité atmosphérique, non significative pour la santé publique ».",
+       "sources": [
+        [
+         "schmitt"
+        ],
+        [
+         "wikiFrance"
+        ]
+       ]
+      },
+      {
+       "texte": "2 mai : distribuer de l’iode à titre préventif ne serait « neither justified nor appropriate », selon le SCPRI cité par Wikipédia.",
+       "sources": [
+        [
+         "wikiFrance"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:45",
+     "titre": "Le 6 mai",
+     "items": [
+      {
+       "texte": "Le communiqué de l’Agriculture (voir 00:00) ajoute : « A aucun moment les hausses observées de radioactivité n’ont posé le moindre problème d’hygiène publique ».",
+       "sources": [
+        [
+         "schmitt"
+        ]
+       ]
+      },
+      {
+       "texte": "À partir du 6 mai 1986, des recommandations européennes fixent des limites d’iode 131 : 500, 250 puis 100 Bq/l pour les produits laitiers importés et l’alimentation des nourrissons ; 350, 170 puis 100 Bq/kg pour les autres denrées.",
+       "sources": [
+        [
+         "irsnF6"
+        ]
+       ]
+      },
+      {
+       "texte": "« Les salades et autres légumes à feuilles produits dans l’Est ont fréquemment dépassé ces valeurs ».",
+       "sources": [
+        [
+         "irsnF6"
+        ]
+       ]
+      },
+      {
+       "texte": "En Allemagne, le sable de certaines aires de jeux est remplacé.",
+       "sources": [
+        [
+         "euronews2026"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:22",
+     "titre": "Libération et la CRIIRAD",
+     "items": [
+      {
+       "texte": "Le 12 mai 1986, Libération accuse à sa une les pouvoirs publics d’avoir menti (une reproduite par Pierre Schmitt ; le titre exact diffère selon les sources).",
+       "sources": [
+        [
+         "schmitt"
+        ],
+        [
+         "wikiPellerin"
+        ]
+       ]
+      },
+      {
+       "texte": "La CRIIRAD est fondée en mai 1986 à Valence par un groupe de citoyens : une association loi de 1901, d’abord régionale, qui se dote de son propre laboratoire.",
+       "sources": [
+        [
+         "anDesbordes"
+        ],
+        [
+         "lyoncap"
+        ]
+       ]
+      },
+      {
+       "texte": "La phrase du nuage arrêté à la frontière est souvent prêtée à Pierre Pellerin ; aucune source ne montre qu’il l’ait prononcée (voir 00:33).",
+       "sources": [
+        [
+         "wikiPellerin"
+        ],
+        [
+         "asnCahiers"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:46",
+     "titre": "Les doses en France",
+     "items": [
+      {
+       "texte": "ASNR, 2025 : en 1986, les doses efficaces dues aux retombées vont d’environ 10 µSv en Bretagne à quelques centaines de µSv dans l’Est, et « ont pu atteindre 1 000 µSv (1 mSv) » dans huit communes de la côte orientale de la Corse et de l’arrière-pays niçois.",
+       "sources": [
+        [
+         "asnr2025"
+        ]
+       ]
+      },
+      {
+       "texte": "Repère : l’exposition naturelle moyenne en France est de 2,9 à 3 mSv par an.",
+       "sources": [
+        [
+         "irsnExpo"
+        ]
+       ]
+      },
+      {
+       "texte": "L’Institut de veille sanitaire n’a pas mis en évidence de hausse des cancers de la thyroïde attribuable aux retombées. Une étude corse rendue publique en 2013 (université de Gênes, 14 000 dossiers), non publiée dans une revue à comité de lecture, a été critiquée par la ministre de la Santé et par l’IRSN.",
+       "sources": [
+        [
+         "wikiFrance"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:35",
+     "titre": "La justice en France",
+     "items": [
+      {
+       "texte": "En 2001, la CRIIRAD, l’Association française des malades de la thyroïde et des malades portent plainte.",
+       "sources": [
+        [
+         "wikiFrance"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 31 mai 2006, Pierre Pellerin est mis en examen pour « tromperie aggravée » ; il est le seul.",
+       "sources": [
+        [
+         "qdm"
+        ],
+        [
+         "wikiFrance"
+        ]
+       ]
+      },
+      {
+       "texte": "7 septembre 2011 : non-lieu de la chambre de l’instruction de la cour d’appel de Paris.",
+       "sources": [
+        [
+         "mondeDroit"
+        ],
+        [
+         "politis"
+        ],
+        [
+         "qdm"
+        ]
+       ]
+      },
+      {
+       "texte": "20 novembre 2012 : la Cour de cassation rejette les pourvois. Elle approuve la cour d’appel, pour qui, « en l’état des connaissances scientifiques actuelles », aucun lien de causalité certain ne peut être établi, et relève que la tromperie suppose un contrat, dont l’information générale donnée au public ne relève pas.",
+       "sources": [
+        [
+         "lyoncap"
+        ],
+        [
+         "mondeDroit"
+        ],
+        [
+         "corsenet"
+        ]
+       ]
+      },
+      {
+       "texte": "Pierre Pellerin meurt en 2013, à 89 ans ; il n’a jamais été jugé.",
+       "sources": [
+        [
+         "wikiPellerin"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:16",
+     "titre": "Vienne, août 1986",
+     "items": [
+      {
+       "texte": "Du 25 au 29 août 1986, réunion de l’AIEA sur l’accident, à Vienne : l’explication soviétique accuse les opérateurs de « gross violations of operating rules and regulations » ; le premier rapport du groupe consultatif de l’AIEA (INSAG-1) suit en septembre.",
+       "sources": [
+        [
+         "wikiInvest"
+        ]
+       ]
+      },
+      {
+       "texte": "Valeri Legassov conduit la délégation soviétique ; son exposé est jugé « candid, detailed and lengthy ».",
+       "sources": [
+        [
+         "nei"
+        ]
+       ]
+      },
+      {
+       "texte": "Images d’archives (5:20 et 5:29) : la tribune de la réunion (photo IAEA), puis photographes et caméras face à la tribune (photo USFCRFC) ; IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "cC2"
+        ],
+        [
+         "cC3"
+        ]
+       ]
+      },
+      {
+       "texte": "Deux conventions préparées sous l’égide de l’AIEA, sur la notification rapide d’un accident nucléaire et sur l’assistance, sont adoptées le 26 septembre 1986 et entrent en vigueur le 27 octobre 1986.",
+       "sources": [
+        [
+         "iaeaConv"
+        ],
+        [
+         "iaeaDomaratzki"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (vers 5:43) : Hans Blix, directeur général de l’AIEA, sur le site en mai 1988 ; photo USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fC6"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:57",
+     "titre": "Le procès",
+     "items": [
+      {
+       "texte": "Juillet 1987, maison de la culture de Tchernobyl : Viktor Brioukhanov, Nikolaï Fomine et Anatoli Diatlov sont condamnés à 10 ans ; le chef de quart de la centrale à 5 ans, le chef de l’atelier du réacteur à 3 ans, un inspecteur de l’autorité de sûreté à 2 ans.",
+       "sources": [
+        [
+         "wikiInvest"
+        ],
+        [
+         "wikiDyatlov"
+        ],
+        [
+         "wikiBryukhanov"
+        ]
+       ]
+      },
+      {
+       "texte": "Les poursuites contre Akimov, Toptounov et un troisième employé s’arrêtent avec leur mort.",
+       "sources": [
+        [
+         "wikiInvest"
+        ]
+       ]
+      },
+      {
+       "texte": "La presse étrangère n’est admise qu’aux « first and last sessions » (Time, 20 juillet 1987) ; seules les personnes invitées par l’État assistent aux audiences.",
+       "sources": [
+        [
+         "time1987"
+        ],
+        [
+         "wikiDyatlov"
+        ]
+       ]
+      },
+      {
+       "texte": "Étude de la CIA de décembre 1987 : le huis clos visait « probably in an effort to avoid revealing technical testimony that addressed reactor design flaws ».",
+       "sources": [
+        [
+         "ciaSoc"
+        ]
+       ]
+      },
+      {
+       "texte": "Diatlov accuse la conception du réacteur ; il est libéré en 1990 en raison de son état de santé.",
+       "sources": [
+        [
+         "wikiDyatlov"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:48",
+     "titre": "La révision",
+     "items": [
+      {
+       "texte": "Après la commission soviétique de 1991, INSAG-7 (1992) met en avant le défaut des barres et l’instabilité du réacteur, retient que certaines « violations » n’en étaient pas, juge des décisions de la nuit « most ill judged » et pointe une culture de sûreté défaillante.",
+       "sources": [
+        [
+         "insag7",
+         "§ 6 (2), (5) et (6)"
+        ]
+       ]
+      },
+      {
+       "texte": "Après l’accident, les barres d’arrêt d’urgence des réacteurs RBMK descendent en 12 s au lieu de 18.",
+       "sources": [
+        [
+         "insag7"
+        ],
+        [
+         "wnaRbmk"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:21",
+     "titre": "Le bilan humain",
+     "items": [
+      {
+       "texte": "Deux morts la nuit de l’accident, puis 28 morts du syndrome d’irradiation aiguë avant la fin de juillet 1986.",
+       "sources": [
+        [
+         "wnaAcc"
+        ]
+       ]
+      },
+      {
+       "texte": "UNSCEAR, 2018 : environ 20 000 cancers de la thyroïde enregistrés de 1991 à 2015 chez les personnes qui avaient moins de 18 ans en 1986 (Biélorussie, Ukraine, quatre régions de Russie) ; environ un sur quatre est attribuable aux radiations.",
+       "sources": [
+        [
+         "unscear2018"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:55",
+     "titre": "Les estimations",
+     "items": [
+      {
+       "texte": "Forum sur Tchernobyl (OMS, AIEA et d’autres agences de l’ONU), 2005 : jusqu’à 4 000 morts à terme parmi les 600 000 personnes les plus exposées.",
+       "sources": [
+        [
+         "who2005"
+        ]
+       ]
+      },
+      {
+       "texte": "OMS, 2006 : environ 5 000 de plus dans les zones moins contaminées des trois pays.",
+       "sources": [
+        [
+         "wise"
+        ],
+        [
+         "dte"
+        ]
+       ]
+      },
+      {
+       "texte": "CIRC, 2006 : environ 16 000 morts par cancer en Europe d’ici 2065 (fourchette de 6 700 à 38 000), sur 570 millions de personnes dans 40 pays.",
+       "sources": [
+        [
+         "iarc2006"
+        ]
+       ]
+      },
+      {
+       "texte": "Rapport TORCH (2006, Ian Fairlie et David Sumner, à la demande des Verts européens) : 30 000 à 60 000 morts dans le monde.",
+       "sources": [
+        [
+         "wikiTorch"
+        ],
+        [
+         "openDemocracy"
+        ]
+       ]
+      },
+      {
+       "texte": "Greenpeace, 2006 : 93 000 cancers mortels dans le monde, sur 270 000 cancers.",
+       "sources": [
+        [
+         "irishtimes"
+        ],
+        [
+         "hps"
+        ],
+        [
+         "dte"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:42",
+     "titre": "Pourquoi ils divergent",
+     "items": [
+      {
+       "texte": "Au-delà de 4 000, toutes les estimations appliquent un risque à de grandes populations peu exposées : 6,8 millions de personnes, environ 7 mSv, pour l’OMS en 2006 ; 570 millions pour le CIRC.",
+       "sources": [
+        [
+         "nature2006"
+        ],
+        [
+         "iarc2006"
+        ]
+       ]
+      },
+      {
+       "texte": "Depuis 2012, l’UNSCEAR déconseille de multiplier des doses comparables ou inférieures à la radioactivité naturelle par de grandes populations.",
+       "sources": [
+        [
+         "wnn2012"
+        ],
+        [
+         "ecologist2014"
+        ]
+       ]
+      },
+      {
+       "texte": "Avis contraire : pour le comité BEIR VII des Académies nationales des sciences des États-Unis (2005), aucune dose n’est sans risque (« even tiny amounts of radiation cannot be considered safe », Nature, 2006).",
+       "sources": [
+        [
+         "nature2006"
+        ]
+       ]
+      },
+      {
+       "texte": "En Europe, l’excès prévu est d’environ 0,01 % de tous les cancers, un sur dix mille ; hors cancer de la thyroïde, aucune hausse mesurable dans les régions les plus contaminées.",
+       "sources": [
+        [
+         "iarc2006"
+        ],
+        [
+         "nature2006"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:35",
+     "titre": "Aujourd’hui",
+     "items": [
+      {
+       "texte": "Image d’archive (9:36) : Pripiat après l’accident (pas aujourd’hui) ; photo USFCRFC / IAEA Imagebank, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "fB4"
+        ]
+       ]
+      },
+      {
+       "texte": "L’arche est glissée au-dessus du réacteur fin novembre 2016 et achevée en 2019 : 108 m de haut, prévue pour environ cent ans.",
+       "sources": [
+        [
+         "wnn2025"
+        ],
+        [
+         "wnaAcc"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (9:45) : l’arche en place, octobre 2017 ; photo Tim Porter, CC BY-SA 4.0.",
+       "sources": [
+        [
+         "cC7"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 14 février 2025, un drone frappe l’arche, « a strike Ukraine has accused Russia of carrying out » (Al Jazeera) ; les niveaux de radiation restent « normal and stable », selon l’AIEA.",
+       "sources": [
+        [
+         "aljazeera2025"
+        ],
+        [
+         "iaea275"
+        ]
+       ]
+      },
+      {
+       "texte": "AIEA, 5 décembre 2025 : l’arche a « lost its primary safety functions, including the confinement capability », sans « permanent damage to its load-bearing structures or monitoring systems ».",
+       "sources": [
+        [
+         "nucnet2025"
+        ],
+        [
+         "aljazeera2025"
+        ]
+       ]
+      },
+      {
+       "texte": "Conférence de Paris du 9 novembre 2026, organisée par la France, l’Ukraine et la BERD : 303 millions d’euros d’engagements, sur « au moins 500 M€ » jugés nécessaires (environ 500 millions selon l’AFP).",
+       "sources": [
+        [
+         "tresor2026"
+        ],
+        [
+         "cdeAfp"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
   }
  ],
  "rapports": [
@@ -1500,7 +2229,7 @@
    "pays": "AIEA",
    "date": "1992",
    "nom": "INSAG-7, « The Chernobyl Accident: Updating of INSAG-1 »",
-   "resume": "Le rapport du groupe consultatif de l’AIEA pour la sûreté nucléaire, qui révise celui de 1986 ; son annexe I reprend le rapport de la commission soviétique de 1991. La partie 1 cite ses paragraphes.",
+   "resume": "Le rapport du groupe consultatif de l’AIEA pour la sûreté nucléaire, qui révise celui de 1986 ; son annexe I reprend le rapport de la commission soviétique de 1991. Les parties 1 et 3 citent ses paragraphes.",
    "liens": [
     [
      "PDF",
@@ -1547,10 +2276,34 @@
      "ssi"
     ]
    ]
+  },
+  {
+   "pays": "Autorité de sûreté nucléaire et de radioprotection",
+   "date": "24 juin 2025",
+   "nom": "Actualisation de l’évaluation des conséquences radiologiques en France de l’accident de Tchernobyl",
+   "resume": "Les dépôts de 1986 en France et les doses reçues, région par région ; la partie 3 cite son résumé.",
+   "liens": [
+    [
+     "PDF",
+     "asnr2025"
+    ]
+   ]
+  },
+  {
+   "pays": "Centre international de recherche sur le cancer",
+   "date": "2006",
+   "nom": "The Cancer Burden from Chernobyl in Europe",
+   "resume": "L’estimation des cancers dus à l’accident en Europe d’ici 2065, et pourquoi cet excès ne peut pas se mesurer parmi les autres cancers.",
+   "liens": [
+    [
+     "Synthèse",
+     "iarc2006"
+    ]
+   ]
   }
  ],
  "plus_loin": [],
- "visuels": "Hors images d’archives, reconstitutions schématiques faites pour la vidéo ; les plans en 3D (le cœur et les barres, les toits, le cœur à ciel ouvert, le sarcophage) sont illustratifs, pas à l’échelle. Images d’archives créditées passage par passage : photos du fonds de l’AIEA sur Flickr (IAEA Imagebank, photos de la Société ukrainienne d’amitié et de relations culturelles avec l’étranger, USFCRFC), sous licence CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0), et une image du satellite Landsat 5 (USGS, domaine public).",
+ "visuels": "Hors images d’archives, reconstitutions schématiques faites pour la vidéo ; les plans en 3D (le cœur et les barres, les toits, le cœur à ciel ouvert, le sarcophage, l’Europe sous les panaches, Pripiat, l’arche) sont illustratifs, pas à l’échelle (partie 3 : relief d’après les Terrain Tiles d’AWS Open Data, altitudes exagérées 14 fois ; trajets des panaches tracés d’après les directions de l’IRSN, schématiques). Images d’archives créditées passage par passage : photos du fonds de l’AIEA (IAEA Imagebank, sur Flickr et Wikimedia Commons ; photos de l’AIEA ou de la Société ukrainienne d’amitié et de relations culturelles avec l’étranger, USFCRFC), sous licence CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0) ; une image du satellite Landsat 5 (USGS, domaine public) ; une carte de la CIA de 1996 (University of Texas Libraries, domaine public) ; une photo de l’arche par Tim Porter (Wikimedia Commons), sous licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0).",
  "corrections": [],
  "sources": {
   "insag7": {
@@ -1826,6 +2579,268 @@
    "nom": "IAEA Imagebank (Flickr), le réacteur n° 4 détruit, 1986 (USFCRFC, CC BY-SA 2.0)",
    "domaine": "flickr.com",
    "url": "https://www.flickr.com/photos/iaea_imagebank/5613115146"
+  },
+  "asnr2025": {
+   "nom": "ASNR, rapport n° 2025-00253, « Actualisation de l’évaluation des conséquences radiologiques en France de l’accident de Tchernobyl » (24 juin 2025)",
+   "domaine": "asnr.fr",
+   "url": "https://recherche-expertise.asnr.fr/sites/default/files/2025-07/ASNR_Rapport-2025-00253_Actualisation-doses-Tchernobyl-en-France.pdf",
+   "langue": "FR",
+   "officielle": true,
+   "pdf": true
+  },
+  "irsnF2": {
+   "nom": "IRSN, « Les conséquences de l’accident de Tchernobyl en France », fiche 2",
+   "domaine": "irsn.fr",
+   "url": "https://www.irsn.fr/FR/connaissances/Installations_nucleaires/Les-accidents-nucleaires/accident-tchernobyl-1986/librairie-Tchernobyl/Documents/irsn_tchernobyl_fiche2.pdf",
+   "langue": "FR",
+   "officielle": true,
+   "pdf": true
+  },
+  "irsnF6": {
+   "nom": "IRSN, « Les conséquences de l’accident de Tchernobyl en France », fiche 6",
+   "domaine": "irsn.fr",
+   "url": "https://www.irsn.fr/FR/connaissances/Installations_nucleaires/Les-accidents-nucleaires/accident-tchernobyl-1986/librairie-Tchernobyl/Documents/irsn_tchernobyl_fiche6.pdf",
+   "langue": "FR",
+   "officielle": true,
+   "pdf": true
+  },
+  "irsnExpo": {
+   "nom": "IRSN, « Exposition de la population française aux rayonnements ionisants » (bilan 2021)",
+   "domaine": "irsn.fr",
+   "url": "https://www.irsn.fr/FR/Actualites_presse/Communiques_et_dossiers_de_presse/Documents/info_exposition_population-V2021.pdf",
+   "langue": "FR",
+   "officielle": true,
+   "pdf": true
+  },
+  "schmitt": {
+   "nom": "Pierre Schmitt, « Le “nuage” de Tchernobyl se serait arrêté aux frontières » (2006 ; texte en défense du SCPRI, cité seulement pour les dates et les textes des communiqués qu’il reproduit)",
+   "domaine": "sauvonsleclimat.org",
+   "url": "https://www.sauvonsleclimat.org/images/articles/pdf_files/pv_sign/Schmitt-le_nuage_de_Tchernobyl.pdf",
+   "langue": "FR",
+   "pdf": true
+  },
+  "quechoisir": {
+   "nom": "Que Choisir, « 40 ans de Tchernobyl : quand Que Choisir publiait ses propres mesures » (2026)",
+   "domaine": "quechoisir.org",
+   "url": "https://www.quechoisir.org/actualite-40-ans-de-tchernobyl-quand-que-choisir-publiait-ses-propres-mesures-dans-un-numero-special-n175958/",
+   "langue": "FR"
+  },
+  "wikiFrance": {
+   "nom": "Wikipédia (en anglais), « Consequences of the Chernobyl disaster in France »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Consequences_of_the_Chernobyl_disaster_in_France"
+  },
+  "wikiPellerin": {
+   "nom": "Wikipédia, « Pierre Pellerin »",
+   "domaine": "fr.wikipedia.org",
+   "url": "https://fr.wikipedia.org/wiki/Pierre_Pellerin",
+   "langue": "FR"
+  },
+  "asnCahiers": {
+   "nom": "ASN, Les cahiers Histoire de l’ASN n° 1 (2023), version anglaise",
+   "domaine": "asnr.fr",
+   "url": "https://regulation-oversight.asnr.fr/publications/2024/Les-cahiers-Histoire-de-lASN-01-EN/20/",
+   "officielle": true
+  },
+  "futura": {
+   "nom": "Futura, « Tchernobyl : 40 ans après, on a retrouvé le “STOP” de la carte météo française »",
+   "domaine": "futura-sciences.com",
+   "url": "https://www.futura-sciences.com/planete/actualites/tchernobyl-jour-tchernobyl-retrouve-face-stop-carte-meteo-francaise-133979/",
+   "langue": "FR"
+  },
+  "euronews2026": {
+   "nom": "Euronews, « 40 ans de la catastrophe nucléaire de Tchernobyl » (26 avril 2026)",
+   "domaine": "euronews.com",
+   "url": "https://fr.euronews.com/my-europe/2026/04/26/40-ans-de-la-catastrophe-nucleaire-de-tchernobyl-des-animaux-toujours-irradies-aujourdhui",
+   "langue": "FR"
+  },
+  "anDesbordes": {
+   "nom": "Assemblée nationale, commission d’enquête sur la sûreté nucléaire, audition de Roland Desbordes (CRIIRAD), compte rendu",
+   "domaine": "assemblee-nationale.fr",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/cenucl/l15cenucl1718022_compte-rendu.pdf",
+   "langue": "FR",
+   "officielle": true,
+   "pdf": true
+  },
+  "lyoncap": {
+   "nom": "Lyon Capitale, « Tchernobyl : non-lieu pour l’État » (21 novembre 2012)",
+   "domaine": "lyoncapitale.fr",
+   "url": "https://www.lyoncapitale.fr/actualite/tchernobyl-non-lieu-pour-l-etat",
+   "langue": "FR"
+  },
+  "qdm": {
+   "nom": "Le Quotidien du médecin, « Le nuage s’évapore en un non-lieu » (12 septembre 2011)",
+   "domaine": "lequotidiendumedecin.fr",
+   "url": "https://www.lequotidiendumedecin.fr/actus-medicales/sante-publique/le-nuage-sevapore-en-un-non-lieu",
+   "langue": "FR"
+  },
+  "mondeDroit": {
+   "nom": "Le Monde du droit, « Pas de délit de tromperie concernant l’information du public dans l’affaire Tchernobyl »",
+   "domaine": "lemondedudroit.fr",
+   "url": "https://www.lemondedudroit.fr/droit-civil/291-obligations/31039-pas-de-delit-de-tromperie-concernant-linformation-du-public-dans-laffaire-tchernobyl.html",
+   "langue": "FR"
+  },
+  "politis": {
+   "nom": "Politis, « Tchernobyl : le nuage innocenté » (15 septembre 2011)",
+   "domaine": "politis.fr",
+   "url": "https://www.politis.fr/articles/2011/09/tchernobyl-le-nuage-innocente-15222",
+   "langue": "FR"
+  },
+  "corsenet": {
+   "nom": "Corse Net Infos, « Tchernobyl : la Cour de cassation confirme la fin de l’enquête »",
+   "domaine": "corsenetinfos.corsica",
+   "url": "https://www.corsenetinfos.corsica/Tchernobyl-La-Cour-de-Cassation-confirme-la-fin-de-l-enquete_a714.html",
+   "langue": "FR"
+  },
+  "nei": {
+   "nom": "Nuclear Engineering International, « Legasov suicide leaves unanswered questions »",
+   "domaine": "neimagazine.com",
+   "url": "https://www.neimagazine.com/analysis/legasov-suicide-leaves-unanswered-questions/"
+  },
+  "iaeaConv": {
+   "nom": "AIEA, Convention sur la notification rapide d’un accident nucléaire",
+   "domaine": "iaea.org",
+   "url": "https://www.iaea.org/publications/documents/treaties/convention-early-notification-nuclear-accident",
+   "officielle": true
+  },
+  "wikiDyatlov": {
+   "nom": "Wikipédia (en anglais), « Anatoly Dyatlov »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Anatoly_Dyatlov"
+  },
+  "time1987": {
+   "nom": "Time, « Disasters: Judgment at Chernobyl » (20 juillet 1987)",
+   "domaine": "time.com",
+   "url": "https://time.com/archive/6709857/disasters-judgment-at-chernobyl/"
+  },
+  "ciaSoc": {
+   "nom": "CIA, « The Chernobyl’ Accident: Social and Political Implications » (décembre 1987, SOV 87-10078X, déclassifié)",
+   "domaine": "cia.gov",
+   "url": "https://www.cia.gov/readingroom/print/2078343",
+   "officielle": true
+  },
+  "unscear2018": {
+   "nom": "UNSCEAR, communiqué sur le livre blanc de 2018 consacré au cancer de la thyroïde (UNIS Vienne)",
+   "domaine": "unvienna.org",
+   "url": "https://unis.unvienna.org/unis/en/pressrels/2018/unisous395.html",
+   "officielle": true
+  },
+  "who2005": {
+   "nom": "OMS, « Chernobyl: the true scale of the accident », Forum sur Tchernobyl (5 septembre 2005)",
+   "domaine": "who.int",
+   "url": "https://www.who.int/news/item/05-09-2005-chernobyl-the-true-scale-of-the-accident",
+   "officielle": true
+  },
+  "wise": {
+   "nom": "WISE, « The Chernobyl death toll »",
+   "domaine": "wiseinternational.org",
+   "url": "https://www.wiseinternational.org/book/export/html/4257"
+  },
+  "dte": {
+   "nom": "Down To Earth, « Figure it out » (2006)",
+   "domaine": "downtoearth.org.in",
+   "url": "https://www.downtoearth.org.in/news/figure-it-out-7823"
+  },
+  "iarc2006": {
+   "nom": "CIRC (IARC), « The Cancer Burden from Chernobyl in Europe » (2006), document de synthèse",
+   "domaine": "iarc.who.int",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2018/07/IARCBriefingChernobyl.pdf",
+   "officielle": true,
+   "pdf": true
+  },
+  "wikiTorch": {
+   "nom": "Wikipédia (en anglais), « TORCH report »",
+   "domaine": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/TORCH_report"
+  },
+  "openDemocracy": {
+   "nom": "Rob Edwards, openDemocracy (25 avril 2006)",
+   "domaine": "opendemocracy.net",
+   "url": "https://www.opendemocracy.net/en/chernobyl-3477jsp/"
+  },
+  "irishtimes": {
+   "nom": "The Irish Times, « Chernobyl toll underestimated – Greenpeace » (2006)",
+   "domaine": "irishtimes.com",
+   "url": "https://www.irishtimes.com/news/chernobyl-toll-underestimated-greenpeace-1.779581"
+  },
+  "hps": {
+   "nom": "Health Physics Society, revue de presse sur le rapport de Greenpeace (2006)",
+   "domaine": "hps.org",
+   "url": "https://hps.org/newsandevents/newsarchive/oldnews547.html"
+  },
+  "nature2006": {
+   "nom": "Nature, « Special Report: Counting the dead » (2006)",
+   "domaine": "nature.com",
+   "url": "https://www.nature.com/articles/440982a"
+  },
+  "wnn2012": {
+   "nom": "World Nuclear News, « UN approves radiation advice » (2012)",
+   "domaine": "world-nuclear-news.org",
+   "url": "https://www.world-nuclear-news.org/articles/un-approves-radiation-advice"
+  },
+  "ecologist2014": {
+   "nom": "The Ecologist, « Chernobyl: how many died? » (26 avril 2014)",
+   "domaine": "theecologist.org",
+   "url": "https://theecologist.org/2014/apr/26/chernobyl-how-many-died"
+  },
+  "wnn2025": {
+   "nom": "World Nuclear News, « Chernobyl’s giant shelter may never return to original state » (18 septembre 2025)",
+   "domaine": "world-nuclear-news.org",
+   "url": "https://www.world-nuclear-news.org/articles/chernobyls-giant-shelter-may-never-return-to-original-state"
+  },
+  "iaea275": {
+   "nom": "AIEA, Update 275, déclaration du directeur général sur la situation en Ukraine (14 février 2025)",
+   "domaine": "iaea.org",
+   "url": "https://www.iaea.org/newscenter/pressreleases/update-275-iaea-director-general-statement-on-situation-in-ukraine",
+   "officielle": true
+  },
+  "nucnet2025": {
+   "nom": "NucNet, « IAEA says Chernobyl shelter lost primary safety functions following drone strike » (décembre 2025)",
+   "domaine": "nucnet.org",
+   "url": "https://www.nucnet.org/news/iaea-says-chernobyl-shelter-lost-primary-safety-functions-following-drone-strike-12-1-2025"
+  },
+  "aljazeera2025": {
+   "nom": "Al Jazeera, « IAEA flags damage to Chornobyl nuclear plant’s protective shield » (6 décembre 2025)",
+   "domaine": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2025/12/6/iaea-flags-damage-to-chornobyl-nuclear-plants-protective-shield"
+  },
+  "tresor2026": {
+   "nom": "Direction générale du Trésor, « Tchernobyl : la communauté internationale se mobilise à Paris pour réparer l’arche de confinement » (9 novembre 2026)",
+   "domaine": "tresor.economie.gouv.fr",
+   "url": "https://www.tresor.economie.gouv.fr/Articles/2026/11/09/tchernobyl-la-communaute-internationale-se-mobilise-a-paris-pour-reparer-l-arche-de-confinement",
+   "langue": "FR",
+   "officielle": true
+  },
+  "cdeAfp": {
+   "nom": "AFP, via Connaissance des énergies, « Ukraine : les donateurs promettent plus de 300 millions d’euros pour réparer l’arche de Tchernobyl »",
+   "domaine": "connaissancedesenergies.org",
+   "url": "https://www.connaissancedesenergies.org/afp/ukraine-les-donateurs-promettent-plus-de-300-millions-deuros-pour-reparer-larche-de-tchernobyl-261110",
+   "langue": "FR"
+  },
+  "utexas": {
+   "nom": "University of Texas Libraries, carte de la CIA « Radiation Hotspots Resulting From the Chornobyl’ Nuclear Power Plant Accident » (1996, domaine public)",
+   "domaine": "lib.utexas.edu",
+   "url": "https://maps.lib.utexas.edu/maps/belarus.html"
+  },
+  "cC2": {
+   "nom": "IAEA Imagebank (Wikimedia Commons, copie de Flickr), la tribune de la réunion de Vienne, août 1986 (IAEA, CC BY-SA 2.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:IAEA_02790060_(5612554949).jpg"
+  },
+  "cC3": {
+   "nom": "IAEA Imagebank (Wikimedia Commons, copie de Flickr), conférence de presse, Vienne, août 1986 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:IAEA_02790056_(5612555893).jpg"
+  },
+  "fC6": {
+   "nom": "IAEA Imagebank (Flickr), Hans Blix sur le site, mai 1988 (USFCRFC, CC BY-SA 2.0)",
+   "domaine": "flickr.com",
+   "url": "https://www.flickr.com/photos/iaea_imagebank/5612554241"
+  },
+  "cC7": {
+   "nom": "Wikimedia Commons, l’arche (New Safe Confinement) en place, octobre 2017 (Tim Porter, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:NSC-Oct-2017.jpg"
   }
  }
 }
