@@ -46,6 +46,18 @@
         "singapour",
         "affaire-calas"
       ]
+    },
+    {
+      "slug": "mecanique-du-pire/en",
+      "nom": "Worst-Case Mechanics",
+      "lang": "en",
+      "edition_fr": "mecanique-du-pire",
+      "theme": "mdp",
+      "unite": "File No.",
+      "titre_liste": "The files",
+      "accroche": "How things fail, one barrier at a time.",
+      "youtube": "",
+      "dossiers": []
     }
   ]
 }
