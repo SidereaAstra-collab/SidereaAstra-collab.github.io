@@ -226,8 +226,10 @@ def main():
             description="Les sources des %s de %s, passage par passage." % (mot, c["nom"]))
         ecrire(chemin.strip("/") + "/index.html", html)
 
+    # Accueil : lien vers l'édition anglaise d'une chaîne (« edition_fr ») dès qu'elle a une page (Cyprien, 8 déc.).
+    editions_en = {c["edition_fr"]: c for c in toutes if c.get("lang") == "en" and c.get("edition_fr") and c["liste"]}
     ecrire("index.html", env.get_template("accueil.html").render(
-        commun, theme="neutre", chemin="/", titre_page="Les sources · La mécanique du pire et Carte & Cachet",
+        commun, theme="neutre", chemin="/", editions_en=editions_en, titre_page="Les sources · La mécanique du pire et Carte & Cachet",
         description="Les sources des vidéos de La mécanique du pire et de Carte & Cachet, passage par passage."))
     # Toutes les corrections du site, les plus récentes d'abord.
     mois = {"janv.": 1, "févr.": 2, "mars": 3, "avr.": 4, "mai": 5, "juin": 6, "juil.": 7, "juill.": 7,

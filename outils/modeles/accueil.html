@@ -16,7 +16,7 @@
 <ul class="ch-list">
 {% for d in c.liste %}<li><a href="/{{ c.slug }}/{{ d.slug }}/"><span class="t">{{ d.titre }}</span><span class="c">{{ d.nb_sources }} sources</span></a></li>
 {% endfor %}</ul>
-<p class="ch-links"><a href="/{{ c.slug }}/">Tous les dossiers</a><a href="{{ c.youtube }}" rel="noopener">La chaîne YouTube</a></p>
+<p class="ch-links"><a href="/{{ c.slug }}/">Tous les dossiers</a><a href="{{ c.youtube }}" rel="noopener">La chaîne YouTube</a>{% if c.slug in editions_en %}<a href="/{{ editions_en[c.slug].slug }}/" hreflang="en"><span>En anglais&nbsp;: <span lang="en">{{ editions_en[c.slug].nom }}</span></span></a>{% endif %}</p>
 </section>
 {% else %}
 <section class="ch ch-cc" id="{{ c.slug }}" aria-labelledby="t-{{ c.slug }}">
