@@ -1,0 +1,841 @@
+{
+ "slug": "titan",
+ "numero": "01",
+ "titre": "Titan",
+ "sous_titre": "OceanGate’s submersible, June 18, 2023. A file in two parts.",
+ "description": "Sources for Worst-Case Mechanics’ videos on the Titan submersible, passage by passage: official investigations, press reports and testimony.",
+ "verifie": "December 8, 2026",
+ "mise_a_jour": "December 8, 2026",
+ "image_entete": "titan-en-part-1.jpg",
+ "image_partage": "titan-en-part-1.jpg",
+ "image_alt": "Video thumbnail: “Titan: the hull would fail”, Part 1/2, the submersible on the seabed, its carbon fiber hull cut open on a glowing red crack.",
+ "titre_rapports": "The official reports",
+ "parties": [
+  {
+   "id": "part-1",
+   "numero": 1,
+   "nom": "Building Titan",
+   "mise_en_ligne": "December 8, 2026",
+   "youtube": "-UrtM2_FqO8",
+   "miniature": "titan-en-part-1.jpg",
+   "note": "part 1 of 2: part 2, the final dive, comes out Friday, December 11",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "The last message",
+     "items": [
+      {
+       "texte": "Titan’s last text to its support ship, “dropped two wts”, came at 10:47 a.m. Newfoundland Daylight Time on June 18, 2023, from a depth of 10,961 feet (3,341 meters), with five people aboard.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary; 4.1.49; time zone in 1.10"
+        ]
+       ]
+      },
+      {
+       "texte": "Titan was never registered, certified, inspected or classed by an independent body.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary"
+        ]
+       ]
+      },
+      {
+       "texte": "Several people had warned about it years before the final dive (passages 04:28, 05:52 and 06:48).",
+       "sources": [
+        [
+         "mbi",
+         "4.20 to 4.22"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (0:18): Polar Prince, Titan’s support ship in 2023 (photo from 2010); Herb Neufeld, CC BY 2.0.",
+       "sources": [
+        [
+         "aPolar"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:34",
+     "titre": "Four safeguards",
+     "items": [
+      {
+       "texte": "The Coast Guard investigation found the deaths preventable, pointing to Titan’s design, certification, maintenance and inspection.",
+       "sources": [
+        [
+         "uscgPR"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:57",
+     "titre": "Stockton Rush and OceanGate",
+     "items": [
+      {
+       "texte": "Stockton Rush earned a B.S.E. in aerospace engineering from Princeton in 1984; reports say he was the youngest jet transport-rated pilot in the world, at 19.",
+       "sources": [
+        [
+         "paw"
+        ]
+       ]
+      },
+      {
+       "texte": "OceanGate Inc. was formed on August 31, 2009, and based in Everett, Washington, near Seattle.",
+       "sources": [
+        [
+         "mbi",
+         "4.3"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (1:10): the Port of Everett (2010); Scott Cameron, CC BY 3.0.",
+       "sources": [
+        [
+         "aEverett"
+        ]
+       ]
+      },
+      {
+       "texte": "Before Titan, OceanGate ran smaller subs built for much shallower water: Antipodes, rated to 1,000 feet (305 meters), and Cyclops I, rated to 1,640 feet (500 meters).",
+       "sources": [
+        [
+         "ntsb",
+         "Appendix E"
+        ],
+        [
+         "mbi",
+         "4.10"
+        ]
+       ]
+      },
+      {
+       "texte": "The Titanic wreck lies at 12,598 feet (3,840 meters).",
+       "sources": [
+        [
+         "mbi",
+         "4.1.2 and 4.4.4"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (1:21): the Titanic’s bow (2004); NOAA, Institute for Exploration, University of Rhode Island, public domain.",
+       "sources": [
+        [
+         "aBow"
+        ]
+       ]
+      },
+      {
+       "texte": "Early in 2017, the first seats were priced at $105,129, the 1912 fare of a Vanderbilt first-class suite adjusted for inflation; the price was $250,000 in 2022 and 2023.",
+       "sources": [
+        [
+         "mbi",
+         "4.6.2, 4.4.15 and 4.6.6"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:45",
+     "titre": "A tube instead of a sphere",
+     "items": [
+      {
+       "texte": "Below about 3,300 feet (1,000 meters), the pressure hulls of crewed submersibles are spherical, which spreads the stresses evenly.",
+       "sources": [
+        [
+         "mbi",
+         "4.4.7"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive images (1:44 and 1:48): Alvin, a crewed submersible (1978), NOAA, public domain; Alvin in cutaway, with its crew sphere, Office of Naval Research, public domain.",
+       "sources": [
+        [
+         "aAlvin"
+        ],
+        [
+         "aAlvinCut"
+        ]
+       ]
+      },
+      {
+       "texte": "Titan’s hull was a carbon fiber cylinder five inches (12.7 centimeters) thick; carbon fiber is lighter than steel or titanium, which left room for more people.",
+       "sources": [
+        [
+         "ntsb",
+         "1.3.3 and p. 17"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (2:09): filament winding of carbon fiber; Gdipasquale1, CC BY-SA 4.0.",
+       "sources": [
+        [
+         "aWinding"
+        ]
+       ]
+      },
+      {
+       "texte": "Carbon fiber is proven in tension, with no track record in compression for a hull like this.",
+       "sources": [
+        [
+         "mbi",
+         "5.4"
+        ]
+       ]
+      },
+      {
+       "texte": "At the wreck, the pressure is 5,627 psi, or about 396 kilograms per square centimeter.",
+       "sources": [
+        [
+         "mbi",
+         "4.28.4"
+        ]
+       ]
+      },
+      {
+       "texte": "One-third scale models were tested from December 2015 to July 2016: their carbon fiber domes failed prematurely in two tests, were replaced by titanium domes, and the updated model imploded in June 2016 at about 13,800 feet (4,200 meters).",
+       "sources": [
+        [
+         "ntsb",
+         "p. 17"
+        ],
+        [
+         "mbi",
+         "4.12"
+        ]
+       ]
+      },
+      {
+       "texte": "On the real hull, titanium segments were bonded to each end of the cylinder, and titanium domes bolted on.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "In May 2017, the partnership with a University of Washington lab ended; among the disagreements, glass spheres housing the thruster motor controllers, an unacceptable risk in a crewed vehicle in the lab’s view.",
+       "sources": [
+        [
+         "mbi",
+         "4.9.12"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:57",
+     "titre": "Listening to the hull",
+     "items": [
+      {
+       "texte": "Rush obtained a patent for a real-time monitoring system: acoustic sensors and strain gauges that listened to the hull throughout each dive, meant to warn of a failure early enough to surface.",
+       "sources": [
+        [
+         "mbi",
+         "4.18, 4.18.1 and 5.6"
+        ],
+        [
+         "patent"
+        ]
+       ]
+      },
+      {
+       "texte": "OceanGate decided the hull’s strength would be validated through testing and this real-time acoustic monitoring; the Coast Guard describes an over-reliance on the system.",
+       "sources": [
+        [
+         "mbi",
+         "4.25.11 and p. 308"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:23",
+     "titre": "Safeguard 1 · Outside review",
+     "items": [
+      {
+       "texte": "Classification means an independent society reviews a vessel’s plans, construction and testing.",
+       "sources": [
+        [
+         "ntsb",
+         "1.3.2, p. 14"
+        ]
+       ]
+      },
+      {
+       "texte": "OceanGate first planned to have Titan classed, with Lloyd’s Register or DNV; “In 2018, OceanGate abandoned classing efforts”.",
+       "sources": [
+        [
+         "ntsb",
+         "pp. 14–15"
+        ]
+       ]
+      },
+      {
+       "texte": "No rules of ABS or IACS cover carbon fiber pressure hulls, and DNV considers carbon fiber unsuited to significant compressive loads.",
+       "sources": [
+        [
+         "mbi",
+         "4.2.4.4.12 and 4.2.4.5.3"
+        ]
+       ]
+      },
+      {
+       "texte": "In a February 2019 blog post, “Why Isn’t TITAN Classed?”, OceanGate argued that most accidents come from operator error and called outside review “anathema to rapid innovation”.",
+       "sources": [
+        [
+         "mbi",
+         "4.2.4.7"
+        ]
+       ]
+      },
+      {
+       "texte": "Titan was never registered; its Titanic dives took place in international waters (where it remained subject to U.S. law); paying participants were called “mission specialists”, and the dives were presented as research expeditions.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary; 5.10 and 5.18"
+        ],
+        [
+         "ntsb",
+         "p. 39"
+        ]
+       ]
+      },
+      {
+       "texte": "No safety authority in the United States or Canada ever inspected the sub; Titan “received no oversight” from Transport Canada.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary"
+        ],
+        [
+         "tsb"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:28",
+     "titre": "The first hull",
+     "items": [
+      {
+       "texte": "On April 30, 2018, during tests in the Bahamas, Titan’s components were severely damaged by an overcurrent, potentially generated by a nearby lightning strike.",
+       "sources": [
+        [
+         "mbi",
+         "4.22.3"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (4:32): Great Abaco, Bahamas (February 1, 1989); Rüdiger Stehn, CC BY-SA 2.0.",
+       "sources": [
+        [
+         "aAbaco"
+        ]
+       ]
+      },
+      {
+       "texte": "On December 12, 2018, Rush dove alone to 12,923 feet (3,939 meters); an OceanGate blog post said the dive “completely validate[d]” its engineering.",
+       "sources": [
+        [
+         "mbi",
+         "4.22.12"
+        ]
+       ]
+      },
+      {
+       "texte": "On dive 47 (April 17, 2019, 12,336 feet or 3,760 meters), Karl Stanley, owner of the submarine Idabel, heard cracks that sounded like gunshots; in an email of April 20, 2019, he wrote to Rush that the noises seemed to point to a flaw in one area of the hull; he also asked: “what are your go/no-go criteria?”",
+       "sources": [
+        [
+         "mbi",
+         "4.22.14, 4.22.15, 4.22.15.1 and 4.22.15.2"
+        ]
+       ]
+      },
+      {
+       "texte": "On May 29, 2019, a crack was found, and the first hull was retired.",
+       "sources": [
+        [
+         "mbi",
+         "4.22.17"
+        ],
+        [
+         "ntsb",
+         "p. 18"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:23",
+     "titre": "The second hull",
+     "items": [
+      {
+       "texte": "The second hull was built from November 2020 to January 2021, reusing the titanium segments, the domes and the viewport.",
+       "sources": [
+        [
+         "ntsb",
+         "pp. 20–22"
+        ]
+       ]
+      },
+      {
+       "texte": "It was tested to the equivalent of 13,780 feet (4,200 meters), “marginally greater” than the 12,598 feet (3,840 meters) of the wreck: about 9 percent more.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 22"
+        ]
+       ]
+      },
+      {
+       "texte": "For non-standard designs and materials, the ASME PVHO-1 standard calls for a proof test of the finished hull at 1.5 times its maximum working pressure, for one hour.",
+       "sources": [
+        [
+         "mbi",
+         "4.2.4.6.6"
+        ]
+       ]
+      },
+      {
+       "texte": "The as-built properties of the hull were never tested.",
+       "sources": [
+        [
+         "tsb"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:52",
+     "titre": "Safeguard 2 · David Lochridge",
+     "items": [
+      {
+       "texte": "David Lochridge, OceanGate’s director of marine operations, began inspecting the sub in December 2017; his report of January 18, 2018, listed 26 components to address before the coming trials, and noted “very visible signs of delamination and porosity” in carbon machined off the ends of the cylinder.",
+       "sources": [
+        [
+         "mbi",
+         "4.20.3"
+        ],
+        [
+         "ntsb",
+         "p. 39"
+        ]
+       ]
+      },
+      {
+       "texte": "In a two-hour meeting the next day, January 19, he pushed for more testing of the hull and was told he would likely be fired; he was fired on January 23.",
+       "sources": [
+        [
+         "mbi",
+         "4.20.5 and 4.20.6"
+        ],
+        [
+         "ntsb",
+         "p. 40"
+        ]
+       ]
+      },
+      {
+       "texte": "He filed a complaint with OSHA on February 6, 2018; OceanGate sued him on June 25; the complaint was withdrawn on December 13, 2018, and OSHA never opened an investigation.",
+       "sources": [
+        [
+         "mbi",
+         "4.20.7, 4.20.9 and 4.20.12"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (6:34): the Coast Guard hearing room (September 27, 2024); U.S. Coast Guard, Kate Kilroy, public domain.",
+       "sources": [
+        [
+         "aHearing"
+        ]
+       ]
+      },
+      {
+       "texte": "At the Coast Guard hearing on September 17, 2024, he said he knew that hull would fail; asked why Rush brought all the engineering in-house, he answered: “arrogance”.",
+       "sources": [
+        [
+         "ap6abc"
+        ],
+        [
+         "fortune"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:48",
+     "titre": "The letter, Tony Nissen, and Rush",
+     "items": [
+      {
+       "texte": "In March 2018, “more than 20 professionals” from the submersible industry signed a letter (dated March 27) warning of “negative outcomes (from minor to catastrophic)”; it was never formally sent, but Rush received it, and told one of the signers that classing was “too expensive” and “not doable”.",
+       "sources": [
+        [
+         "mbi",
+         "4.21.3 and 4.21.4"
+        ],
+        [
+         "ntsb",
+         "pp. 15–16"
+        ]
+       ]
+      },
+      {
+       "texte": "In 2019, after the crack, the engineering director, Tony Nissen, said the hull was “done” and would not sign off on the Titanic expedition; he was fired on July 26, 2019.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 18"
+        ],
+        [
+         "mbi",
+         "4.22.16 and 4.22.24.1"
+        ]
+       ]
+      },
+      {
+       "texte": "At the hearing, asked about pressure to get the sub in the water, he answered “100%”, though he did not think it compromised safety, and said most people “would eventually just back down to Stockton”.",
+       "sources": [
+        [
+         "knkx"
+        ]
+       ]
+      },
+      {
+       "texte": "In a 2022 interview with CBS News, Rush said: “at some point, safety just is pure waste”, and that if you just want to be safe, “don’t get out of bed”.",
+       "sources": [
+        [
+         "cbs"
+        ]
+       ]
+      },
+      {
+       "texte": "The Coast Guard found a toxic workplace culture, where firings and the threat of firing discouraged employees from raising safety concerns.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary, contributing factor 7"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:49",
+     "titre": "The 2021 and 2022 expeditions",
+     "items": [
+      {
+       "texte": "Archive image (7:48): St. John’s, Newfoundland (2014); Michel Rathwell, CC BY 2.0.",
+       "sources": [
+        [
+         "aStJohns"
+        ]
+       ]
+      },
+      {
+       "texte": "The expeditions left from St. John’s, Newfoundland.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 6"
+        ],
+        [
+         "mbi",
+         "4.33.1"
+        ]
+       ]
+      },
+      {
+       "texte": "23 expedition dives in 2021 and 2022 (dives 61 to 70, then 71 to 83), of which only 13 reached the wreck; the figure of 33 dives that OceanGate gave does not match the dive tables.",
+       "sources": [
+        [
+         "ntsb",
+         "1.3.7.1, 1.3.7.2, tables 4 and 5, p. 6"
+        ],
+        [
+         "mbi",
+         "4.1.2"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (8:09): Horizon Arctic, support ship in 2021 and 2022 (photo from 2022); Gordon Leggett, CC BY-SA 4.0.",
+       "sources": [
+        [
+         "aHorizon"
+        ]
+       ]
+      },
+      {
+       "texte": "The maintenance log lists 72 issues in 2021 and 48 in 2022; on dive 73 the main batteries died, and on dive 75 a battery was dropped.",
+       "sources": [
+        [
+         "mbi",
+         "p. 221; 4.34.11, 4.34.5 and 4.34.7"
+        ]
+       ]
+      },
+      {
+       "texte": "Fred Hagen, a 2021 passenger: after a thruster failed, “all it could do was spin around in circles”, and the dive was aborted.",
+       "sources": [
+        [
+         "pbs"
+        ]
+       ]
+      },
+      {
+       "texte": "The Coast Guard found “glaring disparities” between OceanGate’s written safety rules and its actual practices.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary, contributing factor 1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:25",
+     "titre": "Dive 80",
+     "items": [
+      {
+       "texte": "On July 15, 2022, near the end of dive 80 (a number that counts every dive of both hulls), a loud bang was heard and recorded by the acoustic sensors; OceanGate attributed it to the sub shifting in its frame, the inner liner was never removed, and the dives went on.",
+       "sources": [
+        [
+         "mbi",
+         "4.34.8, 4.34.8.1 and 4.34.8.2"
+        ],
+        [
+         "ntsb",
+         "2.2 and footnote 23, p. 17"
+        ]
+       ]
+      },
+      {
+       "texte": "On the next three dives (81 to 83), the strain gauges showed a non-linear response, unlike the linear response of dives 75 to 80; OceanGate could not identify that the hull had been damaged.",
+       "sources": [
+        [
+         "mbi",
+         "pp. 279–280"
+        ],
+        [
+         "ntsb",
+         "p. 57"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:52",
+     "titre": "The last dives",
+     "items": [
+      {
+       "texte": "Dives 81 and 82 reached the wreck, and dive 83 went to 9,692 feet (2,954 meters); in 2023, dives 84 to 87 stayed at 26 to 33 feet (8 to 10 meters) or were aborted; dive 88, on June 18, 2023, came 11 months after dive 80.",
+       "sources": [
+        [
+         "ntsb",
+         "tables 5 and 6, pp. 27 and 29; table C-1, p. 72"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
+  }
+ ],
+ "rapports": [
+  {
+   "pays": "United States",
+   "date": "August 4, 2025",
+   "nom": "U.S. Coast Guard, Marine Board of Investigation",
+   "resume": "A “preventable” loss: design, certification, maintenance and inspection. 17 recommendations. Part one cites its sections.",
+   "liens": [
+    [
+     "Report, PDF",
+     "mbi"
+    ],
+    [
+     "Press release",
+     "uscgPR"
+    ]
+   ]
+  },
+  {
+   "pays": "United States",
+   "date": "October 2025",
+   "nom": "NTSB, report MIR-25-36",
+   "resume": "The real strength of the hull was never established.",
+   "liens": [
+    [
+     "Report, PDF",
+     "ntsb"
+    ]
+   ]
+  },
+  {
+   "pays": "Canada",
+   "date": "June 17, 2026",
+   "nom": "Transportation Safety Board of Canada",
+   "resume": "No oversight from Transport Canada; the as-built hull was never tested.",
+   "liens": [
+    [
+     "News release",
+     "tsb"
+    ]
+   ]
+  }
+ ],
+ "plus_loin": [],
+ "visuels": "Schematic reconstructions made for the video: proportions and curves are illustrative, documents and messages are reconstructed, and people are shown as line-drawn figures. Archive images are credited passage by passage, from Wikimedia Commons: public domain, or under CC BY 2.0 (creativecommons.org/licenses/by/2.0), CC BY 3.0 (creativecommons.org/licenses/by/3.0), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0) and CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0) licenses.",
+ "corrections": [],
+ "sources": {
+  "mbi": {
+   "nom": "U.S. Coast Guard, Marine Board of Investigation, Report of Investigation into the implosion of the submersible TITAN (August 4, 2025)",
+   "domaine": "media.defense.gov",
+   "url": "https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF",
+   "officielle": true,
+   "pdf": true
+  },
+  "uscgPR": {
+   "nom": "U.S. Coast Guard, “Coast Guard Marine Board of Investigation releases report on Titan submersible” (August 5, 2025)",
+   "domaine": "news.uscg.mil",
+   "url": "https://www.news.uscg.mil/Press-Releases/Article/4265651/coast-guard-marine-board-of-investigation-releases-report-on-titan-submersible/",
+   "officielle": true
+  },
+  "ntsb": {
+   "nom": "NTSB, Marine Investigation Report MIR-25-36, Hull Failure and Implosion of Submersible Titan (October 2025)",
+   "domaine": "ntsb.gov",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2536.pdf",
+   "officielle": true,
+   "pdf": true
+  },
+  "tsb": {
+   "nom": "Transportation Safety Board of Canada, news release on investigation M23A0169 (June 17, 2026)",
+   "domaine": "bst-tsb.gc.ca",
+   "url": "https://www.bst-tsb.gc.ca/eng/medias-media/communiques/marine/2026/m23a0169-20260617.html",
+   "officielle": true
+  },
+  "paw": {
+   "nom": "Princeton Alumni Weekly, “Big Dreams and Daring Marked the Life of Stockton Rush ’84” (June 26, 2023)",
+   "domaine": "paw.princeton.edu",
+   "url": "https://paw.princeton.edu/article/big-dreams-and-daring-marked-life-stockton-rush-84"
+  },
+  "patent": {
+   "nom": "U.S. patent 11,119,071 B1 (Google Patents)",
+   "domaine": "patents.google.com",
+   "url": "https://patents.google.com/patent/US11119071B1/en"
+  },
+  "ap6abc": {
+   "nom": "Associated Press, via 6abc, “OceanGate whistleblower says he had no confidence in Titan sub” (September 2024)",
+   "domaine": "6abc.com",
+   "url": "https://6abc.com/oceangate-whistleblower-says-he-had-no-confidence-in-titan-sub/15315888/"
+  },
+  "fortune": {
+   "nom": "Fortune (Associated Press), September 17, 2024",
+   "domaine": "fortune.com",
+   "url": "https://fortune.com/2024/09/17/oceangate-titan-sub-testimony-disaster-preventable/"
+  },
+  "knkx": {
+   "nom": "Associated Press, via KNKX, “The Titan’s former lead engineer says he felt pressured to get the submersible ready” (September 16, 2024)",
+   "domaine": "knkx.org",
+   "url": "https://www.knkx.org/business/2024-09-16/the-titans-former-lead-engineer-says-he-felt-pressured-to-get-the-submersible-ready"
+  },
+  "cbs": {
+   "nom": "CBS News, “Titanic tragedy: the failure of OceanGate’s submersible Titan” (with David Pogue’s 2022 interview)",
+   "domaine": "cbsnews.com",
+   "url": "https://www.cbsnews.com/minnesota/news/titanic-tragedy-the-failure-of-oceangate-submersible-titan/"
+  },
+  "pbs": {
+   "nom": "Associated Press, via PBS NewsHour, “Due to apparent malfunction, passenger on a previous Titan sub dive says his mission was aborted” (September 20, 2024)",
+   "domaine": "pbs.org",
+   "url": "https://www.pbs.org/newshour/nation/due-to-apparent-malfunction-passenger-on-a-previous-titan-sub-dive-says-his-mission-was-aborted"
+  },
+  "aPolar": {
+   "nom": "Wikimedia Commons, the Polar Prince, 2010 (Herb Neufeld, CC BY 2.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Formerly_the_CCGS_Sir_Humphrey_Gilbert,_now_the_Polar_Prince.jpg"
+  },
+  "aEverett": {
+   "nom": "Wikimedia Commons, the Port of Everett, 2010 (Scott Cameron, CC BY 3.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Port_of_Everett_-_panoramio.jpg"
+  },
+  "aBow": {
+   "nom": "Wikimedia Commons, the Titanic’s bow, 2004 (NOAA / IFE / URI, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg"
+  },
+  "aAlvin": {
+   "nom": "Wikimedia Commons, Alvin, 1978 (NOAA, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg"
+  },
+  "aAlvinCut": {
+   "nom": "Wikimedia Commons, Alvin in cutaway (Office of Naval Research, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Alvin_(DSV-2)_drawing2.jpg"
+  },
+  "aWinding": {
+   "nom": "Wikimedia Commons, carbon fiber filament winding (Gdipasquale1, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Filament_winding_of_the_P80_solid_rocket_motor.jpg"
+  },
+  "aAbaco": {
+   "nom": "Wikimedia Commons, Great Abaco, 1989 (Rüdiger Stehn, CC BY-SA 2.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Bahamas_1989_(437)_Great_Abaco_(24779912741).jpg"
+  },
+  "aHearing": {
+   "nom": "Wikimedia Commons, the Coast Guard hearing, September 27, 2024 (U.S. Coast Guard, Kate Kilroy, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Witnesses_testify_at_U_S_Coast_Guard_Marine_Board_of_Investigation_Titan_submersible_hearing_(8666013).jpg"
+  },
+  "aStJohns": {
+   "nom": "Wikimedia Commons, St. John’s, Newfoundland, 2014 (Michel Rathwell, CC BY 2.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:St_John_Harbour_Newfoundland_(27493412988).jpg"
+  },
+  "aHorizon": {
+   "nom": "Wikimedia Commons, Horizon Arctic, 2022 (Gordon Leggett, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:2022-08-21_01_HORIZON_ARCTIC_-_IMO_9732838.jpg"
+  }
+ }
+}

@@ -56,8 +56,10 @@
       "unite": "File No.",
       "titre_liste": "The files",
       "accroche": "How things fail, one barrier at a time.",
-      "youtube": "",
-      "dossiers": []
+      "youtube": "https://www.youtube.com/@TheWorstCaseMechanics",
+      "dossiers": [
+        "titan"
+      ]
     }
   ]
 }
