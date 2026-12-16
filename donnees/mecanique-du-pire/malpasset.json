@@ -1,0 +1,1001 @@
+{
+ "slug": "malpasset",
+ "numero": "15",
+ "titre": "Le barrage de Malpasset",
+ "sous_titre": "2 décembre 1959 : au-dessus de Fréjus, le barrage-voûte cède",
+ "description": "Les sources de la vidéo de La mécanique du pire sur la rupture du barrage de Malpasset (2 décembre 1959), passage par passage.",
+ "verifie": "16 déc. 2026",
+ "mise_a_jour": "16 déc. 2026",
+ "avertissement": "La justice n’a retenu aucune faute : le 7 décembre 1967, la Cour de cassation a jugé « qu’aucune faute, à aucun stade, n’a été commise ». Les analyses citées sur les décisions et la surveillance sont celles de leurs auteurs.",
+ "image_partage": "malpasset.jpg",
+ "image_entete": "malpasset.jpg",
+ "image_alt": "Miniature de la vidéo : « Malpasset, le piège sous le barrage », 2 déc. 1959 ; de nuit, le barrage-voûte fissuré, un énorme bloc de rocher arraché à son pied, entouré de rouge et montré par une flèche, et l'eau qui jaillit.",
+ "titre_rapports": "Les documents de référence",
+ "parties": [
+  {
+   "id": "video",
+   "numero": 1,
+   "nom": "Le barrage de Malpasset",
+   "mise_en_ligne": "16 déc. 2026",
+   "youtube": "B3HM7PZmUaA",
+   "miniature": "malpasset.jpg",
+   "note": "",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "La dernière ronde",
+     "items": [
+      {
+       "texte": "Près de 50 millions de mètres cubes d’eau dévalent la vallée du Reyran ; la rupture fait 423 morts selon le bilan officiel (421 dans la fiche ARIA).",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 3"
+        ],
+        [
+         "larouzee2021",
+         "p. 1"
+        ],
+        [
+         "aria"
+        ]
+       ]
+      },
+      {
+       "texte": "L’heure de la rupture varie selon les documents, de 21 h 10 à 21 h 14 ; la vidéo retient 21 h 13, l’heure des enregistreurs d’EDF, à la coupure de la ligne du transformateur près du barrage.",
+       "sources": [
+        [
+         "boudou2015",
+         "p. 17"
+        ],
+        [
+         "expo",
+         "p. 2"
+        ],
+        [
+         "duffaut2009",
+         "p. 6"
+        ],
+        [
+         "aria"
+        ],
+        [
+         "larouzee2021",
+         "p. 6"
+        ]
+       ]
+      },
+      {
+       "texte": "Vers 21 h, pendant sa tournée d’inspection, le gardien André Ferro constate que le niveau a baissé de 2 cm ; revenu chez lui, il note dans son carnet de surveillance « R.A.S - rien à signaler ».",
+       "sources": [
+        [
+         "expo",
+         "p. 2"
+        ],
+        [
+         "boudou2015",
+         "p. 17"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:53",
+     "titre": "Pourquoi retenir l’eau du Reyran ?",
+     "items": [
+      {
+       "texte": "Le barrage doit fournir de l’eau pour l’irrigation et pour une population qui augmente avec le tourisme ; le maître d’ouvrage est le Conseil général du Var.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "Le Reyran, « torrent éphémère de 25 km de longueur », rejoint la Méditerranée à Fréjus.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:07",
+     "titre": "Du Reyran à la règle du gardien",
+     "items": [
+      {
+       "texte": "Mesuré en juillet 1959, le déplacement du pied du barrage vers l’aval est de 13 mm selon le Comité français des barrages et réservoirs (2021) ; les documents donnent de 10 à 17 mm.",
+       "sources": [
+        [
+         "cfbr2021",
+         "p. 3"
+        ],
+        [
+         "cfbr2009",
+         "p. 2"
+        ],
+        [
+         "aria"
+        ],
+        [
+         "dl2019",
+         "p. 11"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:44",
+     "titre": "Un barrage, ça bouge",
+     "items": [
+      {
+       "texte": "La mesure de référence « n’avait pas été effectuée en 1954 avant le remplissage, malgré l’insistance de l’ingénieur-conseil, ni en 1957 ».",
+       "sources": [
+        [
+         "duffaut2009",
+         "p. 13"
+        ]
+       ]
+      },
+      {
+       "texte": "Les résultats de juillet 1959 arrivent en novembre au Génie rural, qui les transmet au préfet et au Conseil général du Var « pour un archivage simple » ; « personne n’est en état de les interpréter », et le concepteur n’avait gardé aucune mission de suivi.",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 19 et p. 5"
+        ],
+        [
+         "duffaut2009",
+         "p. 13-14"
+        ]
+       ]
+      },
+      {
+       "texte": "Pour le Comité français des barrages et réservoirs, ce déplacement était « relativement important mais pas pour autant alarmant ».",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "Images d’archives (2:20 et 2:24) : les ruines du barrage, 28 juillet 2019, Jean-Pierre Giovenco, CC BY-SA 4.0 ; les restes de l’appui de la rive gauche, 1988, ProfessorX, CC BY-SA 3.0.",
+       "sources": [
+        [
+         "aRuines"
+        ],
+        [
+         "aAppui"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:35",
+     "titre": "Un mur de la largeur d’un lit",
+     "items": [
+      {
+       "texte": "La voûte mesure 1,5 m d’épaisseur en crête et environ 7 m à la base (6,9 m au pied de la console centrale selon P. Duffaut).",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 2"
+        ],
+        [
+         "duffaut2009",
+         "p. 5"
+        ]
+       ]
+      },
+      {
+       "texte": "Le lac retenait environ 50 millions de mètres cubes : c’est le volume qui « s’engouffre dans la vallée du Reyran » à la rupture.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:56",
+     "titre": "Le pont couché",
+     "items": [
+      {
+       "texte": "Le barrage-voûte « décrit un arc de cercle en direction du réservoir, ce qui lui permet de dévier les poussées de l’eau depuis le centre vers les extrémités ».",
+       "sources": [
+        [
+         "expo",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "Le Conseil général confie le projet au cabinet Coyne et Bellier à l’automne 1950 ; André Coyne avait déjà construit plus d’une quinzaine de voûtes de ce type.",
+       "sources": [
+        [
+         "expo",
+         "p. 1"
+        ],
+        [
+         "cfbr2021",
+         "p. 1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:30",
+     "titre": "Deux cents mètres en aval",
+     "items": [
+      {
+       "texte": "En 1946, le géologue Georges Corroy, de la faculté des sciences de Marseille, examine six emplacements et retient le lieu-dit Malpasset, à 12 km en amont de Fréjus (9 km à vol d’oiseau).",
+       "sources": [
+        [
+         "expo",
+         "p. 1"
+        ],
+        [
+         "larouzee2021",
+         "p. 3"
+        ]
+       ]
+      },
+      {
+       "texte": "Le premier projet est un barrage-poids à l’entrée de la gorge ; le site est déplacé d’environ 200 m vers l’aval, pour construire une voûte, plus économique, et augmenter le volume du réservoir.",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 3 et 14"
+        ]
+       ]
+      },
+      {
+       "texte": "Consulté uniquement par courrier, Corroy donne son accord écrit en 1950 ; aucune analyse géologique complémentaire n’est commandée.",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 14"
+        ],
+        [
+         "expo",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "Les roches de l’appui de la rive gauche sont très dégradées ; on creuse plus profondément par endroits, notamment sous la culée, sans consolider la roche.",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 14"
+        ],
+        [
+         "duffaut2009",
+         "p. 6"
+        ]
+       ]
+      },
+      {
+       "texte": "Le chantier démarre le 1er avril 1952 ; les travaux sont achevés en octobre 1954.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:22",
+     "titre": "Le premier remplissage",
+     "items": [
+      {
+       "texte": "Image d’archive (4:23) : Malpasset, 8 août 1955, photographie aérienne de l’IGN (vue 68), Licence Ouverte 2.0, avec des tracés ajoutés.",
+       "sources": [
+        [
+         "aIGN55"
+        ]
+       ]
+      },
+      {
+       "texte": "Pendant quatre ans, à cause de retards dans les expropriations, dont celle d’une mine en amont, et d’une succession de sécheresses, la retenue ne dépasse pas la cote 87, pour une retenue normale à la cote 98,50.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 2"
+        ],
+        [
+         "larouzee2021",
+         "p. 18"
+        ]
+       ]
+      },
+      {
+       "texte": "L’automne 1959 bat des records de pluie ; les quatre derniers mètres du réservoir se remplissent en moins de trois jours.",
+       "sources": [
+        [
+         "boudou2015",
+         "p. 6-8"
+        ],
+        [
+         "larouzee2021",
+         "p. 5"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 30 novembre, le lac atteint la cote 96,30, jamais atteinte ; le Génie rural demande un lâcher préventif, refusé par les Ponts et Chaussées.",
+       "sources": [
+        [
+         "expo",
+         "p. 2"
+        ],
+        [
+         "larouzee2021",
+         "p. 20"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:14",
+     "titre": "Fallait-il ouvrir la vanne ?",
+     "items": [
+      {
+       "texte": "Le refus vise à ne pas endommager le chantier d’un pont de l’autoroute, à environ 1 km en aval, « le coffrage des piles étant toujours en place ».",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 20 et p. 5"
+        ],
+        [
+         "duffaut2009",
+         "p. 6"
+        ]
+       ]
+      },
+      {
+       "texte": "La vanne de fond est ouverte le 2 décembre vers 18 h.",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 5"
+        ],
+        [
+         "expo",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "La vanne pouvait évacuer environ 40 à 50 m³/s ; l’apport du Reyran a atteint environ 150 m³/s dans les dernières 24 heures.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 2"
+        ],
+        [
+         "larouzee2021",
+         "p. 17"
+        ]
+       ]
+      },
+      {
+       "texte": "Pour le Comité français des barrages et réservoirs, « son ouverture plus précoce n’aurait retardé que de quelques heures l’issue fatale, inimaginable alors ».",
+       "sources": [
+        [
+         "cfbr2021",
+         "p. 4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:06",
+     "titre": "Sous la surface",
+     "items": [
+      {
+       "texte": "Le 2 décembre au matin, la tempête est passée, mais la cote 100 est atteinte ; l’ouverture de la vanne à 18 h laisse aux ouvriers de l’autoroute le temps de ranger leurs engins.",
+       "sources": [
+        [
+         "expo",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "En rive gauche, la roche est un gneiss dont la foliation plonge d’environ 45° vers l’aval.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 4"
+        ]
+       ]
+      },
+      {
+       "texte": "En aval, les contraintes dues à la poussée de la voûte rendent la roche imperméable, « créant un barrage souterrain prolongeant l’autre ».",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:45",
+     "titre": "Un deuxième barrage",
+     "items": [
+      {
+       "texte": "Côté lac, la poussée de l’eau sur la voûte « contribue à ouvrir ces joints » ; plus en aval, les contraintes les referment.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 4"
+        ]
+       ]
+      },
+      {
+       "texte": "Essais faits après la catastrophe : sous pression, la perméabilité diminuait au plus de 10 à 20 fois pour les roches essayées, « mais pouvait dépasser 100 pour les échantillons de Malpasset ».",
+       "sources": [
+        [
+         "duffaut2009",
+         "p. 12"
+        ]
+       ]
+      },
+      {
+       "texte": "Une faille inclinée d’environ 45° vers l’amont, remplie « sur plusieurs décimètres d’épaisseur, de matériau argileux », délimite avec la foliation un grand coin rocheux.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 4"
+        ],
+        [
+         "cfbr2021",
+         "p. 7"
+        ]
+       ]
+      },
+      {
+       "texte": "Sous ce coin, l’eau ne trouve pas d’exutoire, et les sous-pressions « agissent comme un vérin ».",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:37",
+     "titre": "La rupture au ralenti",
+     "items": [
+      {
+       "texte": "Vers 21 h 13, un grand coin rocheux est expulsé en rive gauche et emporte la base des cinq plots de rive gauche ; la voûte reporte ses poussées sur la culée, qui recule de 2 mètres, puis bascule. La rupture est « soudaine, quasi explosive (en deux temps), et complète ».",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 7"
+        ]
+       ]
+      },
+      {
+       "texte": "Restent en place la partie centrale basse, les plots de rive droite et une partie de la culée.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 3"
+        ],
+        [
+         "duffaut2009",
+         "p. 8"
+        ]
+       ]
+      },
+      {
+       "texte": "La vague, de près de 50 m de haut à la sortie de la gorge, détruit le pont de l’autoroute en construction et les baraquements des ouvriers.",
+       "sources": [
+        [
+         "expo",
+         "p. 2-3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:33",
+     "titre": "Deux coupures de courant",
+     "items": [
+      {
+       "texte": "Les enregistreurs d’EDF donnent 21 h 13 pour la coupure de la ligne du transformateur près du barrage, et 21 h 34 pour celle de la ligne à l’entrée de Fréjus (M. Foucou, 1978, cité par M. Boudou).",
+       "sources": [
+        [
+         "boudou2015",
+         "p. 17"
+        ]
+       ]
+      },
+      {
+       "texte": "L’eau atteint Fréjus 20 à 26 minutes après la rupture selon les documents ; 21 minutes pour le Comité français des barrages et réservoirs.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 3"
+        ],
+        [
+         "aria"
+        ],
+        [
+         "larouzee2021",
+         "p. 21-22"
+        ]
+       ]
+      },
+      {
+       "texte": "Selon Time (14 décembre 1959), le gardien, qu’il appelle « André Ferraud », entend « a terrible cracking », prend son enfant dans son lit et court avec sa femme vers les hauteurs. Time lui fait aussi ouvrir lui-même la vanne, ce que ne disent pas les sources françaises.",
+       "sources": [
+        [
+         "time1959"
+        ]
+       ]
+      },
+      {
+       "texte": "Le gardien n’avait pas le téléphone chez lui, et sa maison est parmi les premières détruites par la vague.",
+       "sources": [
+        [
+         "dl2019",
+         "p. 12"
+        ],
+        [
+         "boudou2015",
+         "p. 39"
+        ]
+       ]
+      },
+      {
+       "texte": "Il n’existait alors aucun plan d’alerte ou d’évacuation pour les barrages.",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 12"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:17",
+     "titre": "La nuit de Fréjus",
+     "items": [
+      {
+       "texte": "La vague rase des dizaines de fermes et de maisons : 52 selon l’exposition de Fréjus, 103 totalement détruites selon M. Boudou.",
+       "sources": [
+        [
+         "expo",
+         "p. 3"
+        ],
+        [
+         "boudou2015",
+         "p. 22"
+        ]
+       ]
+      },
+      {
+       "texte": "Les bases de deux plots du barrage, d’environ 700 m³ et près de 2 000 t chacune, sont emportées.",
+       "sources": [
+        [
+         "dl2019",
+         "p. 4"
+        ]
+       ]
+      },
+      {
+       "texte": "L’eau touche d’abord l’ouest de Fréjus et le quartier des Arènes, recouvert de boue ; elle épargne la plus grande partie du centre ancien, situé sur une butte.",
+       "sources": [
+        [
+         "boudou2015",
+         "p. 18"
+        ],
+        [
+         "expo",
+         "p. 3"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (9:54) : Fréjus, les Arènes, 4 décembre 1959, photographie aérienne de l’IGN (vue 183), Licence Ouverte 2.0.",
+       "sources": [
+        [
+         "aIGN183"
+        ]
+       ]
+      },
+      {
+       "texte": "Dans l’autorail X 2804 Marseille-Nice, le personnel fait passer les voyageurs dans la motrice, plus lourde : 74 selon l’exposition de Fréjus, 70 selon M. Boudou.",
+       "sources": [
+        [
+         "expo",
+         "p. 3"
+        ],
+        [
+         "boudou2015",
+         "p. 23"
+        ]
+       ]
+      },
+      {
+       "texte": "La lame d’eau fait encore 3 m lorsqu’elle rejoint la côte.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:59",
+     "titre": "Le bilan et la commission d’enquête",
+     "items": [
+      {
+       "texte": "423 morts, dont 135 enfants de moins de quinze ans ; le 5 décembre, on porte en terre les 115 premiers cercueils.",
+       "sources": [
+        [
+         "expo",
+         "p. 3-4"
+        ]
+       ]
+      },
+      {
+       "texte": "Images d’archives (10:08 et 10:14) : Fréjus, le déblaiement devant les arènes, et les cercueils, décembre 1959 ; Herbert Maeder, Kantonsbibliothek Appenzell Ausserrhoden (KB-021234 et KB-022089), CC BY-SA 4.0.",
+       "sources": [
+        [
+         "aMaeder1"
+        ],
+        [
+         "aMaeder2"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 5 décembre, les deux ministres nomment une commission de six ingénieurs ; elle « ne comportait aucun géologue » et s’assure le concours du professeur Jean Goguel.",
+       "sources": [
+        [
+         "duffaut2009",
+         "p. 6"
+        ],
+        [
+         "larouzee2021",
+         "p. 6, note 4"
+        ]
+       ]
+      },
+      {
+       "texte": "Deux responsables poursuivis sont relaxés en 1964, puis en appel en 1965 ; le 7 décembre 1967, la Cour de cassation (pourvoi n° 66-91852) retient « qu’aucune faute, à aucun stade, n’a été commise ».",
+       "sources": [
+        [
+         "boudou2015",
+         "p. 29"
+        ],
+        [
+         "duffaut2009",
+         "p. 14"
+        ],
+        [
+         "cfbr2009",
+         "p. 3"
+        ],
+        [
+         "aria"
+        ]
+       ]
+      },
+      {
+       "texte": "L’effet des contraintes sur la perméabilité de la roche était un « phénomène totalement ignoré à l’époque » ; après Malpasset, la mécanique des roches devient une science à part entière.",
+       "sources": [
+        [
+         "cfbr2021",
+         "p. 8"
+        ],
+        [
+         "cfbr2009",
+         "p. 3-5"
+        ]
+       ]
+      },
+      {
+       "texte": "Image d’archive (10:49) : Malpasset, 4 décembre 1959, photographie aérienne de l’IGN (vue 199), Licence Ouverte 2.0, rapprochée de la vue de 1955 à partir de la partie de la voûte restée en place.",
+       "sources": [
+        [
+         "aIGN199"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:57",
+     "titre": "Dans la galerie et en aval",
+     "items": [
+      {
+       "texte": "Après Malpasset, « de très nombreux barrages voûtes existants, dans le monde entier, se virent équipés de voiles de drainage additionnels et de piézomètres », et les premières mises en eau se font « en paliers ».",
+       "sources": [
+        [
+         "cfbr2021",
+         "p. 9"
+        ]
+       ]
+      },
+      {
+       "texte": "Dès 1968, les barrages de plus de 20 m de haut et de plus de 15 millions de m³ doivent avoir un plan particulier d’intervention, avec un réseau de sirènes dans la zone « du premier quart d’heure ».",
+       "sources": [
+        [
+         "cfbr2021",
+         "p. 9"
+        ]
+       ]
+      },
+      {
+       "texte": "Le signal des aménagements hydrauliques en France aujourd’hui : une corne de brume, en cycles de 2 secondes de son et 3 secondes de silence. Le rythme affiché décrit le signal actuel ; la vidéo ne diffuse aucun enregistrement d’alarme.",
+       "sources": [
+        [
+         "legi2007",
+         "article 3"
+        ],
+        [
+         "ddrmAin",
+         "p. 29"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "11:54",
+     "titre": "À la place du gardien",
+     "items": [
+      {
+       "texte": "En novembre 1959, le gardien avait remarqué des infiltrations, des venues d’eau en rive droite et des fissures dans le tapis de béton du même côté ; ces observations n’ont pas été transmises à l’ingénieur-conseil.",
+       "sources": [
+        [
+         "larouzee2021",
+         "p. 19-20"
+        ],
+        [
+         "duffaut2009",
+         "p. 13-14"
+        ]
+       ]
+      },
+      {
+       "texte": "La fuite de rive droite se trouvait « dans une zone non affectée par la rupture », qui a commencé en rive gauche.",
+       "sources": [
+        [
+         "cfbr2009",
+         "p. 2 et 4"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
+  }
+ ],
+ "rapports": [
+  {
+   "pays": "Comité français des barrages et réservoirs",
+   "date": "juillet 2009",
+   "nom": "« Barrage de Malpasset (Var), l’accident du 2 décembre 1959 »",
+   "resume": "La synthèse courte : le barrage, le remplissage, la crue et le mécanisme de la rupture.",
+   "liens": [
+    [
+     "PDF",
+     "cfbr2009"
+    ]
+   ]
+  },
+  {
+   "pays": "Comité français des barrages et réservoirs",
+   "date": "2021",
+   "nom": "« Barrage de Malpasset, l’accident du 2 décembre 1959 » (congrès de la CIGB)",
+   "resume": "Le mécanisme de la rupture, et ce qui a changé ensuite pour les barrages.",
+   "liens": [
+    [
+     "PDF",
+     "cfbr2021"
+    ]
+   ]
+  },
+  {
+   "pays": "J. Larouzée, P. Duffaut",
+   "date": "2021",
+   "nom": "« La rupture du barrage de Malpasset : un cas emblématique d’accident organisationnel ? »",
+   "resume": "Le choix du site, la circulation des mesures, la surveillance, la vanne.",
+   "liens": [
+    [
+     "PDF",
+     "larouzee2021"
+    ]
+   ]
+  },
+  {
+   "pays": "P. Duffaut",
+   "date": "2009",
+   "nom": "« Cinquantenaire de la rupture des fondations et du barrage de Malpasset (Var) »",
+   "resume": "La géologie des appuis, les essais de laboratoire, la commission d’enquête.",
+   "liens": [
+    [
+     "PDF",
+     "duffaut2009"
+    ]
+   ]
+  },
+  {
+   "pays": "M. Boudou",
+   "date": "2015",
+   "nom": "« Monographie de la rupture du barrage de Malpasset »",
+   "resume": "La chronologie de la nuit, les coupures des lignes électriques, le bilan à Fréjus.",
+   "liens": [
+    [
+     "PDF",
+     "boudou2015"
+    ]
+   ]
+  },
+  {
+   "pays": "BARPI",
+   "date": "avril 2009",
+   "nom": "Fiche ARIA n° 29490",
+   "resume": "Le retour d’expérience officiel sur l’accident.",
+   "liens": [
+    [
+     "Fiche",
+     "aria"
+    ]
+   ]
+  }
+ ],
+ "plus_loin": [],
+ "visuels": "Hors images d’archives, reconstitutions schématiques faites pour la vidéo : les cartes, le relief, les coupes, le carnet et la progression de la vague sont schématiques, et certains mouvements ont été amplifiés. Sept images d’archives, créditées passage par passage : trois photographies aériennes de l’IGN, sous Licence Ouverte 2.0 (etalab.gouv.fr/licence-ouverte-open-licence), les vues de Malpasset rapprochées à partir de la partie de la voûte restée en place, avec des tracés sur la vue de 1955 (repérage d’après les métadonnées des missions de l’IGN publiées par Christian Quest) ; quatre photographies de Wikimedia Commons, recadrées et étalonnées : Jean-Pierre Giovenco et Herbert Maeder (Kantonsbibliothek Appenzell Ausserrhoden), CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), et ProfessorX, CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0). Les adaptations conservent leurs licences.",
+ "corrections": [],
+ "sources": {
+  "cfbr2009": {
+   "nom": "Comité français des barrages et réservoirs, « Barrage de Malpasset (Var), l’accident du 2 décembre 1959 » (10 juillet 2009)",
+   "domaine": "barrages-cfbr.eu",
+   "url": "https://barrages-cfbr.eu/IMG/pdf/cfbr_communication_rupture_barrage_malpasset.pdf",
+   "langue": "FR"
+  },
+  "cfbr2021": {
+   "nom": "Comité français des barrages et réservoirs (G. Prévot, A. Carrère, B. Goguel, P. Le Delliou, T. Viard, P. Royet), « Barrage de Malpasset, l’accident du 2 décembre 1959 », 27e congrès de la CIGB, Marseille (2021)",
+   "domaine": "barrages-cfbr.eu",
+   "url": "https://www.barrages-cfbr.eu/IMG/pdf/2022_06_04_cfbr_malpasset_accident_cigb21.pdf",
+   "langue": "FR"
+  },
+  "larouzee2021": {
+   "nom": "J. Larouzée, P. Duffaut (texte achevé par B. Goguel), « La rupture du barrage de Malpasset (France, 1959) : un cas emblématique d’accident organisationnel ? », 27e congrès de la CIGB, Marseille (2021)",
+   "domaine": "barrages-cfbr.eu",
+   "url": "https://www.barrages-cfbr.eu/IMG/pdf/2022_06_04_cfbr_malpasset_organisational_accident_cigb21.pdf",
+   "langue": "FR"
+  },
+  "dl2019": {
+   "nom": "P. Duffaut, J. Larouzée, « Geology, Engineering and Humanities: three sciences behind the Malpasset dam failure (France, 2 December 1959) », Quarterly Journal of Engineering Geology and Hydrogeology (2019)",
+   "domaine": "barrages-cfbr.eu",
+   "url": "https://www.barrages-cfbr.eu/IMG/pdf/2022_06_04_cfbr_malpasset_geology_engineering_humanities_2018-186.full.pdf"
+  },
+  "duffaut2009": {
+   "nom": "P. Duffaut, « Cinquantenaire de la rupture des fondations et du barrage de Malpasset (Var) », Travaux du Comité français d’histoire de la géologie, 3e série, t. XXIII, n° 9 (2009)",
+   "domaine": "annales.org",
+   "url": "https://annales.org/archives/cofrhigeo/Duffaut-Malpasset.pdf",
+   "langue": "FR"
+  },
+  "boudou2015": {
+   "nom": "M. Boudou, « Monographie de la rupture du barrage de Malpasset, 2 décembre 1959 », annexe de sa thèse (université Montpellier III, 2015)",
+   "domaine": "barrages-cfbr.eu",
+   "url": "https://www.barrages-cfbr.eu/IMG/pdf/2022_06_04_cfbr_malpasset_monography_1959_these_mb.pdf",
+   "langue": "FR"
+  },
+  "expo": {
+   "nom": "Ville de Fréjus, « Visite des ruines du barrage de Malpasset · Exposition à la Villa Aurélienne · Textes accompagnant les illustrations »",
+   "domaine": "barrages-cfbr.eu",
+   "url": "https://www.barrages-cfbr.eu/IMG/pdf/textes_expo_villa_aurelienne_fr.pdf",
+   "langue": "FR"
+  },
+  "aria": {
+   "nom": "Ministère chargé de l’environnement, BARPI, fiche ARIA n° 29490, « Rupture d’un barrage, 2 décembre 1959, Malpasset (Var) » (mise à jour d’avril 2009)",
+   "domaine": "aria.developpement-durable.gouv.fr",
+   "url": "https://www.aria.developpement-durable.gouv.fr/fiche_detaillee/29490/",
+   "langue": "FR"
+  },
+  "time1959": {
+   "nom": "Time, « France: The Valley of Death » (14 décembre 1959)",
+   "domaine": "time.com",
+   "url": "https://time.com/archive/6829350/france-the-valley-of-death"
+  },
+  "legi2007": {
+   "nom": "Arrêté du 23 mars 2007 relatif aux caractéristiques techniques du signal national d’alerte (Légifrance)",
+   "domaine": "legifrance.gouv.fr",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006557512/2026-04-02",
+   "langue": "FR"
+  },
+  "ddrmAin": {
+   "nom": "Préfecture de l’Ain, Dossier départemental des risques majeurs, « L’alerte et l’organisation des secours »",
+   "domaine": "ain.gouv.fr",
+   "url": "https://www.ain.gouv.fr/contenu/telechargement/32149/224624/file/Ddrm2021_V8_01_07_2025.pdf#page=29",
+   "langue": "FR"
+  },
+  "aRuines": {
+   "nom": "Wikimedia Commons, les ruines du barrage, 28 juillet 2019 (Jean-Pierre Giovenco, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Ruine_du_barrage-vo%C3%BBte_de_Malpasset,_%C3%A9difi%C3%A9_sur_la_rivi%C3%A8re_le_Reyran,_%C3%A0_Fr%C3%A9jus_(Var)_-_photo_1,.jpg"
+  },
+  "aAppui": {
+   "nom": "Wikimedia Commons, les restes de l’appui de la rive gauche, 1988 (ProfessorX, CC BY-SA 3.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Malpasset_dam1988-Boulders-left-abutment.jpg"
+  },
+  "aMaeder1": {
+   "nom": "Wikimedia Commons, Fréjus, le déblaiement devant les arènes, 1959 (Herbert Maeder, Kantonsbibliothek Appenzell Ausserrhoden, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:CH-KBAR_-_Dammbruchkatastrophe_-_KB-021234.tif"
+  },
+  "aMaeder2": {
+   "nom": "Wikimedia Commons, Fréjus, les cercueils, décembre 1959 (Herbert Maeder, Kantonsbibliothek Appenzell Ausserrhoden, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:CH-KBAR_-_Dammbruchkatastrophe_-_KB-022089.tif"
+  },
+  "aIGN55": {
+   "nom": "IGN, Géoplateforme, Malpasset, 8 août 1955, vue 68 (fichier TIFF, Licence Ouverte 2.0)",
+   "domaine": "data.geopf.fr",
+   "url": "https://data.geopf.fr/telechargement/download/pva/3544-0061/IGNF_PVA_1-0__1955-08-08__C3544-0061_1955_F3544-3644_0068.tif",
+   "langue": "FR"
+  },
+  "aIGN183": {
+   "nom": "IGN, Géoplateforme, Fréjus, les Arènes, 4 décembre 1959, vue 183 (fichier TIFF, Licence Ouverte 2.0)",
+   "domaine": "data.geopf.fr",
+   "url": "https://data.geopf.fr/telechargement/download/pva/3544-0491/IGNF_PVA_1-0__1959-12-04__C3544-0491_1959_CDP1478_0183.tif",
+   "langue": "FR"
+  },
+  "aIGN199": {
+   "nom": "IGN, Géoplateforme, Malpasset, 4 décembre 1959, vue 199 (fichier TIFF, Licence Ouverte 2.0)",
+   "domaine": "data.geopf.fr",
+   "url": "https://data.geopf.fr/telechargement/download/pva/3544-0491/IGNF_PVA_1-0__1959-12-04__C3544-0491_1959_CDP1478_0199.tif",
+   "langue": "FR"
+  }
+ }
+}
