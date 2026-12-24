@@ -4,11 +4,10 @@
  "titre": "Titan",
  "sous_titre": "OceanGate’s submersible, June 18, 2023. A file in two parts.",
  "description": "Sources for Worst-Case Mechanics’ videos on the Titan submersible, passage by passage: official investigations, press reports and testimony.",
- "verifie": "December 8, 2026",
- "mise_a_jour": "December 8, 2026",
- "image_entete": "titan-en-part-1.jpg",
+ "verifie": "December 24, 2026",
+ "mise_a_jour": "December 24, 2026",
  "image_partage": "titan-en-part-1.jpg",
- "image_alt": "Video thumbnail: “Titan: the hull would fail”, Part 1/2, the submersible on the seabed, its carbon fiber hull cut open on a glowing red crack.",
+ "image_alt": "Four pierced plates; a red beam passes through a hole in each.",
  "titre_rapports": "The official reports",
  "parties": [
   {
@@ -18,7 +17,7 @@
    "mise_en_ligne": "December 8, 2026",
    "youtube": "-UrtM2_FqO8",
    "miniature": "titan-en-part-1.jpg",
-   "note": "part 1 of 2: part 2, the final dive, comes out Friday, December 11",
+   "note": "",
    "passages": [
     {
      "t": "00:00",
@@ -678,6 +677,1126 @@
      "nuances": []
     }
    ]
+  },
+  {
+   "id": "part-2",
+   "numero": 2,
+   "nom": "The final dive",
+   "mise_en_ligne": "December 11, 2026",
+   "youtube": "ihiJ4UPryS8",
+   "miniature": "titan-en-part-2.jpg",
+   "note": "",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "The bang, then the arrival",
+     "items": [
+      {
+       "texte": "Titan’s hull gave way at about 10:47 a.m. on June 18, 2023, about 11,000 feet down (3,341 meters per the Coast Guard board, 3,363 meters per the NTSB); all five aboard died instantly. Times are ship’s time, Newfoundland Daylight Time.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary; 4.1.49 to 4.1.51; time zone in 1.10"
+        ],
+        [
+         "ntsb",
+         "p. 9"
+        ]
+       ]
+      },
+      {
+       "texte": "At 5:15 a.m., the Polar Prince reached the wreck site with Titan and its launch platform in tow, about 370 nautical miles (426 miles, 685 km) southeast of St. John’s.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.17"
+        ],
+        [
+         "ntsb",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "Titan was 22 feet (6.7 meters) long overall.",
+       "sources": [
+        [
+         "ntsb",
+         "table, p. 13"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (0:29): Captain Smith’s bathtub on the Titanic wreck (2003); Lori Johnston, NOAA-OE, public domain.",
+       "sources": [
+        [
+         "aBath"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:57",
+     "titre": "Divers and crew",
+     "items": [
+      {
+       "texte": "Divers left by small boat at 5:58 a.m. to prepare the sub; at 7:35 a.m., a second boat took the five people of dive 88 to the platform.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.23 to 4.1.26"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:06",
+     "titre": "The five people on board",
+     "items": [
+      {
+       "texte": "Stockton Rush, OceanGate’s CEO and the pilot; Paul-Henri Nargeolet, 77; Shahzada Dawood, 48, and his son Suleman, 19; Hamish Harding, 58.",
+       "sources": [
+        [
+         "mbi",
+         "section 3, table 2"
+        ]
+       ]
+      },
+      {
+       "texte": "Nargeolet, a former French Navy commander, had made more than 35 dives to the Titanic (other outlets say 37 or 38).",
+       "sources": [
+        [
+         "ajc"
+        ],
+        [
+         "star"
+        ]
+       ]
+      },
+      {
+       "texte": "Harding reached the deepest point of the ocean, in the Mariana Trench, on March 5, 2021, with Victor Vescovo.",
+       "sources": [
+        [
+         "cbsHarding"
+        ]
+       ]
+      },
+      {
+       "texte": "Suleman took a Rubik’s Cube to set a record for the deepest solve, according to his mother.",
+       "sources": [
+        [
+         "cbsRubik"
+        ]
+       ]
+      },
+      {
+       "texte": "A seat cost up to $250,000 in 2022 and 2023.",
+       "sources": [
+        [
+         "mbi",
+         "4.4.15 and 4.6.6"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:36",
+     "titre": "Boarding and release",
+     "items": [
+      {
+       "texte": "About 8:30 a.m., the crew was aboard and the forward dome closed, fastened from outside by OceanGate staff with 18 bolts.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.27"
+        ],
+        [
+         "ntsb",
+         "p. 8"
+        ]
+       ]
+      },
+      {
+       "texte": "No seats: passengers sat cross-legged on the floor; the only viewport was in the forward dome.",
+       "sources": [
+        [
+         "abc7"
+        ],
+        [
+         "ntsb",
+         "p. 13"
+        ]
+       ]
+      },
+      {
+       "texte": "At 9:14 a.m., about 30 feet down, Titan left its platform; the wreck lies at 3,840 meters (12,598 feet).",
+       "sources": [
+        [
+         "mbi",
+         "4.1.29, 4.1.31 and 4.1.2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:59",
+     "titre": "The descent and the texts",
+     "items": [
+      {
+       "texte": "Free fall under weights at about 98 feet (30 meters) a minute.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 8"
+        ]
+       ]
+      },
+      {
+       "texte": "No cable and no voice: short text messages through an acoustic modem, with 15 to 30 seconds of delay.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.32 and 4.1.54.1"
+        ]
+       ]
+      },
+      {
+       "texte": "A former passenger, Mike Reiss, said contact was lost on each of his dives; an OceanGate engineer also told the NTSB of earlier losses of communication.",
+       "sources": [
+        [
+         "abc7"
+        ],
+        [
+         "ntsb",
+         "note 11"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:15",
+     "titre": "Contact lost, then “all good here”",
+     "items": [
+      {
+       "texte": "9:53:51 a.m.: communications lost; for 13 minutes, the ship kept asking whether Titan could see the Polar Prince on its display.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.43"
+        ]
+       ]
+      },
+      {
+       "texte": "10:11:18 a.m., between 7,227 and 7,509 feet: “yes”, “lost system and chat settings”, “this is ph”, then “all good here”. PH is Paul-Henri Nargeolet.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.45 and table 2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:40",
+     "titre": "The bow, the water sample",
+     "items": [
+      {
+       "texte": "10:29:12 a.m., Titan about 9,294 feet down: “are you at the bow?”; the ship answers “polar prince not at bow. Making our way there.”",
+       "sources": [
+        [
+         "mbi",
+         "4.1.47"
+        ]
+       ]
+      },
+      {
+       "texte": "About 10:40 a.m., at 10,331 feet: “no Niskin. Never cleaned and string baf.” A Niskin bottle is a water sampler.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.48 and note 6"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:59",
+     "titre": "10:47",
+     "items": [
+      {
+       "texte": "About 10:47:02 a.m., at 10,961 feet (3,341 meters): “dropped two wts”, received on the ship at 10:47:26. The wreck lies at 3,840 meters: about 1,600 feet (500 meters) to go.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.49, 4.1.54 and 4.1.2"
+        ]
+       ]
+      },
+      {
+       "texte": "Dropping weights at that depth was the usual way to slow the descent near the bottom.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.54.2 and note 7"
+        ],
+        [
+         "ntsb",
+         "p. 9"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:16",
+     "titre": "The hull gives way",
+     "items": [
+      {
+       "texte": "Catastrophic implosion at about 10:47:09 a.m., from the loss of structural integrity of the pressure vessel; the five occupants died instantly.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.51"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:26",
+     "titre": "The bang on the ship",
+     "items": [
+      {
+       "texte": "10:47:11 a.m.: the communications team heard a “bang”; the team leader asked “What was that bang?”, with no evidence of any further discussion.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.52"
+        ]
+       ]
+      },
+      {
+       "texte": "Two seconds between implosion and bang: about the time sound takes to rise through 3,300 meters of water (calculation made for the video).",
+       "sources": [
+        [
+         "mbi",
+         "4.1.51 and 4.1.52"
+        ]
+       ]
+      },
+      {
+       "texte": "A sound like a car door slamming; Wendy Rush was at the messaging computer, in the Polar Prince video released by the Coast Guard board.",
+       "sources": [
+        [
+         "explorersweb"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:44",
+     "titre": "The logbook",
+     "items": [
+      {
+       "texte": "11:15 a.m.: the captain is told; the logbook reads “1047 lost communication with TITAN”, “not perceived to be an emergency by OceanGate”.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.59"
+        ]
+       ]
+      },
+      {
+       "texte": "Two to three messages a minute until 2:50 p.m., none answered.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.61"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:57",
+     "titre": "3 p.m.",
+     "items": [
+      {
+       "texte": "OceanGate’s plan had the pilot start the ascent 60 minutes after losing communications: Titan should have surfaced about 3 p.m. Nothing was seen.",
+       "sources": [
+        [
+         "ntsb",
+         "pp. 9–10"
+        ],
+        [
+         "mbi",
+         "4.1.62 and 4.1.63"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:07",
+     "titre": "Three more hours",
+     "items": [
+      {
+       "texte": "OceanGate’s procedure allowed “an additional 3 hours of local surface search” before contacting outside emergency services.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.60 and 4.1.63"
+        ],
+        [
+         "ntsb",
+         "p. 10"
+        ]
+       ]
+      },
+      {
+       "texte": "The Coast Guard’s First District did not know about the dives, and no emergency response assets were standing by.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.66"
+        ],
+        [
+         "ntsb",
+         "Executive Summary, pp. vi–vii"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:20",
+     "titre": "The alert",
+     "items": [
+      {
+       "texte": "A satellite call to the rescue center in Halifax was cut off (6:27 p.m. per the captain, about 6:55 p.m. per the NTSB).",
+       "sources": [
+        [
+         "mbi",
+         "4.1.64"
+        ],
+        [
+         "ntsb",
+         "p. 10"
+        ]
+       ]
+      },
+      {
+       "texte": "7:10 p.m.: the alert reaches the Coast Guard’s rescue center in Boston, responsible for the area, 8 hours and 23 minutes after the last message.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.65 and note 9"
+        ],
+        [
+         "ntsb",
+         "p. 10"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:35",
+     "titre": "The first night",
+     "items": [
+      {
+       "texte": "10 p.m.: a Coast Guard C-130 takes off from Newfoundland; on scene at 11:25 p.m. for an overflight search.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.67"
+        ],
+        [
+         "ntsb",
+         "p. 11"
+        ]
+       ]
+      },
+      {
+       "texte": "The dome was bolted from the outside: the occupants could not open it.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 8"
+        ],
+        [
+         "wsls"
+        ]
+       ]
+      },
+      {
+       "texte": "About 96 hours of emergency oxygen and carbon dioxide scrubbing at the start of the dive.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 9"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (4:36): a Coast Guard International Ice Patrol C-130 off Newfoundland (June 10, 1997); U.S. Coast Guard, PO1 Brandon Brewer, public domain.",
+       "sources": [
+        [
+         "aIcePatrol"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:54",
+     "titre": "Monday",
+     "items": [
+      {
+       "texte": "June 19: the news is public worldwide; US and Canadian aircraft search the surface, in fog.",
+       "sources": [
+        [
+         "ntsb",
+         "pp. 11–12"
+        ],
+        [
+         "dfo"
+        ]
+       ]
+      },
+      {
+       "texte": "Canadian patrol aircraft drop sonobuoys.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 12 and note 14"
+        ],
+        [
+         "mbi",
+         "4.1.67"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (4:58): a Coast Guard HC-130 ready to search, St. John’s (June 21, 2023); U.S. Coast Guard, PO1 Amber Howie, public domain.",
+       "sources": [
+        [
+         "aHC130"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:06",
+     "titre": "The robots",
+     "items": [
+      {
+       "texte": "Bringing a deep-diving ROV on site normally takes about two weeks.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 12"
+        ],
+        [
+         "mbi",
+         "4.1.69"
+        ]
+       ]
+      },
+      {
+       "texte": "The ROV Odysseus (Pelagic Research Services, Buffalo, New York) was flown to Newfoundland by a military transport plane.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.69"
+        ],
+        [
+         "ntsb",
+         "p. 12"
+        ]
+       ]
+      },
+      {
+       "texte": "At the US Navy’s request, France diverted the research ship L’Atalante, within 48 hours of the site, with the ROV Victor 6000.",
+       "sources": [
+        [
+         "ifremer"
+        ],
+        [
+         "mbi",
+         "4.1.71"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (5:21): the French research ship L’Atalante; Stéphane Lesbats, Ifremer, CC BY 4.0.",
+       "sources": [
+        [
+         "aAtalante"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (5:25): the ROV Victor 6000 (2009); Olivier Dugornay, Ifremer, CC BY 4.0.",
+       "sources": [
+        [
+         "aVictor"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:28",
+     "titre": "Tuesday, the Deep Energy",
+     "items": [
+      {
+       "texte": "June 20: the Deep Energy is the first ship on scene with ROVs (5:17 a.m. per the Coast Guard board, about 3 p.m. per the NTSB).",
+       "sources": [
+        [
+         "mbi",
+         "4.1.70"
+        ],
+        [
+         "ntsb",
+         "p. 12"
+        ]
+       ]
+      },
+      {
+       "texte": "Its two ROVs were rated to 3,000 meters (9,843 feet); one, sent almost 1,000 meters (3,281 feet) beyond its rated depth, was destroyed.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 12"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (5:28): the Deep Energy in Rotterdam (February 8, 2015); Alf van Beem, CC0.",
+       "sources": [
+        [
+         "aDeepEnergy"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:47",
+     "titre": "The banging",
+     "items": [
+      {
+       "texte": "Canadian sonobuoys picked up banging noises on Tuesday night and Wednesday, at roughly 30-minute intervals.",
+       "sources": [
+        [
+         "cbsBanging"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (5:50): a Canadian CP-140 Aurora patrol plane (August 30, 2008); GTD Aquitaine, public domain.",
+       "sources": [
+        [
+         "aAurora"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:58",
+     "titre": "Wednesday",
+     "items": [
+      {
+       "texte": "June 21: the Coast Guard confirms the noises without knowing their source (Capt. Jamie Frederick: “we don’t know what they are”).",
+       "sources": [
+        [
+         "cbsJune21"
+        ]
+       ]
+      },
+      {
+       "texte": "About 20 hours of oxygen left, if the crew was alive: counted from the 96 hours at the start of the dive; on Tuesday afternoon, the Coast Guard said “around 40 hours”.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 9"
+        ],
+        [
+         "cbsJune21"
+        ]
+       ]
+      },
+      {
+       "texte": "11 vessels and 4 aircraft searched 12,145 square miles (square nautical miles in the Executive Summary): more than 12,000 either way.",
+       "sources": [
+        [
+         "mbi",
+         "4.1.70; Executive Summary"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (5:58): a Coast Guard HC-130 over L’Atalante (June 21, 2023); U.S. Coast Guard District 1, public domain.",
+       "sources": [
+        [
+         "aHC130Atalante"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (6:09): Coast Guard C-130 search patterns (June 20–21, 2023); U.S. Coast Guard District 1, public domain.",
+       "sources": [
+        [
+         "aPattern"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:13",
+     "titre": "Christine and Alina Dawood",
+     "items": [
+      {
+       "texte": "Christine Dawood waited aboard the Polar Prince with her daughter Alina, 17; she had given her place on the dive to their son, and said hope was the “only thing that got us through it”.",
+       "sources": [
+        [
+         "abc7ny"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (6:14): the Polar Prince leaving Halifax (photo, June 10, 2024); GRDN711, CC BY 4.0.",
+       "sources": [
+        [
+         "aPolarHalifax"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:29",
+     "titre": "Thursday morning",
+     "items": [
+      {
+       "texte": "The 96 hours ran out on Thursday morning; Christine Dawood “lost hope” and wrote to her family that she was “preparing for the worst”.",
+       "sources": [
+        [
+         "abc7ny"
+        ],
+        [
+         "ntsb",
+         "p. 9"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:38",
+     "titre": "The debris",
+     "items": [
+      {
+       "texte": "Odysseus, loaded aboard the Horizon Arctic about 5 a.m. on June 21, found the tail cone and both titanium domes on June 22 at 9:40 a.m., near the last known position.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 12"
+        ],
+        [
+         "mbi",
+         "4.1.72"
+        ]
+       ]
+      },
+      {
+       "texte": "About 1,600 feet from the Titanic’s bow, per Rear Adm. John Mauger (about 500 meters per the NTSB).",
+       "sources": [
+        [
+         "cbsBoston"
+        ],
+        [
+         "ntsb",
+         "p. 12"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:54",
+     "titre": "The announcement",
+     "items": [
+      {
+       "texte": "The families were told first; that afternoon in Boston, Rear Adm. John Mauger said the debris was “consistent with the catastrophic loss of the pressure chamber”.",
+       "sources": [
+        [
+         "cbsBoston"
+        ],
+        [
+         "abc7ny"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:13",
+     "titre": "The Navy’s sound, the banging explained",
+     "items": [
+      {
+       "texte": "On Sunday, the US Navy had registered “an anomaly consistent with an implosion or explosion”, “not definitive”, and shared it with the incident commander; it was made public on June 22.",
+       "sources": [
+        [
+         "npr"
+        ]
+       ]
+      },
+      {
+       "texte": "According to the Navy, the banging was most likely ocean noise or noise from other search ships.",
+       "sources": [
+        [
+         "cbsBanging"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:28",
+     "titre": "Recovery",
+     "items": [
+      {
+       "texte": "Debris landed in St. John’s from the Horizon Arctic on June 28, 2023, with presumed human remains; more debris and remains were recovered in October 2023.",
+       "sources": [
+        [
+         "pbsRemains"
+        ],
+        [
+         "nbc"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (7:29): Coast Guard engineers survey Titan’s aft titanium end cap (October 2023); U.S. Coast Guard, CWO Melissa Leake, public domain.",
+       "sources": [
+        [
+         "aEndcap"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:36",
+     "titre": "Four days",
+     "items": [
+      {
+       "texte": "Implosion at 10:47 a.m. on Sunday, June 18; debris found on Thursday, June 22 (passages 03:16 and 06:38).",
+       "sources": [
+        [
+         "mbi",
+         "4.1.51 and 4.1.72"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:42",
+     "titre": "Eleven months earlier",
+     "items": [
+      {
+       "texte": "Dive 80 was on July 15, 2022, eleven months before the final dive. The first two safeguards are in part 1 (passages 03:23 to 06:48).",
+       "sources": [
+        [
+         "mbi",
+         "4.34.8"
+        ],
+        [
+         "ntsb",
+         "pp. 28–29"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:57",
+     "titre": "Safeguard 3 · Watching the hull",
+     "items": [
+      {
+       "texte": "July 15, 2022, dive 80: on the ascent, people inside Titan and on a small boat heard a “loud bang”; the acoustic sensors recorded a burst of activity and some strain gauges jumped.",
+       "sources": [
+        [
+         "ntsb",
+         "pp. 28 and 44"
+        ],
+        [
+         "mbi",
+         "4.34.8"
+        ]
+       ]
+      },
+      {
+       "texte": "After looking at the data, Rush told the director of engineering: “Let’s dive again and see what happens.”",
+       "sources": [
+        [
+         "ntsb",
+         "p. 28"
+        ]
+       ]
+      },
+      {
+       "texte": "On the following dives, the hull strained differently (non-linear strain below 500 meters on dives 81 to 83).",
+       "sources": [
+        [
+         "ntsb",
+         "p. 45, figure 21"
+        ],
+        [
+         "mbi",
+         "pp. 279–280"
+        ]
+       ]
+      },
+      {
+       "texte": "Five co-bonded carbon fiber layers, each about an inch thick; long voids in two of the adhesive interfaces, where the delaminations likely began after dive 80.",
+       "sources": [
+        [
+         "ntsb",
+         "Executive Summary, p. vi; pp. 36 and 51"
+        ]
+       ]
+      },
+      {
+       "texte": "OceanGate tracked strain against elapsed time, which hid the change; plotted against depth, it is obvious.",
+       "sources": [
+        [
+         "ntsb",
+         "p. vi"
+        ],
+        [
+         "mbi",
+         "p. 308 and section 5.17"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:36",
+     "titre": "Safeguard 4 · Maintenance",
+     "items": [
+      {
+       "texte": "Most of the winter of 2022–2023 outside, uncovered, in a parking lot in St. John’s, until Titan was moved indoors on February 6, 2023.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 28, figure 9"
+        ],
+        [
+         "mbi",
+         "section 5.20"
+        ]
+       ]
+      },
+      {
+       "texte": "No hull inspection after dive 80: the insert was never removed, and with it in place only 1 to 3 inches of the hull could be seen.",
+       "sources": [
+        [
+         "mbi",
+         "4.34.8.2, 4.14.8 and section 5.17"
+        ]
+       ]
+      },
+      {
+       "texte": "In 2023, Titan was towed on its platform behind the Polar Prince instead of carried on deck: about 2,900 nautical miles (about 3,300 miles, 5,370 km) of open ocean.",
+       "sources": [
+        [
+         "ntsb",
+         "p. 52 and section 1.3.7.3"
+        ]
+       ]
+      },
+      {
+       "texte": "May 24, 2023, in heavy seas: the front of the platform and the sub found under water at the end of the towline.",
+       "sources": [
+        [
+         "mbi",
+         "4.38.19 to 4.38.22, figure 238"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:02",
+     "titre": "Dive 88",
+     "items": [
+      {
+       "texte": "Dive 88 on June 18, 2023 (OceanGate numbered dives across both hulls; this hull’s first dive was dive 50).",
+       "sources": [
+        [
+         "ntsb",
+         "table 6, p. 29, and Appendix C"
+        ]
+       ]
+      },
+      {
+       "texte": "A local buckling failure of the pressure vessel, most likely at the joint between the forward titanium segment and the hull, or in the carbon fiber near the front.",
+       "sources": [
+        [
+         "ntsb",
+         "pp. vi and 53"
+        ],
+        [
+         "mbi",
+         "6.1.1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:18",
+     "titre": "The investigations",
+     "items": [
+      {
+       "texte": "Coast Guard board: “a preventable tragedy” and Rush’s negligence; had he survived, it would have recommended referring the matter to the Department of Justice.",
+       "sources": [
+        [
+         "mbi",
+         "Executive Summary; 6.5, pp. 322–323"
+        ],
+        [
+         "uscgPR"
+        ]
+       ]
+      },
+      {
+       "texte": "NTSB probable cause: “OceanGate’s inadequate engineering process, which failed to establish the actual strength and durability of the Titan pressure vessel”.",
+       "sources": [
+        [
+         "ntsb",
+         "p. vii and section 3.2, p. 66"
+        ]
+       ]
+      },
+      {
+       "texte": "With an emergency response plan and assets standing by, Titan would likely have been found sooner, “even though a rescue was not possible in this case”.",
+       "sources": [
+        [
+         "ntsb",
+         "pp. vi–vii"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (9:20): Coast Guard Headquarters, Washington (August 21, 2015); U.S. Coast Guard, SCPO Michael Hvozda, public domain.",
+       "sources": [
+        [
+         "aHQ"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:46",
+     "titre": "Recommendations",
+     "items": [
+      {
+       "texte": "Canada’s Transportation Safety Board, June 17, 2026: six recommendations to Transport Canada, over a “lack of regulatory oversight”.",
+       "sources": [
+        [
+         "tsb"
+        ],
+        [
+         "globalnews"
+        ]
+       ]
+      },
+      {
+       "texte": "17 recommendations from the Coast Guard board and 4 from the NTSB: with Canada’s six, more than two dozen.",
+       "sources": [
+        [
+         "mbi",
+         "section 8"
+        ],
+        [
+         "gcaptain"
+        ],
+        [
+         "ntsb",
+         "section 4, p. 67"
+        ]
+       ]
+      },
+      {
+       "texte": "Most of them aim at outside oversight before vessels carry people to great depths.",
+       "sources": [
+        [
+         "ntsb",
+         "section 4"
+        ],
+        [
+         "mbi",
+         "section 8"
+        ],
+        [
+         "tsb"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
   }
  ],
  "rapports": [
@@ -685,7 +1804,7 @@
    "pays": "United States",
    "date": "August 4, 2025",
    "nom": "U.S. Coast Guard, Marine Board of Investigation",
-   "resume": "A “preventable” loss: design, certification, maintenance and inspection. 17 recommendations. Part one cites its sections.",
+   "resume": "A “preventable” loss: design, certification, maintenance and inspection. 17 recommendations. Both parts cite its sections.",
    "liens": [
     [
      "Report, PDF",
@@ -723,7 +1842,7 @@
   }
  ],
  "plus_loin": [],
- "visuels": "Schematic reconstructions made for the video: proportions and curves are illustrative, documents and messages are reconstructed, and people are shown as line-drawn figures. Archive images are credited passage by passage, from Wikimedia Commons: public domain, or under CC BY 2.0 (creativecommons.org/licenses/by/2.0), CC BY 3.0 (creativecommons.org/licenses/by/3.0), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0) and CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0) licenses.",
+ "visuels": "Schematic reconstructions made for the video: proportions and curves are illustrative, documents and messages are reconstructed, and people are shown as line-drawn figures. Archive images are credited passage by passage, from Wikimedia Commons: public domain or CC0 (creativecommons.org/publicdomain/zero/1.0), or under CC BY 2.0 (creativecommons.org/licenses/by/2.0), CC BY 3.0 (creativecommons.org/licenses/by/3.0), CC BY 4.0 (creativecommons.org/licenses/by/4.0), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0) and CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0) licenses.",
  "corrections": [],
  "sources": {
   "mbi": {
@@ -836,6 +1955,160 @@
    "nom": "Wikimedia Commons, Horizon Arctic, 2022 (Gordon Leggett, CC BY-SA 4.0)",
    "domaine": "commons.wikimedia.org",
    "url": "https://commons.wikimedia.org/wiki/File:2022-08-21_01_HORIZON_ARCTIC_-_IMO_9732838.jpg"
+  },
+  "ajc": {
+   "nom": "Associated Press, via The Atlanta Journal-Constitution, “Titanic expert for Georgia company believed dead in lost submersible” (June 2023)",
+   "domaine": "ajc.com",
+   "url": "https://www.ajc.com/news/titanic-expert-for-georgia-company-believed-dead-in-lost-submersible/OULD33ANTZBTDCBY4S6H4EJT7E"
+  },
+  "star": {
+   "nom": "Reuters, via The Star, “Missing French diver Paul-Henri Nargeolet is world expert on Titanic” (June 21, 2023)",
+   "domaine": "thestar.com.my",
+   "url": "https://thestar.com.my/news/world/2023/06/22/missing-french-diver-paul-henri-nargeolet-is-world-expert-on-titanic"
+  },
+  "cbsHarding": {
+   "nom": "CBS News Boston, “Missing sub passenger knew risks of deep ocean exploration” (June 21, 2023)",
+   "domaine": "cbsnews.com",
+   "url": "https://www.cbsnews.com/boston/news/titanic-submarine-passenger-hamish-harding-knew-risks/"
+  },
+  "cbsRubik": {
+   "nom": "CBS News, “Teen on doomed Titanic sub couldn’t wait for chance to set Rubik’s Cube record during trip, his mother says” (June 26, 2023)",
+   "domaine": "cbsnews.com",
+   "url": "https://www.cbsnews.com/news/titanic-sub-mother-of-teen-suleman-dawood-oceangate-titan-rubiks-cube-record/"
+  },
+  "abc7": {
+   "nom": "ABC7 San Francisco, “Inside the missing Titanic tourist sub: Former Titan passengers describe cramped conditions” (June 21, 2023)",
+   "domaine": "abc7news.com",
+   "url": "https://abc7news.com/post/missing-submarine-submersible-sub-titanic/13409829/"
+  },
+  "explorersweb": {
+   "nom": "Explorersweb, “Support Ship Caught Sound of the Titan Submersible Imploding” (May 29, 2025)",
+   "domaine": "explorersweb.com",
+   "url": "https://explorersweb.com/support-ship-caught-sound-of-the-titan-submersible-imploding/"
+  },
+  "wsls": {
+   "nom": "Associated Press, via WSLS, “Outlook bleak for passengers on the Titan, despite massive rescue effort” (June 21, 2023)",
+   "domaine": "wsls.com",
+   "url": "https://www.wsls.com/news/national/2023/06/21/outlook-bleak-for-passengers-on-the-titan-despite-massive-rescue-effort/"
+  },
+  "dfo": {
+   "nom": "Fisheries and Oceans Canada, Question Period note DFO-2023-QP-00075 on the Titan search (2023)",
+   "domaine": "search.open.canada.ca",
+   "url": "https://search.open.canada.ca/qpnotes/record/dfo-mpo%2CDFO-2023-QP-00075",
+   "officielle": true
+  },
+  "ifremer": {
+   "nom": "Ifremer, news release on L’Atalante and Victor 6000 joining the Titan search (June 20, 2023)",
+   "domaine": "ifremer.fr",
+   "url": "https://www.ifremer.fr/sites/default/files/2023-06/cp_atalante_titan_engl_0.pdf",
+   "officielle": true,
+   "pdf": true
+  },
+  "cbsBanging": {
+   "nom": "CBS News, “What were the mysterious banging noises heard during the search for the missing Titanic sub?” (June 23, 2023)",
+   "domaine": "cbsnews.com",
+   "url": "https://www.cbsnews.com/news/titanic-submarine-implosion-what-was-banging-noise-heard-during-search/"
+  },
+  "cbsJune21": {
+   "nom": "CBS News, “Search for missing Titanic sub yields noises for a 2nd day, U.S. Coast Guard says” (June 21, 2023)",
+   "domaine": "cbsnews.com",
+   "url": "https://www.cbsnews.com/news/missing-submarine-titanic-us-coast-guard-watch-live-stream-today-2023-06-21/"
+  },
+  "abc7ny": {
+   "nom": "Associated Press, via ABC7 New York, on Christine Dawood’s BBC interview (June 26, 2023)",
+   "domaine": "abc7ny.com",
+   "url": "https://abc7ny.com/missing-sub-titanic-victims-submersible/13429601/"
+  },
+  "cbsBoston": {
+   "nom": "CBS News Boston, “‘Catastrophic implosion’: Navy detected acoustic anomaly shortly after Titan lost contact” (June 22, 2023)",
+   "domaine": "cbsnews.com",
+   "url": "https://www.cbsnews.com/boston/news/missing-submarine-titan-oceangate-expeditions-latest-debris-field/"
+  },
+  "npr": {
+   "nom": "NPR, via Michigan Public, “The U.S. Navy heard the likely implosion of the missing Titan sub on Sunday” (June 23, 2023)",
+   "domaine": "michiganpublic.org",
+   "url": "https://www.michiganpublic.org/2023-06-23/the-u-s-navy-heard-the-likely-implosion-of-the-missing-titan-sub-on-sunday"
+  },
+  "pbsRemains": {
+   "nom": "Associated Press, via PBS NewsHour, “‘Presumed human remains’ found in wreckage of Titanic tourist sub, U.S. Coast Guard says” (June 28, 2023)",
+   "domaine": "pbs.org",
+   "url": "https://www.pbs.org/newshour/nation/presumed-human-remains-found-in-wreckage-of-titanic-tourist-sub-u-s-coast-guard-says"
+  },
+  "nbc": {
+   "nom": "NBC News, “More presumed human remains recovered from imploded Titan submersible” (October 2023)",
+   "domaine": "nbcnews.com",
+   "url": "https://www.nbcnews.com/news/us-news/presumed-human-remains-recovered-imploded-titan-submersible-rcna119867"
+  },
+  "globalnews": {
+   "nom": "Global News, “Titan submersible didn’t get ‘any oversight’ in Canada, TSB report says” (June 17, 2026)",
+   "domaine": "globalnews.ca",
+   "url": "https://globalnews.ca/news/11909434/titan-submersible-report-tsb/"
+  },
+  "gcaptain": {
+   "nom": "gCaptain, “Titan Tragedy Spurs Sweeping Safety Overhaul: USCG Issues 17 Recommendations Following Fatal Implosion” (August 5, 2025)",
+   "domaine": "gcaptain.com",
+   "url": "https://gcaptain.com/titan-tragedy-spurs-sweeping-safety-overhaul-uscg-issues-17-recommendations-following-fatal-implosion"
+  },
+  "aBath": {
+   "nom": "Wikimedia Commons, Captain Smith’s bathtub on the Titanic wreck, 2003 (Lori Johnston, NOAA-OE, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Captain_Smith%27s_bathroom.jpg"
+  },
+  "aIcePatrol": {
+   "nom": "Wikimedia Commons, International Ice Patrol C-130, 1997 (U.S. Coast Guard, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Ice_Patrol_DVIDS1113963.jpg"
+  },
+  "aHC130": {
+   "nom": "Wikimedia Commons, Coast Guard air crew before an overflight search for Titan, June 21, 2023 (U.S. Coast Guard, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Coast_Guard_air_crew_conducts_overflight_search_for_missing_submersible,_Titan_-_230621-G-MJ422-1003.jpg"
+  },
+  "aAtalante": {
+   "nom": "Wikimedia Commons, the research ship L’Atalante (Stéphane Lesbats, Ifremer, CC BY 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Navire_Oc%C3%A9anographique_L%27Atalante_(Ifremer_00747-85854_-_42621).jpg"
+  },
+  "aVictor": {
+   "nom": "Wikimedia Commons, the ROV Victor 6000, 2009 (Olivier Dugornay, Ifremer, CC BY 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:ROV_Victor_6000_(Ifremer_00572-68406_-_26295).jpg"
+  },
+  "aDeepEnergy": {
+   "nom": "Wikimedia Commons, the Deep Energy in Rotterdam, 2015 (Alf van Beem, CC0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Deep_Energy,_IMO_9481154_at_the_Tweede_Werkhaven,_Port_of_Rotterdam_pic1.JPG"
+  },
+  "aAurora": {
+   "nom": "Wikimedia Commons, CP-140 Aurora, 2008 (GTD Aquitaine, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:CP-140_Aurora_over_Coast_Guard_at_Airshow.jpg"
+  },
+  "aHC130Atalante": {
+   "nom": "Wikimedia Commons, Coast Guard HC-130 and L’Atalante searching for Titan, 2023 (U.S. Coast Guard, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Coast_Guard_HC-130_and_L%E2%80%99Atalante_searching_for_Titan.jpg"
+  },
+  "aPattern": {
+   "nom": "Wikimedia Commons, search pattern for the submersible Titan, 2023 (U.S. Coast Guard, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Search_pattern_for_the_submersible_Titan_(DVIDS_7873645).jpg"
+  },
+  "aPolarHalifax": {
+   "nom": "Wikimedia Commons, the Polar Prince in Halifax, 2024 (GRDN711, CC BY 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:2024-06-10_POLAR_PRINCE_-_IMO_5329566_-_Halifax,_NS_CAN.jpg"
+  },
+  "aEndcap": {
+   "nom": "Wikimedia Commons, survey of Titan’s aft titanium end cap, 2023 (U.S. Coast Guard, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:U.S._Coast_Guard_marine_safety_engineers_conduct_a_survey_of_the_aft_titanium_endcap_from_Titan_-_231001-G-G0000-1001.jpg"
+  },
+  "aHQ": {
+   "nom": "Wikimedia Commons, Coast Guard Headquarters, 2015 (U.S. Coast Guard, public domain)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Douglas_A._Munro_Coast_Guard_Headquarters_Building_-_Image_1_of_7.jpg"
   }
- }
+ },
+ "illustration": "plaques.jpg"
 }
