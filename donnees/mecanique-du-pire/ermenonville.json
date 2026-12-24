@@ -1,0 +1,824 @@
+{
+ "slug": "ermenonville",
+ "numero": "11",
+ "titre": "Ermenonville",
+ "sous_titre": "3 mars 1974 : un DC-10 perd sa porte de soute et s’écrase 77 secondes plus tard",
+ "description": "Les sources de la vidéo de La mécanique du pire sur la catastrophe aérienne d’Ermenonville (3 mars 1974), passage par passage.",
+ "verifie": "24 déc. 2026",
+ "mise_a_jour": "24 déc. 2026",
+ "avertissement": "Les constats techniques sont ceux de la commission d’enquête française et des enquêteurs américains. Le bagagiste d’Orly n’est pas nommé, comme dans la vidéo. Les heures sont celles de Paris ; le rapport les donne en temps universel, une heure de moins.",
+ "image_partage": "ermenonville.jpg",
+ "image_entete": "ermenonville.jpg",
+ "image_alt": "Miniature de la vidéo : un DC-10 dont la porte de soute vient de s’arracher, avec le texte « Il reste 77 secondes » et la date du 3 mars 1974.",
+ "titre_rapports": "Les documents de référence",
+ "parties": [
+  {
+   "id": "video",
+   "numero": 1,
+   "nom": "Ermenonville",
+   "mise_en_ligne": "24 déc. 2026",
+   "youtube": "j4VGojB5-nA",
+   "miniature": "ermenonville.jpg",
+   "note": "",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "L’effort sur la poignée",
+     "items": [
+      {
+       "texte": "Le 3 mars 1974, le DC-10 TC-JAV de Turkish Airlines perd sa porte de soute arrière gauche ; il s’écrase 77 secondes plus tard dans la forêt d’Ermenonville. Les 346 personnes à bord sont mortes.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 470, § 3.1 et 3.2"
+        ],
+        [
+         "beaHist",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "À l’écran : l’audition du bagagiste d’Orly, le 29 mars 1974. À la question 6, sur l’effort et le nombre de mains, il répond qu’il n’a utilisé qu’une seule main. Le document est recadré pour ne pas montrer son nom.",
+       "sources": [
+        [
+         "rapport",
+         "annexe 3, p. 7 (PDF p. 150)"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:47",
+     "titre": "Détroit, le 12 juin 1972",
+     "items": [
+      {
+       "texte": "Vol 96 d’American Airlines, de Détroit vers Buffalo. L’agent n’arrive pas à rabattre la poignée et pousse avec le genou. Le petit volet reste de travers ; il le signale à un mécanicien, qui autorise le départ.",
+       "sources": [
+        [
+         "ntsb73",
+         "§ 1.1, p. 1-3"
+        ],
+        [
+         "ntsb73faa",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "Le mécanicien navigant n’a jamais vu le voyant de porte allumé, ni au roulage, ni en vol.",
+       "sources": [
+        [
+         "ntsb73",
+         "§ 1.1, p. 1-3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:25",
+     "titre": "La porte s’arrache à Windsor",
+     "items": [
+      {
+       "texte": "Décollage à 19 h 20, décompression vers 19 h 25, à 11 750 pieds (environ 3 580 m) : poussière dans le poste, manettes qui reculent presque jusqu’au ralenti, manette du moteur central bloquée.",
+       "sources": [
+        [
+         "ntsb73",
+         "§ 1.1, p. 1-3"
+        ],
+        [
+         "ntsb73faa",
+         "p. 2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:46",
+     "titre": "Un mètre carré de plancher",
+     "items": [
+      {
+       "texte": "Dans la cabine, au-dessus de la soute, un salon avec un bar rond ; le plancher s’enfonce et le bar se détache.",
+       "sources": [
+        [
+         "ntsb73",
+         "§ 1.1 à 1.3, p. 2-3"
+        ]
+       ]
+      },
+      {
+       "texte": "L’ordre de grandeur : la commission française estime l’écart de pression du vol d’Orly à environ 36 kPa, comparable à celui de Windsor. Sur 1 m², cela fait 36 000 newtons, le poids d’environ 3,6 tonnes (calcul fait pour la vidéo).",
+       "sources": [
+        [
+         "jo1976",
+         "p. 485, § 4.2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:31",
+     "titre": "Les commandes de profondeur",
+     "items": [
+      {
+       "texte": "Les deux câbles de profondeur de gauche se sont détachés de leurs fixations ; ceux de droite sont restés sous tension, appuyés par le plancher déformé.",
+       "sources": [
+        [
+         "ntsb73",
+         "§ 1.1 à 1.3 et analyse, § 2.1"
+        ],
+        [
+         "jo1976",
+         "p. 479, § 3.16.7"
+        ]
+       ]
+      },
+      {
+       "texte": "Le commandant s’aide des deux moteurs sous les ailes, et les pilotes tirent ensemble avant l’atterrissage. 67 personnes à bord (56 passagers et 11 membres d’équipage), toutes en vie, 11 blessés légers.",
+       "sources": [
+        [
+         "ntsb73",
+         "p. 2-3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:16",
+     "titre": "La petite porte de travers",
+     "items": [
+      {
+       "texte": "Mai 1969 : Convair (General Dynamics) étudie ce qui arrive si une porte de soute lâche ; l’étude, transmise à McDonnell Douglas le 12 août, évoque une indication trompeuse de verrouillage et la rupture du plancher. L’aviation civile américaine (FAA) ne l’a pas reçue : elle ne demandait pas ce type d’analyse pour les portes.",
+       "sources": [
+        [
+         "chambre",
+         "p. 12-14"
+        ]
+       ]
+      },
+      {
+       "texte": "29 mai 1970, à Long Beach : pendant la mise sous pression au sol du premier fuselage, la porte de soute avant droite, mal fermée, s’ouvre et le plancher est endommagé.",
+       "sources": [
+        [
+         "senat",
+         "p. 2-3"
+        ],
+        [
+         "chambre",
+         "p. 14-16"
+        ]
+       ]
+      },
+      {
+       "texte": "Le petit volet ajouté ensuite doit empêcher l’avion de se pressuriser normalement si la porte est mal verrouillée.",
+       "sources": [
+        [
+         "chambre",
+         "p. 14-16"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:11",
+     "titre": "Le levier du bocal",
+     "items": [
+      {
+       "texte": "Le bocal est une comparaison faite pour la vidéo : comme son levier, les biellettes des crochets doivent dépasser un point mort pour que la fermeture tienne seule.",
+       "sources": [
+        [
+         "jo1976",
+         "figures 1 et 2, p. 480-481"
+        ],
+        [
+         "faaTCJAV"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:28",
+     "titre": "Le dernier mouvement du crochet",
+     "items": [
+      {
+       "texte": "Quatre crochets, entraînés par un vérin électrique ; tant que le point mort n’est pas franchi, la poussée de l’air tend à les rouvrir.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 478 et figures 1 et 2, p. 480-481"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:02",
+     "titre": "La broche de sécurité",
+     "items": [
+      {
+       "texte": "La poignée fait avancer une broche par crochet derrière sa plaque ; elle ferme aussi le petit volet. Si la commande plie, la poignée rentre et le volet se ferme alors que les broches sont bloquées.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 478 et figures 3 à 5"
+        ],
+        [
+         "ntsb73",
+         "§ 1.6, p. 3-4"
+        ]
+       ]
+      },
+      {
+       "texte": "À Détroit, les enquêteurs américains attribuent la course incomplète des crochets à une tension trop faible aux bornes du moteur.",
+       "sources": [
+        [
+         "ntsb73faa",
+         "p. 12, constats 10 et 11"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:54",
+     "titre": "La consigne qui ne paraît pas",
+     "items": [
+      {
+       "texte": "Le 16 juin 1972, quatre jours après Windsor, un projet de consigne de navigabilité est prêt (inspections, câblage, hublot). Il ne sera pas publié : au téléphone, le directeur de la FAA et le président de Douglas se sont entendus sur des bulletins, que les compagnies appliquent d’elles-mêmes.",
+       "sources": [
+        [
+         "chambre",
+         "p. 30-34"
+        ],
+        [
+         "senat",
+         "p. 21-23"
+        ]
+       ]
+      },
+      {
+       "texte": "27 juin 1972 : Dan Applegate, ingénieur chez Convair, écrit à sa direction. Il juge inévitable que des portes de soute s’ouvrent dans les vingt ans, le plus souvent avec la perte de l’avion, et demande une décision immédiate sur le plancher. À l’écran : les extraits reproduits par la Chambre des représentants, traduits pour la vidéo.",
+       "sources": [
+        [
+         "chambre",
+         "p. 14-17"
+        ],
+        [
+         "latimes1986"
+        ]
+       ]
+      },
+      {
+       "texte": "6 juillet 1972 : le bureau d’enquête américain (NTSB) recommande aussi de laisser passer assez d’air entre la cabine et la soute (recommandation A-72-98).",
+       "sources": [
+        [
+         "ntsb73",
+         "annexe G"
+        ],
+        [
+         "jo1976",
+         "p. 479"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:54",
+     "titre": "Un bulletin bleu, un bulletin blanc",
+     "items": [
+      {
+       "texte": "Le hublot : bulletin d’alerte A52-35, 19 juin 1972. Les DC-10 en service en sont équipés en deux semaines.",
+       "sources": [
+        [
+         "sba5235"
+        ],
+        [
+         "chambre",
+         "p. 39-40"
+        ]
+       ]
+      },
+      {
+       "texte": "Le support du tube : bulletin 52-37, 3 juillet 1972, un bulletin ordinaire. Le bleu signale une alerte, le blanc non. Au 3 octobre, 5 appareils modifiés sur les 39 d’American, Continental, National et United.",
+       "sources": [
+        [
+         "sb5237",
+         "révision 2, 25 août 1972"
+        ],
+        [
+         "chambre",
+         "p. 39-43"
+        ]
+       ]
+      },
+      {
+       "texte": "Le numéro de série du TC-JAV (46704) n’est pas dans la liste du bulletin : les avions pas encore livrés devaient être modifiés à l’usine. Douglas identifie, par leurs tampons, un contremaître adjoint et un inspecteur du contrôle qualité ; le mécanicien n’a pas pu être identifié.",
+       "sources": [
+        [
+         "sb5237",
+         "p. 2-3"
+        ],
+        [
+         "senat",
+         "p. 39-41, lettre du 3 mai 1974"
+        ],
+        [
+         "jo1976",
+         "p. 477, note 1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:42",
+     "titre": "L’escale à Orly",
+     "items": [
+      {
+       "texte": "Le vol TK 981 arrive d’Istanbul à 11 h 02. Une grève, chez British Airways selon le BEA, a bloqué des voyageurs à Paris ; des places leur sont trouvées à la dernière minute sur ce vol.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 470 et 473-475"
+        ],
+        [
+         "beaHist",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "Dix-huit membres et amis du club de rugby de Bury St Edmunds, venus voir France-Angleterre, avancent leur retour après l’annulation de leur match amical. Laurie Cornish est l’un d’eux ; son fils Austin a trois ans.",
+       "sources": [
+        [
+         "bury"
+        ],
+        [
+         "bedford"
+        ],
+        [
+         "bbc2024"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:24",
+     "titre": "Le déclic habituel",
+     "items": [
+      {
+       "texte": "Les gestes du bagagiste viennent de ses auditions : il demande quoi remettre dans la soute, replace le filet, garde le doigt sur l’interrupteur jusqu’au déclic, puis rabat la poignée. Il a vu des mécaniciens regarder par le hublot ; on ne lui a pas expliqué à quoi il servait.",
+       "sources": [
+        [
+         "rapport",
+         "annexe 3 (PDF p. 147-150)"
+        ]
+       ]
+      },
+      {
+       "texte": "Le contrôle par le hublot revient au mécanicien de la compagnie. La commission conclut qu’il n’a pas été fait pour ce départ.",
+       "sources": [
+        [
+         "rapport",
+         "PDF p. 151 et 156-157"
+        ],
+        [
+         "jo1976",
+         "p. 485-486, § 5.1 et 5.2"
+        ]
+       ]
+      },
+      {
+       "texte": "Après avoir examiné plusieurs DC-10, les enquêteurs américains disent avoir eu du mal à voir la broche par le hublot, même avec une lampe.",
+       "sources": [
+        [
+         "ntsb74",
+         "p. 3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:25",
+     "titre": "Les deux boulons du vérin",
+     "items": [
+      {
+       "texte": "Décollage vers 12 h 30. Les crochets n’ont pas franchi le point mort : l’effort remonte au vérin et à ses deux boulons de fixation, de 6,35 mm de diamètre.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 485, § 4.1"
+        ]
+       ]
+      },
+      {
+       "texte": "La décompression se situe vers 11 500 pieds (environ 3 500 m), près de Saint-Pathus. Le résumé du rapport donne 12 000 pieds.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 470 et 475-476"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:02",
+     "titre": "77 secondes en temps réel",
+     "items": [
+      {
+       "texte": "L’horloge à l’écran suit l’enregistreur de conversations et les communications : décompression à 12 h 39 min 56 s, fin de l’enregistrement à 12 h 41 min 13 s, heure de Paris.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 470 et 475-476, § 3.11 et 3.12"
+        ],
+        [
+         "rapport",
+         "transcription (PDF p. 141)"
+        ]
+       ]
+      },
+      {
+       "texte": "Le nez à 20 degrés sous l’horizontale, l’alarme de survitesse, l’écho radar qui se dédouble, puis le nez qui remonte sans que ce mouvement semble venir des gouvernes de profondeur ; 423 nœuds à l’impact (environ 783 km/h).",
+       "sources": [
+        [
+         "jo1976",
+         "p. 475-476"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "11:22",
+     "titre": "La forêt d’Ermenonville",
+     "items": [
+      {
+       "texte": "Le DC-10 a parcouru environ 15 km depuis Saint-Pathus. 334 passagers et 12 membres d’équipage selon le tableau de la commission ; aucun survivant.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 470, § 3.1 et 3.2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "11:38",
+     "titre": "La porte retrouvée",
+     "items": [
+      {
+       "texte": "La porte est retrouvée en morceaux à Saint-Pathus, dans des champs labourés. Le vérin mesure 277,5 mm entre axes au lieu de 297 : il manque 19,5 mm de course.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 476-478"
+        ]
+       ]
+      },
+      {
+       "texte": "Le moteur du vérin n’a pas été retrouvé ; la cause de son arrêt reste inconnue. Le support prévu par le bulletin 52-37 manque sur la porte.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 477, note 1, et p. 485, § 4.1"
+        ],
+        [
+         "senat",
+         "p. 39-41"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "12:18",
+     "titre": "Les deux réglages au banc",
+     "items": [
+      {
+       "texte": "Sur une porte prêtée par Douglas, sans le support, crochets ouverts : avec les broches bien réglées, la poignée ne se rabat pas à la main ; avec les réglages relevés sur l’épave, elle rentre.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 478-479, § 3.16.4 à 3.16.6, et figures 3 à 7, p. 481-484"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "12:48",
+     "titre": "Quand le voyant s’éteint",
+     "items": [
+      {
+       "texte": "Sur la porte retrouvée et remise en état, le voyant s’éteint alors que les broches sont encore à 3 mm des plaques.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 478-479"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "13:06",
+     "titre": "Le même plancher",
+     "items": [
+      {
+       "texte": "Sur le vol d’Orly, des sièges occupent la place du salon ; la soute, en dessous, est vide. Pour la commission, le plancher déjà chargé, dans les limites autorisées, a aggravé les dégâts. Six passagers sont éjectés.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 470 à 475 et 485-486, § 4.2 et 5"
+        ]
+       ]
+      },
+      {
+       "texte": "Tous les câbles de profondeur passaient sous ce plancher ; la commission ne peut pas dire lesquels ont cédé.",
+       "sources": [
+        [
+         "jo1976",
+         "p. 485-486, § 4.2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "13:54",
+     "titre": "Les modifications imposées",
+     "items": [
+      {
+       "texte": "Mars 1974 : la FAA impose des vérifications et des modifications des portes ; le petit volet est désormais entraîné par les broches. Douglas proposait cette modification depuis le bulletin 52-49 du 25 octobre 1973.",
+       "sources": [
+        [
+         "fr1974",
+         "p. 11991-11992"
+        ],
+        [
+         "ad740804"
+        ],
+        [
+         "chambre",
+         "p. 28-29"
+        ]
+       ]
+      },
+      {
+       "texte": "1975 : une consigne demande de protéger les planchers, en les renforçant, en laissant passer davantage d’air, ou les deux.",
+       "sources": [
+        [
+         "ad751505"
+        ],
+        [
+         "faaTCJAV"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "14:20",
+     "titre": "Le retour à Bury St Edmunds",
+     "items": [
+      {
+       "texte": "Du 10 au 15 septembre 2024, des proches et des membres du club relient à vélo le mémorial d’Ermenonville à Bury St Edmunds. Austin Cornish est l’un des organisateurs.",
+       "sources": [
+        [
+         "velo"
+        ],
+        [
+         "independent"
+        ],
+        [
+         "bbc2024"
+        ]
+       ]
+      },
+      {
+       "texte": "La dernière citation traduit un extrait de ses propos à la BBC, le 16 septembre 2024.",
+       "sources": [
+        [
+         "bbc2024"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
+  }
+ ],
+ "rapports": [
+  {
+   "pays": "Commission d’enquête française",
+   "date": "12 mai 1976",
+   "nom": "Rapport final sur l’accident du DC-10 TC-JAV (Journal officiel)",
+   "resume": "Les faits, l’examen de la porte, les essais au banc, l’analyse et les conclusions.",
+   "liens": [
+    [
+     "PDF",
+     "jo1976"
+    ],
+    [
+     "Fac-similé et annexes",
+     "rapport"
+    ]
+   ]
+  },
+  {
+   "pays": "NTSB, États-Unis",
+   "date": "28 février 1973",
+   "nom": "Rapport AAR-73-02 sur l’accident de Windsor",
+   "resume": "La même porte, deux ans plus tôt : la poignée forcée, le plancher, les commandes.",
+   "liens": [
+    [
+     "PDF",
+     "ntsb73"
+    ],
+    [
+     "Copie de la FAA",
+     "ntsb73faa"
+    ]
+   ]
+  },
+  {
+   "pays": "Chambre des représentants, États-Unis",
+   "date": "décembre 1974",
+   "nom": "« Air Safety: Selected Review of FAA Performance »",
+   "resume": "L’étude de Convair, la note de Dan Applegate, la consigne non publiée, les délais des bulletins.",
+   "liens": [
+    [
+     "PDF",
+     "chambre"
+    ]
+   ]
+  },
+  {
+   "pays": "Sénat, États-Unis",
+   "date": "1974",
+   "nom": "Auditions sur la porte de soute du DC-10",
+   "resume": "Les télégrammes de la FAA et la lettre de Douglas sur les tampons de l’usine.",
+   "liens": [
+    [
+     "PDF",
+     "senat"
+    ]
+   ]
+  },
+  {
+   "pays": "FAA, États-Unis",
+   "date": "page en ligne",
+   "nom": "Lessons Learned, vol 981",
+   "resume": "La synthèse de l’aviation civile américaine, avec des dessins de la porte et les consignes.",
+   "liens": [
+    [
+     "Page",
+     "faaTCJAV"
+    ]
+   ]
+  }
+ ],
+ "plus_loin": [],
+ "visuels": "Images et sons reconstitués pour la vidéo : les avions, la porte, le mécanisme, l’aéroport, les cartes et les objets de rugby sont des illustrations. La flexion du tube est amplifiée, et la nuit de la première scène est un choix de style : l’accident a eu lieu vers 12 h 40. Les documents montrés (audition, étude de Convair, note de Dan Applegate, bulletins et lettre de Douglas) sont de courts extraits, recadrés et soulignés. Fonds de carte : Natural Earth (domaine public) et relief Terrain Tiles de Mapzen.",
+ "corrections": [],
+ "sources": {
+  "jo1976": {
+   "nom": "Rapport final de la commission d’enquête française, Journal officiel (12 mai 1976)",
+   "domaine": "bea.aero",
+   "url": "https://bea.aero/fileadmin/documents/docspa/1974/tc-v740303/pdf/tc-v740303_05.pdf",
+   "langue": "FR"
+  },
+  "rapport": {
+   "nom": "Rapport final de la commission d’enquête française, fac-similé avec les auditions en annexe (février 1976)",
+   "domaine": "bea.aero",
+   "url": "https://bea.aero/fileadmin/user_upload/FinalAccidentReportinFrench.pdf",
+   "langue": "FR"
+  },
+  "beaHist": {
+   "nom": "BEA, notice historique « TC-JAV »",
+   "domaine": "bea.aero",
+   "url": "https://bea.aero/fileadmin/documents/histoire/Histoire-TC-JAV-VF.pdf",
+   "langue": "FR"
+  },
+  "chambre": {
+   "nom": "Chambre des représentants des États-Unis, « Air Safety: Selected Review of FAA Performance » (décembre 1974)",
+   "domaine": "govinfo.gov",
+   "url": "https://www.govinfo.gov/content/pkg/CPRT-93HPRT43720O/pdf/CPRT-93HPRT43720O.pdf"
+  },
+  "senat": {
+   "nom": "Sénat des États-Unis, auditions et documents sur la porte de soute du DC-10 (1974)",
+   "domaine": "govinfo.gov",
+   "url": "https://www.govinfo.gov/content/pkg/CPRT-93SPRT33379O/pdf/CPRT-93SPRT33379O.pdf"
+  },
+  "ntsb73": {
+   "nom": "NTSB, rapport AAR-73-02 sur le vol 96 d’American Airlines, Windsor, 12 juin 1972 (28 février 1973)",
+   "domaine": "ntsb.gov",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR7302.pdf"
+  },
+  "ntsb73faa": {
+   "nom": "NTSB, rapport AAR-73-02, copie de la FAA",
+   "domaine": "faa.gov",
+   "url": "https://www.faa.gov/sites/faa.gov/files/Windsor-LocksReportAAR73-02.pdf"
+  },
+  "ntsb74": {
+   "nom": "NTSB, lettre de recommandations A-74-27 à 29 (22 mars 1974)",
+   "domaine": "ntsb.gov",
+   "url": "https://www.ntsb.gov/safety/safety-recs/recletters/A74_27_29.pdf"
+  },
+  "faaTCJAV": {
+   "nom": "FAA, Lessons Learned, « Turkish Airlines Flight 981, TC-JAV » : l’accident, la porte, les consignes",
+   "domaine": "faa.gov",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/TC-JAV"
+  },
+  "sba5235": {
+   "nom": "Douglas, bulletin d’alerte A52-35 (19 juin 1972), copie de la FAA",
+   "domaine": "faa.gov",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-10/SBA52-35.pdf"
+  },
+  "sb5237": {
+   "nom": "Douglas, bulletin 52-37 (3 juillet 1972, révision du 25 août), copie de la FAA",
+   "domaine": "faa.gov",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-10/SB52-37.pdf"
+  },
+  "fr1974": {
+   "nom": "Federal Register, 2 avril 1974 : consigne sur les portes de soute du DC-10",
+   "domaine": "govinfo.gov",
+   "url": "https://www.govinfo.gov/content/pkg/FR-1974-04-02/pdf/FR-1974-04-02.pdf#page=27"
+  },
+  "ad740804": {
+   "nom": "FAA, consigne de navigabilité 74-08-04 (portes ; copie avec révisions ultérieures)",
+   "domaine": "faa.gov",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-10/AD74-08-04.pdf"
+  },
+  "ad751505": {
+   "nom": "FAA, consigne de navigabilité 75-15-05 (planchers ; copie avec révisions ultérieures)",
+   "domaine": "faa.gov",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-10/AD75-15-05.pdf"
+  },
+  "latimes1986": {
+   "nom": "Los Angeles Times, article du 5 mars 1986 qui cite Dan Applegate",
+   "domaine": "latimes.com",
+   "url": "https://www.latimes.com/archives/la-xpm-1986-03-05-mn-15329-story.html"
+  },
+  "bury": {
+   "nom": "Bury St Edmunds Rugby Club, « Remembering 1974 – Ermenonville Air Disaster »",
+   "domaine": "bserugby.co.uk",
+   "url": "https://www.bserugby.co.uk/news/remembering-1974--ermenonville-air-disaster-2904206.html"
+  },
+  "bedford": {
+   "nom": "Association des anciens joueurs de Bedford, récit du match amical annulé (PDF)",
+   "domaine": "bedfordrugby.co.uk",
+   "url": "https://bedfordrugby.co.uk/download_file/force/2996/212"
+  },
+  "bbc2024": {
+   "nom": "BBC News, entretien avec Austin Cornish (16 septembre 2024)",
+   "domaine": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c8ellgr2k5yo"
+  },
+  "velo": {
+   "nom": "Memorial Cycle Ride, itinéraire du 10 au 15 septembre 2024",
+   "domaine": "memorialcycleride.co.uk",
+   "url": "https://memorialcycleride.co.uk/"
+  },
+  "independent": {
+   "nom": "The Independent, témoignages des familles avant le départ à vélo (2024)",
+   "domaine": "the-independent.com",
+   "url": "https://www.the-independent.com/news/uk/paris-brian-cornish-suffolk-turkish-airlines-b2610119.html"
+  }
+ }
+}
