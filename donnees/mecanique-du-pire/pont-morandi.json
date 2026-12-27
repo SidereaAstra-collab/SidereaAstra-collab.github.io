@@ -4,9 +4,9 @@
  "titre": "Le pont Morandi",
  "sous_titre": "14 août 2018 : à Gênes, le viaduc de l’autoroute s’effondre",
  "description": "Les sources de la vidéo de La mécanique du pire sur l’effondrement du pont Morandi, à Gênes (14 août 2018), passage par passage.",
- "verifie": "19 déc. 2026",
- "mise_a_jour": "19 déc. 2026",
- "avertissement": "Le jugement du tribunal de Gênes du 16 juillet 2026 a été rendu en première instance et n’est pas définitif (motifs écrits attendus au plus tard le 12 janvier 2027) ; les personnes condamnées restent présumées innocentes. Comme dans la vidéo, ni les prévenus ni les victimes ne sont nommés. Les causes décrites sont celles de l’expertise judiciaire et du tribunal.",
+ "verifie": "27 déc. 2026",
+ "mise_a_jour": "27 déc. 2026",
+ "avertissement": "Le jugement du tribunal de Gênes du 16 juillet 2026 a été rendu en première instance et n’est pas définitif (motifs écrits déposés le 21 décembre 2026) ; les personnes condamnées restent présumées innocentes. Comme dans la vidéo, ni les prévenus ni les victimes ne sont nommés. Les causes décrites sont celles de l’expertise judiciaire et du tribunal.",
  "image_partage": "pont-morandi.jpg",
  "image_entete": "pont-morandi.jpg",
  "image_alt": "Miniature de la vidéo : « Morandi, pourquoi ici ? », 14 août 2018 ; le viaduc vu de Coronata, en bleu nuit, le sommet d’un pylône entouré de rouge et montré par une flèche.",
@@ -856,21 +856,31 @@
        ]
       },
       {
-       "texte": "Au 19 décembre 2026, ce jugement n’est pas définitif : des appels sont annoncés et les motifs écrits sont attendus au plus tard le 12 janvier 2027. Les personnes condamnées restent présumées innocentes.",
+       "texte": "Les motifs écrits ont été déposés le 21 décembre 2026, après la sortie de la vidéo. D’après l’ANSA, les juges attribuent l’effondrement au seul effet de la corrosion avancée des câbles principaux et secondaires.",
+       "sources": [
+        [
+         "ansa2026",
+         "« per esclusivo effetto dell’avanzato stato di corrosione dei cavi primari e secondari »"
+        ],
+        [
+         "primo2026"
+        ]
+       ]
+      },
+      {
+       "texte": "Au 27 décembre 2026, ce jugement n’est pas définitif : des appels sont annoncés. Les personnes condamnées restent présumées innocentes.",
        "sources": [
         [
          "r16",
-         "p. 3"
+         "p. 3"
         ],
         [
          "r18",
          "réactions au jugement"
         ],
         [
-         "r19"
-        ],
-        [
-         "r20"
+         "ansa2026",
+         "dans l’attente de l’appel"
         ]
        ]
       },
@@ -1043,7 +1053,7 @@
    ]
   },
   {
-   "pays": "F. Martínez y Cabrera, G. Camomilla, M. Donferri Mitelli, F. Pisani",
+   "pays": "F. Martínez y Cabrera et al.",
    "date": "1994",
    "nom": "« Rehabilitation of the Stays of the Polcevera Viaduct »",
    "resume": "Le chantier de la pile 11, étape par étape, la circulation pendant la coupe, et l’état des haubans des trois piles.",
@@ -1098,7 +1108,7 @@
    "pays": "Tribunal de Gênes",
    "date": "16 juillet 2026",
    "nom": "Communiqué sur le jugement de première instance",
-   "resume": "L’origine de l’effondrement retenue par le tribunal et les condamnations ; les motifs écrits doivent suivre.",
+   "resume": "L’origine de l’effondrement retenue par le tribunal et les condamnations. Les motifs écrits ont suivi le 21 décembre 2026.",
    "liens": [
     [
      "PDF",
@@ -1140,7 +1150,7 @@
    "pdf": false
   },
   "r2": {
-   "nom": "F. Martínez y Cabrera, G. Camomilla, M. Donferri Mitelli et F. Pisani, Rehabilitation of the Stays of the Polcevera Viaduct (Shanghai, mai 1994)",
+   "nom": "F. Martínez y Cabrera et al., Rehabilitation of the Stays of the Polcevera Viaduct (Shanghai, mai 1994)",
    "url": "https://www.sttan.it/Ponte_Morandi/InGenio-Ponte_morandi-manutenzione_stralli_1992.pdf#page=30",
    "domaine": "sttan.it",
    "officielle": false,
@@ -1258,22 +1268,6 @@
    "nom": "Rai TGR Liguria, les réactions à l’annonce du jugement (16 juillet 2026)",
    "url": "https://www.rainews.it/amp/tgr/liguria/maratona/2026/07/le-reazioni-9fec7e5f-749e-44ca-afb0-4da06e4b70c4.html",
    "domaine": "rainews.it",
-   "langue": "IT",
-   "officielle": false,
-   "pdf": false
-  },
-  "r19": {
-   "nom": "Rai TGR Liguria, la prolongation du délai de dépôt des motifs du jugement (octobre 2026)",
-   "url": "https://www.rainews.it/tgr/liguria/articoli/2026/10/ponte-morandi-a-gennaio-2027-il-deposito-delle-motivazioni-della-sentenza-b85b8d7b-abc8-4ad5-a4f2-6989161d4307.html",
-   "domaine": "rainews.it",
-   "langue": "IT",
-   "officielle": false,
-   "pdf": false
-  },
-  "r20": {
-   "nom": "ANSA, le calendrier des motivations du jugement (3 octobre 2026)",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/10/03/ponte-morandi-a-gennaio-2027-il-deposito-delle-motivazioni-della-sentenza_0a6d45f0-50ad-4e65-9a95-06475823cf30.html",
-   "domaine": "ansa.it",
    "langue": "IT",
    "officielle": false,
    "pdf": false
@@ -1399,7 +1393,7 @@
    "pdf": true
   },
   "r51": {
-   "nom": "F. Martínez y Cabrera, G. Camomilla, M. Donferri Mitelli et F. Pisani, Rehabilitation of the Stays of the Polcevera Viaduct (1994), p. 662",
+   "nom": "F. Martínez y Cabrera et al., Rehabilitation of the Stays of the Polcevera Viaduct (1994), p. 662",
    "url": "https://www.sttan.it/Ponte_Morandi/InGenio-Ponte_morandi-manutenzione_stralli_1992.pdf#page=37",
    "domaine": "sttan.it",
    "officielle": false,
@@ -1536,6 +1530,58 @@
    "domaine": "tg24.sky.it",
    "url": "https://tg24.sky.it/cronaca/2019/08/12/ponte-morandi.html",
    "langue": "IT"
+  },
+  "ansa2026": {
+   "nom": "ANSA, les motifs du jugement (21 décembre 2026)",
+   "domaine": "ansa.it",
+   "langue": "IT",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-per-i-giudici-non-ce-nessun-elemento-per-scusare-la-condotta_bf02a738-cab1-4bbf-8d78-89abfc57bb2e.html"
+  },
+  "primo2026": {
+   "nom": "Primocanale, les motifs du jugement et l’absence de contrôles sur la pile 9 (21 décembre 2026)",
+   "domaine": "primocanale.it",
+   "langue": "IT",
+   "url": "https://www.primocanale.it/cronaca/74987-ponte-morandi,-motivazioni-sentenza-mai-fatte-le-verifiche-sulla-pila-9,-crollo-si-poteva-evitare.html"
   }
+ },
+ "suivi": {
+  "titre": "Mise à jour du 27 décembre 2026",
+  "intro": "La vidéo est sortie le 19 décembre, avant le dépôt des motifs du jugement. Voici ce qui a changé depuis.",
+  "points": [
+   {
+    "titre": "Les motifs du jugement sont connus",
+    "texte": "Le tribunal de Gênes a déposé le 21 décembre les motifs de son jugement du 16 juillet, plusieurs milliers de pages. D’après l’ANSA, les juges attribuent l’effondrement au seul effet de la corrosion avancée des câbles principaux et secondaires, que des examens adaptés auraient permis de repérer.",
+    "sources": [
+     [
+      "ansa2026"
+     ],
+     [
+      "primo2026"
+     ]
+    ]
+   },
+   {
+    "titre": "Le sommet du hauban",
+    "texte": "Selon Primocanale, les juges reprochent aux responsables de la surveillance de n’avoir jamais fait ouvrir le béton dans la partie haute du hauban de la pile 9, côté Gênes, alors que des travaux avaient eu lieu en haut des piles 10 et 11 dans les années 1990.",
+    "sources": [
+     [
+      "primo2026"
+     ]
+    ]
+   },
+   {
+    "titre": "Ce qui ne change pas",
+    "texte": "Ces motifs, lus ici à travers la presse, vont dans le sens de la vidéo. Le jugement reste rendu en première instance : les personnes condamnées sont présumées innocentes jusqu’à une décision définitive.",
+    "sources": [
+     [
+      "r16",
+      "p. 3"
+     ],
+     [
+      "ansa2026"
+     ]
+    ]
+   }
+  ]
  }
 }
