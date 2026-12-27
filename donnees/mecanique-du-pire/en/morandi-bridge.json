@@ -1,0 +1,1553 @@
+{
+ "slug": "morandi-bridge",
+ "numero": "04",
+ "titre": "The Morandi Bridge",
+ "sous_titre": "August 14, 2018: in Genoa, a highway viaduct collapses",
+ "description": "Sources for Worst-Case Mechanics’ video on the collapse of the Morandi Bridge in Genoa, Italy (August 14, 2018), passage by passage.",
+ "verifie": "December 27, 2026",
+ "mise_a_jour": "December 27, 2026",
+ "avertissement": "The Genoa court’s judgment of July 16, 2026, was handed down at first instance and is not final; its written reasons were filed on December 21, 2026. Those convicted are still presumed innocent. As in the video, neither the defendants nor the victims are named. The causes described are those found by the court’s experts and the court.",
+ "image_partage": "morandi-bridge-en.jpg",
+ "image_entete": "morandi-bridge-en.jpg",
+ "image_alt": "Video thumbnail: “He stopped in time,” Aug. 14, 2018; a green truck stopped in the rain at the edge of the gap in the bridge, the tower of Pier 9 breaking apart ahead.",
+ "parties": [
+  {
+   "id": "video",
+   "numero": 1,
+   "nom": "The Morandi Bridge",
+   "mise_en_ligne": "December 27, 2026",
+   "youtube": "7RzSqNH0KFs",
+   "miniature": "morandi-bridge-en.jpg",
+   "note": "",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "The part that held",
+     "items": [
+      {
+       "texte": "On August 14, 2018, at 11:36 a.m., the Polcevera viaduct in Genoa collapsed around Pier 9. The ministry’s inspection commission counted about 243 meters (797 feet) of fallen deck, including the two connecting spans; Piers 10 and 11 stayed up.",
+       "sources": [
+        [
+         "sky2019",
+         "“Sono le 11:36”"
+        ],
+        [
+         "r39",
+         "p. 8"
+        ],
+        [
+         "r57",
+         "the two remaining piers"
+        ]
+       ]
+      },
+      {
+       "texte": "Twenty-five years earlier, new cables had been added alongside the stays of Pier 11, then the old strands were cut; during the cutting, one lane stayed open to traffic.",
+       "sources": [
+        [
+         "r2",
+         "p. 655, stage 12"
+        ],
+        [
+         "r3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:51",
+     "titre": "Between the mountains and the sea",
+     "items": [
+      {
+       "texte": "Heading for France, the A10 highway crossed the Polcevera valley west of central Genoa; below were the river, factories, railroad tracks and, beside the tracks, Via Enrico Porro.",
+       "sources": [
+        [
+         "r39",
+         "pp. 21 to 26"
+        ],
+        [
+         "r44",
+         "route of the A10"
+        ]
+       ]
+      },
+      {
+       "texte": "The video’s maps show the viaduct and Via Porro as they were before August 14, 2018.",
+       "sources": [
+        [
+         "r42",
+         "the viaduct"
+        ],
+        [
+         "r43",
+         "the street"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:15",
+     "titre": "The street was there before the bridge",
+     "items": [
+      {
+       "texte": "Giancarla was six months old when her family moved to Via Porro in late 1959. Her father, a railroad worker, maintained the switches and sometimes worked on the line beside the street.",
+       "sources": [
+        [
+         "r0",
+         "p. 11"
+        ],
+        [
+         "r1"
+        ]
+       ]
+      },
+      {
+       "texte": "Riccardo Morandi’s design dates from 1962; construction began in 1963, and the 1,102-meter (3,615-foot, about two thirds of a mile) viaduct opened in 1967. The road ran more than 40 meters (130 feet) above the valley.",
+       "sources": [
+        [
+         "r39",
+         "pp. 21 to 26"
+        ],
+        [
+         "r37",
+         "p. 4"
+        ],
+        [
+         "r38"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (1:47): the viaduct from Coronata, May 2008; Bbruno, CC BY-SA 3.0.",
+       "sources": [
+        [
+         "aBbruno"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:53",
+     "titre": "The April 1993 photo",
+     "items": [
+      {
+       "texte": "Janusz Rymsza’s photo, taken in April 1993 looking toward the sea, shows Piers 11, 10 and 9 from left to right. On Pier 11, the new cables already run along the stays; scaffolding surrounds the tower of Pier 10.",
+       "sources": [
+        [
+         "rymsza9",
+         "fig. 9"
+        ],
+        [
+         "rymsza8",
+         "fig. 8f"
+        ],
+        [
+         "r2",
+         "description of the work"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive images (1:53 and 2:10): the valley and the three piers (figure 9), then Pier 11 seen from the roadway (figure 8a); Janusz Rymsza, April 1993, CC BY 4.0.",
+       "sources": [
+        [
+         "rymsza9"
+        ],
+        [
+         "rymsza8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:17",
+     "titre": "That sound under the wheels",
+     "items": [
+      {
+       "texte": "Each pier carried a “balanced system”: a suspended deck reaching far beyond the V-shaped legs. Between two systems, a connecting span simply rested on their ends, with a joint at each end.",
+       "sources": [
+        [
+         "r39",
+         "pp. 8 and 21 to 26"
+        ],
+        [
+         "r15",
+         "description of the structure"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:55",
+     "titre": "The stay",
+     "items": [
+      {
+       "texte": "Each system had only four stays, holding up the ends of the deck. Inside each one, a bundle of steel cables, made of strands (steel wires twisted together), was encased in concrete.",
+       "sources": [
+        [
+         "r39",
+         "pp. 21 to 26"
+        ],
+        [
+         "r13",
+         "p. 1596"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (3:01): a stay on Pier 11 before reinforcement (figure 8e); Janusz Rymsza, April 1993, CC BY 4.0.",
+       "sources": [
+        [
+         "rymsza8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:21",
+     "titre": "Two families of cables",
+     "items": [
+      {
+       "texte": "According to the drawing published in 1967, each stay held 24 main cables (352 strands) and 28 small four-strand cables (112 strands) that compressed the concrete casing. The ducts were meant to be filled with cement grout.",
+       "sources": [
+        [
+         "r50",
+         "cross sections of the stay"
+        ],
+        [
+         "r13",
+         "pp. 1596 to 1598, fig. 2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:38",
+     "titre": "The sea and the fumes",
+     "items": [
+      {
+       "texte": "In 1979, Riccardo Morandi described “an aggression phenomenon of a chemical origin” on the surface of the concrete, exposed to sea air and to fumes from the chimneys of steel mills. In the same paper, he wrote that the balanced systems “are behaving in a regular way.”",
+       "sources": [
+        [
+         "r7",
+         "pp. 169, 178 and 180"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (3:38): the Polcevera valley from Coronata, October 2007; Alessio Sbarbaro, CC BY-SA 2.5.",
+       "sources": [
+        [
+         "aSbarbaro"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:02",
+     "titre": "At the top of Pier 11",
+     "items": [
+      {
+       "texte": "In the early 1990s, engineers opened the concrete at the top of Pier 11: the ducts were poorly filled, the strands badly corroded, and some had already snapped.",
+       "sources": [
+        [
+         "r2",
+         "findings"
+        ],
+        [
+         "r3"
+        ],
+        [
+         "r39",
+         "pp. 25 and 34"
+        ],
+        [
+         "r40",
+         "p. 61"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (4:02): the top of Pier 11 and its steel cap (figure 8d); Janusz Rymsza, April 1993, CC BY 4.0.",
+       "sources": [
+        [
+         "rymsza8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:21",
+     "titre": "Cutting a cable that holds up the road",
+     "items": [
+      {
+       "texte": "Workers first installed long new cables outside the concrete and partly tensioned them. Then they attached short cables on either side of the cut and tightened them in stages with jacks: these took over the load at the moment of cutting.",
+       "sources": [
+        [
+         "r2",
+         "p. 655, stages 11 and 12"
+        ],
+        [
+         "r3"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive images (4:41 and 4:57): a stay on Pier 11 after reinforcement, looking down from the top toward the railroad tracks (figure 8c), then the anchorages at road level (figure 8b); Janusz Rymsza, April 1993, CC BY 4.0.",
+       "sources": [
+        [
+         "rymsza8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:13",
+     "titre": "The work report",
+     "items": [
+      {
+       "texte": "In the report presented in 1994, stage 12 is the “cutting of all the old strands on both Savona and Genova sides. Traffic open on one lane, but with exclusion of freight vehicles.”",
+       "sources": [
+        [
+         "r2",
+         "p. 655, stage 12, page 30 of the PDF"
+        ]
+       ]
+      },
+      {
+       "texte": "The long outer cables were then tightened in stages as the short cables were released.",
+       "sources": [
+        [
+         "r2",
+         "p. 655, stages 13 to 18"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:43",
+     "titre": "The other two piers",
+     "items": [
+      {
+       "texte": "Archive image (5:42): the April 1993 photo (figure 9); Janusz Rymsza, April 1993, CC BY 4.0.",
+       "sources": [
+        [
+         "rymsza9"
+        ]
+       ]
+      },
+      {
+       "texte": "On Piers 9 and 10 too, inspections found grouting defects and corrosion, but less serious at the spots examined; the choice was to monitor them.",
+       "sources": [
+        [
+         "r39",
+         "p. 34"
+        ],
+        [
+         "r40",
+         "p. 61"
+        ],
+        [
+         "r6"
+        ]
+       ]
+      },
+      {
+       "texte": "The top of Pier 10 was given a steel cap; Pier 9 kept its original stays.",
+       "sources": [
+        [
+         "r51",
+         "p. 662"
+        ],
+        [
+         "r40",
+         "p. 61"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive images (6:11 and 6:16): the scaffolding on Pier 10 seen from Pier 11 (figure 8f), Janusz Rymsza, April 1993, CC BY 4.0; Pier 9, July 11, 2008, Giorgio Stagni (watermark removed by Beao), CC BY-SA 3.0.",
+       "sources": [
+        [
+         "rymsza8"
+        ],
+        [
+         "aStagni"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:21",
+     "titre": "The least worrying pier",
+     "items": [
+      {
+       "texte": "In the 1994 report, of the three piers, it is Pier 9 whose stays are “in better safety condition”; “no intervention of any type is scheduled” there.",
+       "sources": [
+        [
+         "r51",
+         "p. 662, page 37 of the PDF"
+        ],
+        [
+         "r40",
+         "p. 61"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:42",
+     "titre": "Pier 10 held too",
+     "items": [
+      {
+       "texte": "On August 14, 2018, Pier 10, which had kept its original stays, remained standing, like Pier 11.",
+       "sources": [
+        [
+         "r51",
+         "p. 662"
+        ],
+        [
+         "r57",
+         "demolition of Piers 10 and 11"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (6:42): the viaduct on the day of the collapse, August 14, 2018; Salvatore Fabbrizio, CC BY-SA 4.0.",
+       "sources": [
+        [
+         "aFabbrizio"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:57",
+     "titre": "Testing without opening",
+     "items": [
+      {
+       "texte": "From 2003 to 2017, reflectometry campaigns on the stays of Piers 9 and 10 reported a worsening trend. These tests compare echoes: they do not say how much steel is left to carry the road.",
+       "sources": [
+        [
+         "r39",
+         "pp. 32 to 36"
+        ],
+        [
+         "r40",
+         "pp. 68 to 75"
+        ],
+        [
+         "r9",
+         "limits of the method"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (6:56): Pier 9, July 11, 2008; Giorgio Stagni, CC BY-SA 3.0.",
+       "sources": [
+        [
+         "aStagni"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:28",
+     "titre": "Three strands",
+     "items": [
+      {
+       "texte": "In 2015, technicians opened the concrete in several places. In one inspection hole, about 9 cm (3.5 inches) deep, three of the four strands of a small prestressing cable were visible; all three moved easily under the chisel.",
+       "sources": [
+        [
+         "r8",
+         "annex 2, pp. XCVII to XCIX"
+        ],
+        [
+         "r39",
+         "pp. 35 and 36"
+        ]
+       ]
+      },
+      {
+       "texte": "These openings did not reach the load-bearing cables at the top of the stay.",
+       "sources": [
+        [
+         "r39",
+         "p. 36"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:53",
+     "titre": "The top of the stay",
+     "items": [
+      {
+       "texte": "The court’s experts found no record of a direct examination of the steel at the top of Pier 9’s stay on the Genoa side, toward the sea.",
+       "sources": [
+        [
+         "r9",
+         "supplementary expert report"
+        ],
+        [
+         "r16",
+         "pp. 2 and 3"
+        ]
+       ]
+      },
+      {
+       "texte": "According to press accounts of the written reasons for the judgment, the judges also fault the lack of any invasive inspection at that spot.",
+       "sources": [
+        [
+         "primo2026",
+         "on the upper part of the stay"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (7:53): the top of Pier 11 (figure 8d); Janusz Rymsza, April 1993, CC BY 4.0.",
+       "sources": [
+        [
+         "rymsza8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:11",
+     "titre": "The vibrations of Pier 9",
+     "items": [
+      {
+       "texte": "In 2017, the study commissioned from the Polytechnic University of Milan identified four vibration modes on Pier 9, two of them with an unexpected shape, and recommended further investigation.",
+       "sources": [
+        [
+         "r39",
+         "p. 37"
+        ],
+        [
+         "r9",
+         "supplementary expert report"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:22",
+     "titre": "Work still to come",
+     "items": [
+      {
+       "texte": "Reinforcing Piers 9 and 10 with new outer cables had been under study since 2015. The call for bids was published on April 30, 2018; the ministry sent the decree approving the project on June 11.",
+       "sources": [
+        [
+         "r16",
+         "p. 2"
+        ],
+        [
+         "r10",
+         "notice 0200/A10"
+        ],
+        [
+         "r40",
+         "p. 49"
+        ],
+        [
+         "r11"
+        ]
+       ]
+      },
+      {
+       "texte": "On August 14, the work had not begun and the viaduct was still open to all traffic, heavy trucks included.",
+       "sources": [
+        [
+         "r11"
+        ],
+        [
+         "r27"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:43",
+     "titre": "August 14, 11:36 a.m.",
+     "items": [
+      {
+       "texte": "At trial, the driver of the green truck described the asphalt splitting in front of him, the concrete of the tower crumbling to his right and the vehicles falling.",
+       "sources": [
+        [
+         "r27",
+         "testimony"
+        ],
+        [
+         "r54",
+         "the yellow car and the two heavy trucks"
+        ],
+        [
+         "r62"
+        ]
+       ]
+      },
+      {
+       "texte": "It was pouring in Genoa that day. The next day, the trucker behind the green truck described the same scene.",
+       "sources": [
+        [
+         "sky2019",
+         "“sotto una pioggia incessante”"
+        ],
+        [
+         "r28",
+         "account of August 15"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:02",
+     "titre": "The failure in slow motion",
+     "items": [
+      {
+       "texte": "The Genoa court places the start of the failure at the top of Pier 9’s stay, on the Genoa side, toward the sea. A nearby company’s security camera filmed the deck’s movement.",
+       "sources": [
+        [
+         "r16",
+         "pp. 2 and 3"
+        ],
+        [
+         "r14"
+        ],
+        [
+         "r13",
+         "§ 3.1"
+        ]
+       ]
+      },
+      {
+       "texte": "Published simulations describe the loss of support, the twisting of the deck, then the fall of the spans.",
+       "sources": [
+        [
+         "r15",
+         "§ 5 and 6, fig. 18"
+        ],
+        [
+         "r13",
+         "analysis of the mechanism"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:57",
+     "titre": "The green truck",
+     "items": [
+      {
+       "texte": "The driver managed to stop, backed up a few yards, climbed down from his cab and ran back the other way to warn other drivers.",
+       "sources": [
+        [
+         "r27",
+         "testimony"
+        ],
+        [
+         "r54",
+         "hearing of December 13, 2022"
+        ],
+        [
+         "r62",
+         "reverse gear"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (9:57): the green truck at the edge of the gap, August 14, 2018; Salvatore Fabbrizio, CC BY-SA 4.0.",
+       "sources": [
+        [
+         "aFabbrizio"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:10",
+     "titre": "Forty-three dead",
+     "items": [
+      {
+       "texte": "The collapse killed 43 people; one of the injured died in the hospital on August 18, four days later.",
+       "sources": [
+        [
+         "sky2019",
+         "“I morti sono 43”"
+        ],
+        [
+         "r53"
+        ],
+        [
+         "r12",
+         "final toll"
+        ]
+       ]
+      },
+      {
+       "texte": "Three victims were working under the bridge: two for AMIU, the waste collection company, and one for A.S.Ter., which maintains the city’s green spaces.",
+       "sources": [
+        [
+         "r55"
+        ],
+        [
+         "r56"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:20",
+     "titre": "The ministry’s commission",
+     "items": [
+      {
+       "texte": "The ministry’s inspection commission submitted its report on September 25, 2018. It found the monitoring inadequate but, with no samples from the debris, did not settle on a cause: in its first two scenarios the deck gives way first; the failure of a stay comes third.",
+       "sources": [
+        [
+         "r5"
+        ],
+        [
+         "r40",
+         "pp. 71 and 76, § 3.8.4"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (10:20): the viaduct after the collapse, seen from the east, August 19, 2018; Michele Ferraris, CC BY-SA 4.0.",
+       "sources": [
+        [
+         "aFerraris"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:40",
+     "titre": "The top of Pier 9",
+     "items": [
+      {
+       "texte": "The court’s experts examined the remains of the top of Pier 9’s southeast stay: cables packed against each other, missing sheaths, gaps, nothing like the layout on the drawing.",
+       "sources": [
+        [
+         "r50",
+         "cross sections of the stay"
+        ],
+        [
+         "r13",
+         "pp. 1597 and 1598, figs. 2 and 4"
+        ],
+        [
+         "r16",
+         "p. 2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "11:01",
+     "titre": "About five feet",
+     "items": [
+      {
+       "texte": "According to Pinho et al. (2023), the sheaths were missing over about 1.60 meters (5 feet 3 inches) below the junction with the tower; farther down, the main cables of the same stay were in good condition for their age.",
+       "sources": [
+        [
+         "r13",
+         "pp. 1598 and 1599, § 3.1 and 3.2"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "11:12",
+     "titre": "Oxygen, water and corrosion",
+     "items": [
+      {
+       "texte": "For the experts, corrosion began in the bridge’s very first years. According to the 2025 supplementary report, cracks let in oxygen from the air and, most likely, water.",
+       "sources": [
+        [
+         "r36",
+         "2020 expert report"
+        ],
+        [
+         "r60",
+         "age of the corrosion"
+        ],
+        [
+         "r9",
+         "2025 supplement"
+        ],
+        [
+         "r13",
+         "p. 1599"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "11:39",
+     "titre": "The judgment of July 16, 2026",
+     "items": [
+      {
+       "texte": "The Genoa court points to a set of defects at the top of Pier 9’s stay, on the Genoa side, toward the sea, and finds that the collapse could have been foreseen and avoided.",
+       "sources": [
+        [
+         "r16",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "At first instance, it convicted 32 of the 57 defendants, including managers from Autostrade per l’Italia, the operator, and SPEA, in charge of monitoring, as well as officials from the ministry, which was meant to oversee that monitoring; one of the failings cited is the monitoring of the top of the stays.",
+       "sources": [
+        [
+         "r16",
+         "pp. 2 and 3"
+        ],
+        [
+         "r17"
+        ]
+       ]
+      },
+      {
+       "texte": "The written reasons were filed on December 21, 2026. According to ANSA, the judges attribute the collapse solely to the advanced corrosion of the main and secondary cables.",
+       "sources": [
+        [
+         "ansa2026",
+         "“per esclusivo effetto dell’avanzato stato di corrosione dei cavi primari e secondari”"
+        ],
+        [
+         "primo2026"
+        ]
+       ]
+      },
+      {
+       "texte": "As of December 27, 2026, the judgment is not final: appeals have been announced. Those convicted are still presumed innocent.",
+       "sources": [
+        [
+         "r16",
+         "p. 3"
+        ],
+        [
+         "r18",
+         "reactions to the verdict"
+        ],
+        [
+         "ansa2026",
+         "awaiting the appeal"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive images (11:43 and 12:21): the viaduct from Coronata, May 2008; Bbruno, CC BY-SA 3.0.",
+       "sources": [
+        [
+         "aBbruno"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "12:26",
+     "titre": "Under the part that held",
+     "items": [
+      {
+       "texte": "Archive image (12:25): the April 1993 photo (figure 9); Janusz Rymsza, April 1993, CC BY 4.0.",
+       "sources": [
+        [
+         "rymsza9"
+        ]
+       ]
+      },
+      {
+       "texte": "Nearly 600 people living in the buildings on Via Porro and Via del Campasso, under the bridge, had to leave their homes.",
+       "sources": [
+        [
+         "r59",
+         "“quasi 600 persone”"
+        ],
+        [
+         "rsi2026",
+         "the evacuees"
+        ]
+       ]
+      },
+      {
+       "texte": "Demolition of the Via Porro buildings began on June 3, 2019, with no. 10; Piers 10 and 11 were brought down on June 28.",
+       "sources": [
+        [
+         "r24"
+        ],
+        [
+         "r61",
+         "page 43 of the PDF"
+        ],
+        [
+         "r57"
+        ],
+        [
+         "r25"
+        ]
+       ]
+      },
+      {
+       "texte": "The Genova San Giorgio bridge, designed by Renzo Piano, was inaugurated on August 3, 2020; the first vehicles crossed it the next day.",
+       "sources": [
+        [
+         "r58",
+         "Renzo Piano"
+        ],
+        [
+         "r26",
+         "opening ceremony"
+        ],
+        [
+         "r41",
+         "opening to traffic"
+        ]
+       ]
+      },
+      {
+       "texte": "Archive image (12:56): the Genova San Giorgio bridge from Coronata, May 26, 2023; Al*from*Lig, CC BY-SA 4.0.",
+       "sources": [
+        [
+         "aAlfromlig"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "13:06",
+     "titre": "The doorbell from Via Porro",
+     "items": [
+      {
+       "texte": "Giancarla watched the bridge go up, then saw it fall, from her home. She lived on Via Porro for 59 years.",
+       "sources": [
+        [
+         "r59",
+         "2018 account"
+        ],
+        [
+         "r1"
+        ],
+        [
+         "r0",
+         "p. 11"
+        ]
+       ]
+      },
+      {
+       "texte": "In 1984, when she came home from the maternity ward with her daughter Stefania, neighbors were waiting for them in the street. Her building was the first to be demolished; the doorbell from her old apartment hangs in a frame by the door of her new home.",
+       "sources": [
+        [
+         "r0",
+         "p. 11"
+        ],
+        [
+         "r1"
+        ],
+        [
+         "r24"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "13:42",
+     "titre": "Six minutes earlier",
+     "items": [
+      {
+       "texte": "In 2025, she was asked what moment of her life she would like to go back to: August 14, 2018, at 11:30 a.m., six minutes before the collapse. “I wish I could stop time, so I wouldn’t have to live through what happened next” (translated from Italian by the channel).",
+       "sources": [
+        [
+         "r0",
+         "p. 11, last answer"
+        ],
+        [
+         "sky2019",
+         "11:36 a.m."
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
+  }
+ ],
+ "titre_rapports": "Key documents",
+ "rapports": [
+  {
+   "pays": "Riccardo Morandi",
+   "date": "1967",
+   "nom": "“Il viadotto sul Polcevera per l’autostrada Genova-Savona”",
+   "resume": "The viaduct at the time of construction, with cross sections of the stay (main cables and small prestressing cables).",
+   "liens": [
+    [
+     "PDF",
+     "r50"
+    ]
+   ]
+  },
+  {
+   "pays": "Riccardo Morandi",
+   "date": "1979",
+   "nom": "Paper on the viaduct’s behavior over time",
+   "resume": "Damage to the concrete from sea air and industrial fumes, and balanced systems he judged to be behaving normally.",
+   "liens": [
+    [
+     "PDF",
+     "r7"
+    ]
+   ]
+  },
+  {
+   "pays": "F. Martínez y Cabrera et al.",
+   "date": "1994",
+   "nom": "Rehabilitation of the Stays of the Polcevera Viaduct",
+   "resume": "The work on Pier 11, stage by stage, traffic during the cutting, and the condition of the stays on all three piers.",
+   "liens": [
+    [
+     "p. 655",
+     "r2"
+    ],
+    [
+     "p. 662",
+     "r51"
+    ]
+   ]
+  },
+  {
+   "pays": "Italian Ministry of Infrastructure and Transport",
+   "date": "September 25, 2018",
+   "nom": "Report of the inspection commission on the collapse of the Polcevera viaduct",
+   "resume": "The structure, the history of inspections and tests, and the commission’s scenarios.",
+   "liens": [
+    [
+     "Overview",
+     "r5"
+    ],
+    [
+     "Part one",
+     "r39"
+    ],
+    [
+     "Part two",
+     "r40"
+    ],
+    [
+     "Annex 2",
+     "r8"
+    ]
+   ]
+  },
+  {
+   "pays": "Pinho et al.",
+   "date": "2023",
+   "nom": "Forensic analysis of the remains and of the stay’s failure (Structures)",
+   "resume": "The condition of the cables at the top of Pier 9’s southeast stay, and farther down.",
+   "liens": [
+    [
+     "PDF",
+     "r13"
+    ]
+   ]
+  },
+  {
+   "pays": "Court of Genoa",
+   "date": "July 16, 2026",
+   "nom": "Press release on the first-instance judgment",
+   "resume": "The origin of the collapse according to the court, and the convictions. The written reasons followed on December 21, 2026.",
+   "liens": [
+    [
+     "PDF",
+     "r16"
+    ]
+   ]
+  },
+  {
+   "pays": "Superba",
+   "date": "2025",
+   "nom": "A life on Via Porro",
+   "resume": "Memories of the neighborhood, told by Giancarla, who lived on Via Porro before the viaduct was built.",
+   "liens": [
+    [
+     "Interview, p. 11",
+     "r0"
+    ]
+   ]
+  }
+ ],
+ "plus_loin": [],
+ "visuels": "Apart from the photographs, reconstructions made for the video: the views of the work and the traffic (sound included), the opening and the thumbnail, the scene from the truck’s cab (based on the driver’s testimony), the slow-motion collapse (based on the court experts’ findings), the cross sections of the stay (based on the drawings published in 1967 and the 2023 examination), the reflectometry traces and the exaggerated vibrations are schematic. Maps based on Natural Earth and OpenStreetMap (© OpenStreetMap contributors, ODbL); terrain from Mapzen’s Terrain Tiles (EU-DEM, Copernicus; DGM Österreich; ETOPO1, NOAA; SRTM and GMTED2010, USGS). Document excerpts shown on screen: R. Morandi (1979), pp. 178 and 180, and the work report (1994), pp. 655 and 662, both in the original English; the Genoa court’s press release of July 16, 2026, p. 2, and the interview with Giancarla in Superba, no. 3 (2025), p. 11, translated from Italian by the channel. Thirteen photographs, credited passage by passage: seven photos of the work on Pier 11 by Janusz Rymsza (April 1993, published in Applied Sciences in 2021, CC BY 4.0, creativecommons.org/licenses/by/4.0) and six photos from Wikimedia Commons (Alessio Sbarbaro, CC BY-SA 2.5; Bbruno and Giorgio Stagni, CC BY-SA 3.0; Salvatore Fabbrizio, Michele Ferraris and Al*from*Lig, CC BY-SA 4.0; creativecommons.org/licenses), cropped, color-graded, animated and sometimes annotated; the adaptations keep their licenses. Some also appear as prints in the scenes that show documents.",
+ "corrections": [],
+ "sources": {
+  "r0": {
+   "nom": "Superba, the Genoa railroad workers’ magazine, no. 3, 2025. Interview with Giancarla, a Via Porro resident",
+   "url": "https://www.superbadlf.it/wordpress/wp-content/uploads/2025/05/web_superba-3-2025.pdf#page=11",
+   "domaine": "superbadlf.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": true
+  },
+  "r1": {
+   "nom": "Giulia Narisano, “Strappati” (“Uprooted”), InsideOver",
+   "url": "https://it.insideover.com/reportage/academy/strappati.html",
+   "domaine": "it.insideover.com",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r2": {
+   "nom": "F. Martínez y Cabrera et al., Rehabilitation of the Stays of the Polcevera Viaduct (Shanghai, May 1994)",
+   "url": "https://www.sttan.it/Ponte_Morandi/InGenio-Ponte_morandi-manutenzione_stralli_1992.pdf#page=30",
+   "domaine": "sttan.it",
+   "officielle": false,
+   "pdf": true
+  },
+  "r3": {
+   "nom": "Ingenio, interview with the engineer in charge of the work on Pier 11",
+   "url": "https://www.ingenio-web.it/articoli/ing-camomilla-come-e-perche-intervenimmo-sugli-stralli-della-pila-11-del-ponte-morandi-nel-1992/",
+   "domaine": "ingenio-web.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r5": {
+   "nom": "Italian Ministry of Infrastructure and Transport, report of the inspection commission, with annexes (September 2018)",
+   "url": "https://mit.gov.it/index.php/node/8978",
+   "domaine": "mit.gov.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": false
+  },
+  "r6": {
+   "nom": "Rai News, the ministry commission’s conclusions (2018)",
+   "url": "https://www.rainews.it/archivio-rainews/articoli/amp/ContentItem-345f966a-086f-4243-8ebd-d92519ec45db.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r7": {
+   "nom": "Riccardo Morandi, paper on the long-term behavior of the viaduct, IABSE, vol. 32 (1979)",
+   "url": "https://www.donnegeometra.it/wp-content/uploads/2023/08/RELAZIONE_MORANDI_ANNO_1979.pdf#page=2",
+   "domaine": "donnegeometra.it",
+   "officielle": false,
+   "pdf": true
+  },
+  "r8": {
+   "nom": "Inspection commission, annex 2, fifth file of the report (2018)",
+   "url": "https://www.mit.gov.it/sites/default/files/media/notizia/2018-09/Comm_Isp_Mit%20Relaz_Viadotto_Polcevera_%20parte%205.pdf#page=4",
+   "domaine": "mit.gov.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": true
+  },
+  "r9": {
+   "nom": "Rai TGR Liguria, the four questions put to the court’s experts (February 12, 2025)",
+   "url": "https://www.rainews.it/tgr/liguria/articoli/2025/02/perizia-morandi-4af09450-c1be-4c59-81ab-7265f6025bd8.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r10": {
+   "nom": "Gazzetta Ufficiale, public contracts series, no. 49 (April 30, 2018)",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2018/04/30/TX18BFM8305/S5",
+   "domaine": "gazzettaufficiale.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": false
+  },
+  "r11": {
+   "nom": "Corriere della Sera, the project’s approval two months before the collapse (August 30, 2018)",
+   "url": "https://www.corriere.it/cronache/18_agosto_30/ponte-genova-due-mesi-prima-tragedia-ministero-approvo-dd4e6ba0-abd7-11e8-9764-e6a99f8035d4_amp.html",
+   "domaine": "corriere.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r12": {
+   "nom": "Rai News, six years after the collapse (August 14, 2024)",
+   "url": "https://www.rainews.it/articoli/2024/08/ponte-morandi-14-agosto-2018-sei-anni-dopo-genova-ricorda-le-vittime-e-attende-giustizia-8809db69-0f1e-4eb4-af6b-0e24d7320213.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r13": {
+   "nom": "Pinho et al., forensic analysis of the remains and of the stay’s failure, Structures (2023), DOI 10.1016/j.istruc.2023.05.114",
+   "url": "https://iris.uniroma1.it/retrieve/c5eaf65a-6dc8-4165-a102-f56e80123ac6/Pinho_Forensic_2023.pdf#page=4",
+   "domaine": "iris.uniroma1.it",
+   "officielle": false,
+   "pdf": true
+  },
+  "r14": {
+   "nom": "Rai TGR Liguria, the expert review of the Ferrometal camera footage (January 2023)",
+   "url": "https://www.rainews.it/tgr/liguria/articoli/2023/01/processo-morandi-la-perizia-sul-video-della-ferrometal-32bee2ce-2fb7-4b92-961b-a1521c6fa147.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r15": {
+   "nom": "Domaneschi et al., simulation of the collapse, Engineering Structures (2020)",
+   "url": "https://iris.polito.it/retrieve/e384c432-0f2b-d4b2-e053-9f05fe0a1d67/ENGSTRUCT%20Morandi_Paper%2004062020_PLAIN.pdf#page=10",
+   "domaine": "iris.polito.it",
+   "officielle": false,
+   "pdf": true
+  },
+  "r16": {
+   "nom": "Court of Genoa, press release on the first-instance judgment (July 16, 2026)",
+   "url": "https://www.ufficigiudiziarigenova.it/allegatinews/A_74197.pdf#page=2",
+   "domaine": "ufficigiudiziarigenova.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": true
+  },
+  "r17": {
+   "nom": "Associated Press, the Genoa court’s verdict (July 16, 2026)",
+   "url": "https://apnews.com/article/377f7cee85d2a3515c2b692109de8528",
+   "domaine": "apnews.com",
+   "officielle": false,
+   "pdf": false
+  },
+  "r18": {
+   "nom": "Rai TGR Liguria, reactions to the verdict (July 16, 2026)",
+   "url": "https://www.rainews.it/amp/tgr/liguria/maratona/2026/07/le-reazioni-9fec7e5f-749e-44ca-afb0-4da06e4b70c4.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r24": {
+   "nom": "Rai News, demolition of the first Via Porro building (June 2019)",
+   "url": "https://www.rainews.it/archivio-rainews/media/Ponte-Morandi-la-demolizione-del-primo-condominio-in-via-Porro-66ca335d-e53b-4088-a5e0-dfbff69635c7.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r25": {
+   "nom": "Rai News, demolition of the last cable-stayed piers (June 28, 2019)",
+   "url": "https://www.rainews.it/archivio-rainews/articoli/amp/ContentItem-75723c6f-b8f3-4093-9872-bc4b1045556a.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r26": {
+   "nom": "City of Genoa, opening ceremony of the Genova San Giorgio bridge (August 3, 2020)",
+   "url": "https://smart.comune.genova.it/comunicati-stampa/inaugurazione-del-ponte-genova-san-giorgio-3-agosto-2020-programma-degli-incontri",
+   "domaine": "smart.comune.genova.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": false
+  },
+  "r27": {
+   "nom": "Rai TGR Liguria, the green truck driver’s testimony at trial (December 13, 2022)",
+   "url": "https://www.rainews.it/tgr/liguria/articoli/2022/12/crollo-morandi-autista-camion-basko-li-vedevo-cadere-gi-3596f9b4-02d4-4fbf-bfda-397acdbc3b7e.html",
+   "domaine": "rainews.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r28": {
+   "nom": "Sky TG24, the account of the trucker behind the green truck (August 15, 2018)",
+   "url": "https://tg24.sky.it/cronaca/2018/08/15/camion-genova-crollo-ponte",
+   "domaine": "tg24.sky.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r36": {
+   "nom": "ANSA, the court experts’ findings on corrosion (December 21, 2020)",
+   "url": "https://www.ansa.it/liguria/notizie/2020/12/21/il-morandi-crollato-per-corrosione-e-manutenzioni-inadeguate_cc39566f-697c-46ce-afa1-9d3f85f97eb2.html",
+   "domaine": "ansa.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r37": {
+   "nom": "Technical report published by La Voce di Genova: history and description of the bridge",
+   "url": "https://www.lavocedigenova.it/fileadmin/archivio/lavocedigenova/Relazione_tecnica_dott.ssa_Fusco.pdf#page=4",
+   "domaine": "lavocedigenova.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": true
+  },
+  "r38": {
+   "nom": "Sky TG24, one month after the collapse (September 12, 2018)",
+   "url": "https://tg24.sky.it/cronaca/2018/09/12/crollo-ponte-morandi-genova-un-mese-dopo",
+   "domaine": "tg24.sky.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r39": {
+   "nom": "Inspection commission, report on the Polcevera viaduct, part one (2018)",
+   "url": "https://www.mit.gov.it/sites/default/files/media/notizia/2018-09/Comm_Isp_Mit%20Relaz_Viadotto_Polcevera_%20parte1.pdf#page=21",
+   "domaine": "mit.gov.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": true
+  },
+  "r40": {
+   "nom": "Inspection commission, report on the Polcevera viaduct, part two (2018)",
+   "url": "https://www.mit.gov.it/sites/default/files/media/notizia/2018-09/Comm_Isp_Mit%20Relaz_Viadotto_Polcevera_%20parte%202.pdf#page=26",
+   "domaine": "mit.gov.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": true
+  },
+  "r41": {
+   "nom": "Bank of Italy, The Economy of Liguria (2021)",
+   "url": "https://www.bancaditalia.it/pubblicazioni/economie-regionali/2021/2021-0007/2107-liguria.pdf#page=15",
+   "domaine": "bancaditalia.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": true
+  },
+  "r42": {
+   "nom": "OpenStreetMap, history of the former viaduct’s route",
+   "url": "https://www.openstreetmap.org/way/25439686/history",
+   "domaine": "openstreetmap.org",
+   "officielle": false,
+   "pdf": false
+  },
+  "r43": {
+   "nom": "OpenStreetMap, history of the neighborhood’s streets",
+   "url": "https://www.openstreetmap.org/way/135032353/history",
+   "domaine": "openstreetmap.org",
+   "officielle": false,
+   "pdf": false
+  },
+  "r44": {
+   "nom": "OpenStreetMap, Autostrada A10, relation 195265",
+   "url": "https://www.openstreetmap.org/relation/195265",
+   "domaine": "openstreetmap.org",
+   "officielle": false,
+   "pdf": false
+  },
+  "r50": {
+   "nom": "R. Morandi, “Il viadotto sul Polcevera per l’autostrada Genova-Savona,” L’Industria Italiana del Cemento, no. 12 (1967), copy published by LavoriPubblici.it",
+   "url": "https://www.lavoripubblici.it/documenti2018/lvpb4/Morandi_Viadotto_polcevera_autostrada_genova_savona_IIC_12_1967.pdf",
+   "domaine": "lavoripubblici.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": true
+  },
+  "r51": {
+   "nom": "F. Martínez y Cabrera et al., Rehabilitation of the Stays of the Polcevera Viaduct (1994), p. 662",
+   "url": "https://www.sttan.it/Ponte_Morandi/InGenio-Ponte_morandi-manutenzione_stralli_1992.pdf#page=37",
+   "domaine": "sttan.it",
+   "officielle": false,
+   "pdf": true
+  },
+  "r53": {
+   "nom": "ANSA, the death of an injured victim at San Martino hospital on August 18 (August 23, 2018)",
+   "url": "https://www.ansa.it/liguria/notizie/2018/08/23/morto-nel-crollo-del-ponte-organi-salvano-tre-vite_bae53eac-aa42-4bc9-b3cc-1fc87233d69b.html",
+   "domaine": "ansa.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r54": {
+   "nom": "ANSA, the green truck driver’s testimony at trial (December 13, 2022)",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2022/12/13/ponte-genovaautista-camion-basko-ho-visto-auto-volare-di-sotto_d8aa7161-50c3-464b-9dd6-aef97c5bb3b9.html",
+   "domaine": "ansa.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r55": {
+   "nom": "AMIU Genova, in memory of its two employees killed under the bridge",
+   "url": "https://www.amiu.genova.it/comunicazione/news-dal-mondo-amiu/11-36-14-agosto-2018.html",
+   "domaine": "amiu.genova.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": false
+  },
+  "r56": {
+   "nom": "A.S.Ter., in memory of its gardener killed under the bridge",
+   "url": "https://www.aster.genova.it/14-agosto-il-ricordo-che-continua-a-crescere/",
+   "domaine": "aster.genova.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": false
+  },
+  "r57": {
+   "nom": "Commissioner for the reconstruction of Genoa, demolition of Piers 10 and 11 (June 28, 2019)",
+   "url": "https://www.commissario.ricostruzione.genova.it/contenuto/28-giugno-2019-demolizione-pile-10-e-11-ponte-morandi",
+   "domaine": "commissario.ricostruzione.genova.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": false
+  },
+  "r58": {
+   "nom": "City of Genoa, Renzo Piano and the new bridge",
+   "url": "https://smart.comune.genova.it/articoli/bucci-genova-modello-piano-amate-il-nuovo-ponte",
+   "domaine": "smart.comune.genova.it",
+   "langue": "IT",
+   "officielle": true,
+   "pdf": false
+  },
+  "r59": {
+   "nom": "RSI, “Le vite sotto il ponte crollato” (“Lives under the collapsed bridge”) (September 2018)",
+   "url": "https://www.rsi.ch/info/oltre-la-news/Le-vite-sotto-il-ponte-crollato--1101430.html",
+   "domaine": "rsi.ch",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r60": {
+   "nom": "Il Fatto Quotidiano, the experts’ findings on when corrosion began (December 21, 2020)",
+   "url": "https://www.ilfattoquotidiano.it/2020/12/21/ponte-morandi-la-perizia-del-gip-i-controlli-e-la-manutenzione-avrebbero-impedito-il-crollo/6044625/",
+   "domaine": "ilfattoquotidiano.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "r61": {
+   "nom": "Omini, demolition of the buildings on Via Porro and Via Fillak",
+   "url": "https://www.ominispa.it/wp-content/uploads/2020/10/brochure_morandi.pdf#page=43",
+   "domaine": "ominispa.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": true
+  },
+  "r62": {
+   "nom": "La Repubblica (Genoa), testimony of the driver whose truck stopped at the edge (December 13, 2022)",
+   "url": "https://genova.repubblica.it/cronaca/2022/12/13/news/crollo_morandi_in_aula_lautista_del_camion_rimasto_sul_ciglio_lasfalto_si_screpolava_e_tutti_precipitavano_ho_pensato_-378843071/amp/",
+   "domaine": "genova.repubblica.it",
+   "langue": "IT",
+   "officielle": false,
+   "pdf": false
+  },
+  "rsi2026": {
+   "nom": "RSI, the evacuees’ memories of the Morandi Bridge (July 16, 2026)",
+   "domaine": "rsi.ch",
+   "url": "https://www.rsi.ch/info/mondo/Oltre-le-macerie-del-Ponte-Morandi-la-memoria-degli-sfollati--3895232.html",
+   "langue": "IT"
+  },
+  "sky2019": {
+   "nom": "Sky TG24, the collapse one year on (August 12, 2019)",
+   "domaine": "tg24.sky.it",
+   "url": "https://tg24.sky.it/cronaca/2019/08/12/ponte-morandi.html",
+   "langue": "IT"
+  },
+  "rymsza9": {
+   "nom": "J. Rymsza, “Causes of the Collapse of the Polcevera Viaduct in Genoa, Italy,” Applied Sciences, vol. 11, 8098 (2021), figure 9 (photo from April 1993, CC BY 4.0)",
+   "domaine": "mdpi.com",
+   "url": "https://www.mdpi.com/2076-3417/11/17/8098#fig_body_display_applsci-11-08098-f009"
+  },
+  "rymsza8": {
+   "nom": "J. Rymsza, “Causes of the Collapse of the Polcevera Viaduct in Genoa, Italy,” Applied Sciences, vol. 11, 8098 (2021), figure 8 (photos from April 1993, CC BY 4.0)",
+   "domaine": "mdpi.com",
+   "url": "https://www.mdpi.com/2076-3417/11/17/8098#fig_body_display_applsci-11-08098-f008"
+  },
+  "aSbarbaro": {
+   "nom": "Wikimedia Commons, the Polcevera valley from Coronata, October 2007 (Alessio Sbarbaro, CC BY-SA 2.5)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Polcevera_da_Coronata.jpg"
+  },
+  "aBbruno": {
+   "nom": "Wikimedia Commons, the viaduct from Coronata, May 2008 (Bbruno, CC BY-SA 3.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Genova_Ponte_Morandi.jpg"
+  },
+  "aStagni": {
+   "nom": "Wikimedia Commons, Pier 9, July 11, 2008 (Giorgio Stagni, watermark removed by Beao, CC BY-SA 3.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Genova_-_viadotto_Polcevera_-_pila_ovest.jpg"
+  },
+  "aFabbrizio": {
+   "nom": "Wikimedia Commons, the viaduct on the day of the collapse, August 14, 2018 (Salvatore Fabbrizio, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Ponte_morandi_crollato.jpg"
+  },
+  "aFerraris": {
+   "nom": "Wikimedia Commons, the viaduct after the collapse, seen from the east, August 19, 2018 (Michele Ferraris, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Il_Ponte_Morandi_dopo_il_crollo,_visto_da_Est,_panoramica.jpg"
+  },
+  "aAlfromlig": {
+   "nom": "Wikimedia Commons, the Genova San Giorgio bridge from Coronata, May 26, 2023 (Al*from*Lig, CC BY-SA 4.0)",
+   "domaine": "commons.wikimedia.org",
+   "url": "https://commons.wikimedia.org/wiki/File:Ponte_San_Giorgio,_Genova,_sul_torrente_Valpolcevera.jpg"
+  },
+  "ansa2026": {
+   "nom": "ANSA, the written reasons for the judgment (December 21, 2026)",
+   "domaine": "ansa.it",
+   "langue": "IT",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-per-i-giudici-non-ce-nessun-elemento-per-scusare-la-condotta_bf02a738-cab1-4bbf-8d78-89abfc57bb2e.html"
+  },
+  "primo2026": {
+   "nom": "Primocanale, the written reasons and the missing checks on Pier 9 (December 21, 2026)",
+   "domaine": "primocanale.it",
+   "langue": "IT",
+   "url": "https://www.primocanale.it/cronaca/74987-ponte-morandi,-motivazioni-sentenza-mai-fatte-le-verifiche-sulla-pila-9,-crollo-si-poteva-evitare.html"
+  }
+ }
+}
