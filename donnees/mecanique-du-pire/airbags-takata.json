@@ -1,0 +1,1260 @@
+{
+ "slug": "airbags-takata",
+ "numero": "17",
+ "titre": "Les airbags Takata",
+ "sous_titre": "11 juin 2025 : à Reims, l’airbag d’une Citroën C3 blesse mortellement sa conductrice",
+ "description": "Les sources de la vidéo de La mécanique du pire sur les airbags Takata et l’accident de Reims (11 juin 2025), passage par passage.",
+ "verifie": "29 déc. 2026",
+ "mise_a_jour": "29 déc. 2026",
+ "avertissement": "L’enquête judiciaire est en cours à Paris : les responsabilités restent à établir, et Stellantis dit avoir respecté la réglementation. Comme dans la vidéo, ni la conductrice de Reims ni ses proches ne sont nommés. Toutes les scènes sont des reconstitutions en 3D, sans image d’archive.",
+ "image_partage": "airbags-takata.jpg",
+ "image_entete": "airbags-takata.jpg",
+ "image_alt": "Miniature de la vidéo : « Takata, à un an près », Reims, 2025 ; sur une route mouillée, un airbag déchiré au premier plan et une voiture blanche accidentée (reconstitution en 3D).",
+ "titre_rapports": "Les documents de référence",
+ "parties": [
+  {
+   "id": "video",
+   "numero": 1,
+   "nom": "Les airbags Takata",
+   "mise_en_ligne": "29 déc. 2026",
+   "youtube": "BXctd0F2TzI",
+   "miniature": "airbags-takata.jpg",
+   "note": "",
+   "passages": [
+    {
+     "t": "00:00",
+     "titre": "Reims, 11 juin 2025",
+     "items": [
+      {
+       "texte": "Le 11 juin 2025 à 17 h 30, à Reims, une Citroën C3 de 2014 est heurtée à l’arrière par un poids lourd, « pour une raison indéterminée » selon le procureur. Elle percute ensuite un muret en béton.",
+       "sources": [
+        [
+         "figaro"
+        ],
+        [
+         "progres"
+        ]
+       ]
+      },
+      {
+       "texte": "La conductrice meurt le samedi 14 juin. Pour le procureur, l’autopsie « confirme la responsabilité de l’airbag ».",
+       "sources": [
+        [
+         "figaro"
+        ],
+        [
+         "f3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:14",
+     "titre": "Ce que son conjoint avait vérifié",
+     "items": [
+      {
+       "texte": "À France 3, le 22 juillet 2025, son conjoint raconte qu’elle lui avait demandé, « il y a quelques années », de vérifier son airbag lors d’un premier rappel ; la voiture n’était pas concernée. La citation à l’écran (0:22) vient mot pour mot de cet entretien. La voix la rapporte au style indirect.",
+       "sources": [
+        [
+         "f3"
+        ],
+        [
+         "finfo"
+        ]
+       ]
+      },
+      {
+       "texte": "Après l’accident, il apprend que la limite était 2013. Il parle du rappel. D’après le ministère, les C3 de 2014 à 2019 du nord de la France étaient elles aussi rappelées : c’est la consigne de ne plus rouler qui s’arrêtait aux modèles de 2013.",
+       "sources": [
+        [
+         "f3"
+        ],
+        [
+         "minfev"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "00:47",
+     "titre": "Où est le gaz ?",
+     "items": [
+      {
+       "texte": "Déplié, un coussin côté conducteur contient 30 à 70 litres de gaz ; il est plié au-dessus du générateur. C’est un ordre de grandeur général, pas une mesure de la C3 de Reims.",
+       "sources": [
+        [
+         "insp",
+         "p. 69"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:04",
+     "titre": "Un gaz fabriqué au moment du choc",
+     "items": [
+      {
+       "texte": "Un courant électrique amorce la combustion d’une poudre comprimée en pastilles ; le gaz produit gonfle le coussin.",
+       "sources": [
+        [
+         "insp",
+         "p. 69 et 70"
+        ]
+       ]
+      },
+      {
+       "texte": "Le gonflage prend moins d’un vingtième de seconde, selon l’agence américaine de la sécurité routière (NHTSA).",
+       "sources": [
+        [
+         "nhtsabag"
+        ]
+       ]
+      },
+      {
+       "texte": "Une pastille intacte brûle couche par couche, de la surface vers le centre. Le concepteur règle la forme des pastilles et la taille des ouvertures pour que le gaz sorte à mesure qu’il se forme.",
+       "sources": [
+        [
+         "insp",
+         "p. 13"
+        ],
+        [
+         "blom",
+         "p. 7"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "01:35",
+     "titre": "L’atelier de tissage",
+     "items": [
+      {
+       "texte": "Takata naît en 1933 comme usine textile, dans l’ouest du Japon, et passe ensuite aux ceintures de sécurité.",
+       "sources": [
+        [
+         "reuters",
+         "p. 12 et p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "Au nouvel an 1985, à une réception de Honda, le patron de Takata refuse de produire des airbags en série : une seule erreur pourrait ruiner l’entreprise héritée de son père. Sa phrase vient des mémoires de l’ingénieur de Honda, parus en 2012 et cités en anglais par Reuters (« We cannot cross a bridge that is so dangerous ») ; la traduction est la nôtre.",
+       "sources": [
+        [
+         "reuters",
+         "p. 2"
+        ]
+       ]
+      },
+      {
+       "texte": "En 2014, Takata fournit environ un cinquième des airbags du monde.",
+       "sources": [
+        [
+         "reuters",
+         "p. 12 et 14"
+        ],
+        [
+         "insp",
+         "p. 12"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:10",
+     "titre": "Moins de matière, autant de gaz",
+     "items": [
+      {
+       "texte": "La formule dite « 2004 », au nitrate d’ammonium stabilisé, entre en production en juin 2000. Elle donne plus de gaz pour la même masse, ce qui permet des générateurs plus petits et plus légers.",
+       "sources": [
+        [
+         "interne",
+         "p. 9, vue 14 du PDF"
+        ]
+       ]
+      },
+      {
+       "texte": "Le rapport d’inspection français parle de « prix attractifs ».",
+       "sources": [
+        [
+         "insp",
+         "p. 12"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:26",
+     "titre": "Les essais faussés",
+     "items": [
+      {
+       "texte": "Avant de produire et de livrer un airbag en série, Takata devait en général remettre au constructeur un rapport d’essais favorable.",
+       "sources": [
+        [
+         "accord",
+         "annexe B, § 14, vue 47 du PDF"
+        ]
+       ]
+      },
+      {
+       "texte": "Depuis 2000 environ, l’entreprise savait que des générateurs avaient éclaté pendant des essais.",
+       "sources": [
+        [
+         "accord",
+         "annexe B, § 20, vue 49 du PDF"
+        ]
+       ]
+      },
+      {
+       "texte": "Vers avril 2005, un dirigeant demande par courriel à un ingénieur : « Please do XX ». Pour trois dirigeants, « XX » voulait dire retirer ou modifier des résultats défavorables destinés aux clients. Rien, dans ce document, ne relie ce courriel au générateur de la C3 de Reims.",
+       "sources": [
+        [
+         "accord",
+         "annexe B, § 21 a et e, vues 49 et 50 du PDF"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "02:54",
+     "titre": "Le premier rappel",
+     "items": [
+      {
+       "texte": "Le 11 novembre 2008, Honda rappelle 3 940 Accord et Civic de 2001. Leurs générateurs ont été fabriqués en six semaines, à l’automne 2000.",
+       "sources": [
+        [
+         "chrono",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "Takata expliquait alors le défaut par une mauvaise manipulation de la matière dans une de ses usines, pendant cette période.",
+       "sources": [
+        [
+         "chrono",
+         "p. 1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:08",
+     "titre": "Sur le parking du lycée",
+     "items": [
+      {
+       "texte": "Le 27 mai 2009, dans l’Oklahoma, une conductrice de 18 ans vient chercher son jeune frère à l’entraînement. Sur le parking du lycée, sa Honda Accord de 2001 en heurte une autre ; l’airbag éclate et un morceau de métal la tue.",
+       "sources": [
+        [
+         "reuters",
+         "p. 3"
+        ],
+        [
+         "moniteur",
+         "p. 7, vue 11 du PDF"
+        ]
+       ]
+      },
+      {
+       "texte": "Sa voiture était hors du premier rappel. Honda l’élargit en juin 2009.",
+       "sources": [
+        [
+         "chrono",
+         "p. 2"
+        ],
+        [
+         "reuters",
+         "p. 3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:29",
+     "titre": "Takata plaide coupable",
+     "items": [
+      {
+       "texte": "À partir de 2008 environ, alors que des générateurs éclatent sur la route, des dirigeants continuent de cacher aux constructeurs des ruptures survenues pendant des essais.",
+       "sources": [
+        [
+         "accord",
+         "annexe B, § 31, vues 53 et 54 du PDF"
+        ]
+       ]
+      },
+      {
+       "texte": "Takata plaide coupable de fraude devant la justice américaine le 27 février 2017.",
+       "sources": [
+        [
+         "justice"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "03:45",
+     "titre": "Les six voitures",
+     "items": [
+      {
+       "texte": "L’expertise remise à la NHTSA distingue deux groupes : des générateurs mal fabriqués, et d’autres, fabriqués comme prévu, qui s’abîment après des années dans la voiture.",
+       "sources": [
+        [
+         "blom",
+         "p. 3"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 11 juin 2014, la NHTSA ouvre une enquête sur six ruptures : trois côté conducteur (Honda Civic, Mazda 6, Dodge Charger) et trois côté passager (deux Toyota Corolla, une Nissan Sentra).",
+       "sources": [
+        [
+         "ouverture",
+         "p. 1"
+        ]
+       ]
+      },
+      {
+       "texte": "Les six voitures avaient roulé l’essentiel de leur vie en Floride ou à Porto Rico.",
+       "sources": [
+        [
+         "cloture",
+         "p. 1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:12",
+     "titre": "Ce qui vieillit derrière le cache",
+     "items": [
+      {
+       "texte": "Les joints du boîtier protègent mal la matière : l’air humide entre, et l’humidité se fixe sur les pastilles.",
+       "sources": [
+        [
+         "blom",
+         "p. 5"
+        ],
+        [
+         "insp",
+         "p. 13"
+        ]
+       ]
+      },
+      {
+       "texte": "Avec les années, les variations quotidiennes de température creusent des pores et des canaux. L’humidité entre et ressort ; les dégâts, eux, sont irréversibles.",
+       "sources": [
+        [
+         "blom",
+         "p. 8 et 9, § 19 à 24"
+        ]
+       ]
+      },
+      {
+       "texte": "Les générateurs du groupe qui s’abîme avec l’âge avaient tous réussi le contrôle d’étanchéité en usine, ce qui met en doute l’efficacité de ce contrôle, écrit l’expert.",
+       "sources": [
+        [
+         "blom",
+         "p. 5"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "04:49",
+     "titre": "Miami et Denver",
+     "items": [
+      {
+       "texte": "Le modèle estime le temps au bout duquel la matière est assez abîmée pour créer un risque de rupture : 8,3 ans à Miami, 19,1 ans à Denver.",
+       "sources": [
+        [
+         "blom",
+         "p. 10 et 11, § 28 et 29"
+        ]
+       ]
+      },
+      {
+       "texte": "Le calcul porte sur un seul générateur, le PSPI-L, monté côté passager. Il ne donne pas de date de panne et ne dit rien de la C3 de Reims.",
+       "sources": [
+        [
+         "blom",
+         "p. 11, § 30"
+        ],
+        [
+         "r14e073",
+         "p. 1"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:09",
+     "titre": "Cent millions de véhicules",
+     "items": [
+      {
+       "texte": "En mai 2016, la NHTSA étend les rappels à tous les générateurs Takata au nitrate d’ammonium stabilisé sans absorbeur d’humidité, soit 35 à 40 millions de générateurs de plus aux États-Unis.",
+       "sources": [
+        [
+         "nhtsaext"
+        ]
+       ]
+      },
+      {
+       "texte": "Dans le monde, l’autorité australienne de la consommation (ACCC) estime que les rappels Takata touchent environ 100 millions de véhicules.",
+       "sources": [
+        [
+         "accc"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:24",
+     "titre": "La fin de Takata",
+     "items": [
+      {
+       "texte": "Le 27 février 2017, Takata est condamnée à payer un milliard de dollars, dont 975 millions d’indemnisation et 25 millions d’amende.",
+       "sources": [
+        [
+         "justice"
+        ]
+       ]
+      },
+      {
+       "texte": "Fin juin 2017, elle dépose le bilan : la plus grosse faillite d’un industriel japonais depuis la guerre, d’après Tokyo Shoko Research.",
+       "sources": [
+        [
+         "tsr"
+        ]
+       ]
+      },
+      {
+       "texte": "En avril 2018, Key Safety Systems, filiale du groupe chinois Joyson, reprend l’essentiel des activités et prend le nom de Joyson Safety Systems. La fabrication des générateurs de remplacement reste à Takata, jusqu’à sa fermeture.",
+       "sources": [
+        [
+         "boston"
+        ],
+        [
+         "tsr"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "05:48",
+     "titre": "2014, l’année de la C3",
+     "items": [
+      {
+       "texte": "Selon Stellantis, interrogé par la mission d’inspection, Takata Europe a confirmé en 2014 qu’il n’y avait pas de problème dans ses usines européennes, où les conditions de fabrication étaient différentes.",
+       "sources": [
+        [
+         "insp",
+         "p. 87"
+        ]
+       ]
+      },
+      {
+       "texte": "La mission conclut, elle, que le défaut constaté aux États-Unis concernait aussi les airbags fabriqués en Allemagne.",
+       "sources": [
+        [
+         "insp",
+         "p. 25"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:00",
+     "titre": "L’avertissement allemand",
+     "items": [
+      {
+       "texte": "Le 29 décembre 2016, PSA écrit à l’autorité allemande (KBA) qu’elle ne connaît aucune rupture sur ses véhicules.",
+       "sources": [
+        [
+         "insp",
+         "p. 87"
+        ]
+       ]
+      },
+      {
+       "texte": "Le KBA l’informe du risque de projection de fragments de métal et juge le produit non sûr au regard de la loi allemande. Il n’impose pas de rappel, mais demande de contrôler au moins 100 véhicules par an.",
+       "sources": [
+        [
+         "insp",
+         "p. 87 et 88"
+        ]
+       ]
+      },
+      {
+       "texte": "Stellantis indique que 50 airbags venus de La Réunion ont été testés en 2017, sans rupture.",
+       "sources": [
+        [
+         "insp",
+         "p. 88"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:23",
+     "titre": "Une rupture en Guadeloupe",
+     "items": [
+      {
+       "texte": "Le 14 août 2019, PSA informe l’administration d’une rupture survenue en Guadeloupe en 2018. Le rapport donne deux mois différents, juin et septembre.",
+       "sources": [
+        [
+         "insp",
+         "p. 88 et 89"
+        ]
+       ]
+      },
+      {
+       "texte": "Le rappel est lancé le 16 septembre 2020. PSA explique ce délai par la production d’airbags de remplacement, qu’il fallait augmenter.",
+       "sources": [
+        [
+         "insp",
+         "p. 88"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:34",
+     "titre": "La consigne remonte vers Reims",
+     "items": [
+      {
+       "texte": "La première consigne de ne plus rouler vise l’outre-mer, en juin 2023, après un nouveau décès. Six mois plus tôt, Stellantis avait signalé aux gendarmes cinq accidents mortels outre-mer.",
+       "sources": [
+        [
+         "insp",
+         "p. 89"
+        ]
+       ]
+      },
+      {
+       "texte": "En mai 2024, elle s’étend au sud de la France.",
+       "sources": [
+        [
+         "stell2024"
+        ],
+        [
+         "insp",
+         "p. 97"
+        ]
+       ]
+      },
+      {
+       "texte": "En février 2025, elle gagne le nord pour les C3 et DS3 produites jusqu’en 2013. Celles de 2014 à 2019 y sont seulement rappelées.",
+       "sources": [
+        [
+         "minfev"
+        ],
+        [
+         "insp",
+         "p. 97"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "06:54",
+     "titre": "La réponse du directeur général",
+     "items": [
+      {
+       "texte": "Le 17 février 2025, Thierry Koskas, alors directeur général de Citroën, déclare au Parisien que plus de 1 000 airbags du nord de la France ont été analysés. Une dégradation accélérée, sur une DS3 immatriculée en 2013 dans la région de Nantes, a suffi pour demander l’arrêt des voitures de 2008 à 2013.",
+       "sources": [
+        [
+         "parisienfev"
+        ]
+       ]
+      },
+      {
+       "texte": "Sa réponse sur les voitures d’après 2013 vient du même entretien, près de quatre mois avant l’accident de Reims.",
+       "sources": [
+        [
+         "parisienfev"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:18",
+     "titre": "Deux C3, deux consignes",
+     "items": [
+      {
+       "texte": "La C3 de 2013 est un exemple pris pour comparer ; celle de 2014 renvoie à la voiture de Reims. En février 2025, les deux sont rappelées, mais seule la première doit s’arrêter.",
+       "sources": [
+        [
+         "minfev"
+        ]
+       ]
+      },
+      {
+       "texte": "Le véhicule de Reims « n’avait pas été identifié comme étant à risque immédiat par le constructeur », écrit le ministère en juillet 2025.",
+       "sources": [
+        [
+         "minjuil"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "07:38",
+     "titre": "Le recommandé",
+     "items": [
+      {
+       "texte": "Les propriétaires des modèles de 2014 à 2019 sont contactés à partir de mai 2025.",
+       "sources": [
+        [
+         "bfm17"
+        ],
+        [
+         "largus"
+        ]
+       ]
+      },
+      {
+       "texte": "Version du constructeur : un recommandé part le 20 mai et revient trois jours plus tard, à cause d’une adresse incorrecte dans le fichier des cartes grises. Citroën cherche alors l’adresse par le fichier des assurés, mais l’accident survient avant tout contact.",
+       "sources": [
+        [
+         "largus"
+        ],
+        [
+         "bfm18"
+        ]
+       ]
+      },
+      {
+       "texte": "Version du conjoint : le courrier n’est jamais arrivé, alors qu’elle recevait encore des SMS pour les journées portes ouvertes de Citroën.",
+       "sources": [
+        [
+         "f3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:07",
+     "titre": "Le trajet du 11 juin",
+     "items": [
+      {
+       "texte": "Son conjoint raconte qu’elle quitte son travail à 17 h, puis passe chercher leur fille à son cours de danse.",
+       "sources": [
+        [
+         "f3"
+        ]
+       ]
+      },
+      {
+       "texte": "Le procureur situe l’accident à 17 h 30 et décrit deux chocs : le poids lourd à l’arrière, puis le muret. Aucune des sources citées ici n’établit lequel a déclenché l’airbag, et la vidéo ne le dit pas.",
+       "sources": [
+        [
+         "figaro"
+        ],
+        [
+         "progres"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:21",
+     "titre": "Au moment du déclenchement",
+     "items": [
+      {
+       "texte": "Les gaz brûlants entrent dans les pores et les canaux. La pastille ne brûle plus couche par couche, mais dans toute sa masse.",
+       "sources": [
+        [
+         "blom",
+         "p. 8, § 19"
+        ],
+        [
+         "insp",
+         "p. 13"
+        ]
+       ]
+      },
+      {
+       "texte": "La taille des ouvertures, elle, ne change pas pendant le déploiement.",
+       "sources": [
+        [
+         "blom",
+         "p. 7"
+        ]
+       ]
+      },
+      {
+       "texte": "Aux essais, la pression dans le boîtier culmine normalement vers 40 mégapascals, soit 400 bars. Avec une matière abîmée, elle atteint 80 à 100 mégapascals, et l’acier cède.",
+       "sources": [
+        [
+         "blom",
+         "p. 8"
+        ]
+       ]
+      },
+      {
+       "texte": "Ces valeurs viennent d’essais en laboratoire. Les sources citées ici ne donnent aucune mesure pour la C3 de Reims.",
+       "sources": [
+        [
+         "blom",
+         "p. 7 et 8"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "08:58",
+     "titre": "À contresens",
+     "items": [
+      {
+       "texte": "La voiture s’immobilise à contresens. L’airbag, éjecté, est retrouvé sur la route.",
+       "sources": [
+        [
+         "figaro"
+        ],
+        [
+         "f3"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:04",
+     "titre": "Personne ne répond",
+     "items": [
+      {
+       "texte": "Ce passage suit le récit du conjoint : les appels sans réponse, le départ vers 18 h, l’accident signalé sur Waze, la voiture aperçue dans le talus depuis l’autre sens, le demi-tour.",
+       "sources": [
+        [
+         "f3"
+        ],
+        [
+         "finfo"
+        ]
+       ]
+      },
+      {
+       "texte": "Sur place, il apprend que leur fille est partie avec les pompiers et que sa compagne est dans l’ambulance du Samu. Le procureur parle d’une passagère « très légèrement blessée ».",
+       "sources": [
+        [
+         "f3"
+        ],
+        [
+         "figaro"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:34",
+     "titre": "Le numéro de série",
+     "items": [
+      {
+       "texte": "D’après le procureur, l’explosion de l’airbag a causé les blessures mortelles, et son numéro de série correspond à une série rappelée par le constructeur.",
+       "sources": [
+        [
+         "figaro"
+        ],
+        [
+         "progres"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:44",
+     "titre": "Six jours après l’accident",
+     "items": [
+      {
+       "texte": "Le 17 juin 2025, le ministre des Transports demande l’arrêt de toutes les C3 et DS3 visées par un rappel. Quelques heures plus tard, Citroën l’annonce pour toute l’Europe.",
+       "sources": [
+        [
+         "bfm17"
+        ],
+        [
+         "minjuin"
+        ]
+       ]
+      },
+      {
+       "texte": "Le 19 juin, Stellantis précise la mesure : elle vise les C3 de deuxième génération et les DS3 de première génération produites de 2009 à 2019. Il reste 82 000 voitures de 2014 à 2019 à réparer dans le nord de la France.",
+       "sources": [
+        [
+         "stelleu"
+        ],
+        [
+         "stellfr"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "09:57",
+     "titre": "Le bilan en France",
+     "items": [
+      {
+       "texte": "Bilan donné par le ministère des Transports, rapporté par la presse les 26 et 27 novembre 2026 : 51 accidents qui « peuvent être associés » à des ruptures d’airbags Takata, 23 morts, dont 20 en outre-mer.",
+       "sources": [
+        [
+         "parisiennov"
+        ],
+        [
+         "rci"
+        ]
+       ]
+      },
+      {
+       "texte": "À Paris, un juge d’instruction enquête depuis avril 2025. En juillet 2025, l’enquête est élargie à trois décès, dont celui de juin 2025 dans la Marne.",
+       "sources": [
+        [
+         "parisiennov"
+        ],
+        [
+         "rci"
+        ]
+       ]
+      },
+      {
+       "texte": "Stellantis dit coopérer à l’enquête et estime avoir respecté les lois et les règlements.",
+       "sources": [
+        [
+         "parisiennov"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:18",
+     "titre": "Cinq protections, cinq trous",
+     "items": [
+      {
+       "texte": "Ces cinq protections sont notre lecture de la chaîne des faits, d’après le modèle des plaques de James Reason. Chaque trou renvoie à un passage plus haut. Pour les essais : Takata reconnaît avoir remis de faux rapports aux constructeurs.",
+       "sources": [
+        [
+         "accord",
+         "annexe B, § 19 à 22, vues 48 à 50 du PDF"
+        ]
+       ]
+      },
+      {
+       "texte": "L’étanchéité : des boîtiers mal protégés de l’humidité.",
+       "sources": [
+        [
+         "blom",
+         "p. 8, § 19"
+        ]
+       ]
+      },
+      {
+       "texte": "La surveillance : un seul airbag dégradé trouvé dans le nord de la France, d’après Citroën.",
+       "sources": [
+        [
+         "parisienfev"
+        ]
+       ]
+      },
+      {
+       "texte": "La consigne d’arrêt : dans le nord, elle s’arrête aux modèles de 2013.",
+       "sources": [
+        [
+         "minfev"
+        ]
+       ]
+      },
+      {
+       "texte": "Le courrier : il revient à l’expéditeur, d’après Citroën. Rien ne permet de dire qu’il aurait suffi à éviter l’accident.",
+       "sources": [
+        [
+         "largus"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    },
+    {
+     "t": "10:56",
+     "titre": "Vérifier sa voiture",
+     "items": [
+      {
+       "texte": "Le ministère liste une trentaine de marques et renvoie au site de chaque constructeur. On y entre le numéro à 17 caractères inscrit à côté de la lettre E de la carte grise.",
+       "sources": [
+        [
+         "minpage"
+        ],
+        [
+         "minjuil"
+        ]
+       ]
+      },
+      {
+       "texte": "Même sans courrier, si le site du constructeur indique un rappel, il faut contacter un garage de la marque. Le remplacement est gratuit.",
+       "sources": [
+        [
+         "minpage"
+        ]
+       ]
+      },
+      {
+       "texte": "« Stop drive » veut dire : ne plus rouler, immédiatement. Le constructeur doit proposer la réparation à domicile ou le transport gratuit de la voiture.",
+       "sources": [
+        [
+         "minpage"
+        ]
+       ]
+      }
+     ],
+     "nuances": []
+    }
+   ]
+  }
+ ],
+ "rapports": [
+  {
+   "pays": "Inspection générale de l’environnement et du développement durable",
+   "date": "juillet 2025",
+   "nom": "« Mission relative aux véhicules équipés d’airbags de la marque Takata »",
+   "resume": "Le fonctionnement d’un airbag, le défaut, les rappels en France et les échanges avec chaque constructeur (Stellantis : pages 87 à 89).",
+   "liens": [
+    [
+     "PDF",
+     "insp"
+    ]
+   ]
+  },
+  {
+   "pays": "Justice américaine",
+   "date": "2017",
+   "nom": "Accord de plaider-coupable de Takata",
+   "resume": "Les faits reconnus par l’entreprise : les essais, les rapports faussés et le courriel « Please do XX » (annexe B).",
+   "liens": [
+    [
+     "PDF",
+     "accord"
+    ],
+    [
+     "Communiqué",
+     "justice"
+    ]
+   ]
+  },
+  {
+   "pays": "Harold R. Blomquist, pour la NHTSA",
+   "date": "mai 2016",
+   "nom": "Rapport d’expertise sur les ruptures de générateurs",
+   "resume": "L’humidité, les canaux, la pression aux essais et le modèle qui compare Miami et Denver.",
+   "liens": [
+    [
+     "PDF",
+     "blom"
+    ]
+   ]
+  },
+  {
+   "pays": "NHTSA",
+   "date": "octobre 2015",
+   "nom": "Chronologie des ruptures de générateurs Takata",
+   "resume": "Les premières ruptures, le rappel de 2008 et ses extensions.",
+   "liens": [
+    [
+     "PDF",
+     "chrono"
+    ]
+   ]
+  },
+  {
+   "pays": "Takata, cabinet Dechert",
+   "date": "juin 2016",
+   "nom": "Rapport de l’enquête interne",
+   "resume": "La formule « 2004 » et les raisons de son choix, vues par l’entreprise.",
+   "liens": [
+    [
+     "PDF",
+     "interne"
+    ]
+   ]
+  },
+  {
+   "pays": "Ministère des Transports",
+   "date": "octobre 2026",
+   "nom": "Vérifier sa voiture",
+   "resume": "Les marques concernées, le lien de chaque constructeur et la marche à suivre.",
+   "liens": [
+    [
+     "Page",
+     "minpage"
+    ]
+   ]
+  }
+ ],
+ "plus_loin": [],
+ "visuels": "Tout est reconstitué en 3D pour la vidéo ; il n’y a aucune image d’archive, et la miniature est elle aussi une image de synthèse. À Reims (0:01, 8:07 et 8:58), le lieu exact, l’écart entre les véhicules, les dégâts et la toile au sol relèvent de la mise en scène ; les personnes ne sont pas montrées. Décors inventés : la maison (0:14), l’atelier de tissage et le bureau de 1985 (1:35), l’usine de Takata et sa nouvelle enseigne (5:24). Documents recréés : la mise en page du courriel de 2005, dont seuls les mots cités sont authentiques (2:37) ; le recommandé et les SMS (7:38), d’après les dates du constructeur et le récit du conjoint ; l’écran du téléphone (9:04) ; la carte grise, un spécimen au numéro fictif, et le site de constructeur (10:56). Le parking de l’Oklahoma (3:08), les six voitures (3:53) et les voitures posées sur les cartes sont illustratifs, sans échelle. Les lanternes du bilan (9:57) sont une image symbolique. Le générateur est un modèle de principe, montré au ralenti : canaux agrandis, nombre de pastilles et forme des éclats simplifiés. L’ambulance est modelée d’après une photo de Kevin.B (Wikimedia Commons, CC BY-SA 3.0, creativecommons.org/licenses/by-sa/3.0), qui n’apparaît pas dans la vidéo. Cartes d’après Natural Earth ; relief d’après les Terrain Tiles de Mapzen (EU-DEM, Copernicus ; USGS ; NOAA ; Environment Agency ; données ouvertes autrichiennes), hauteurs agrandies ; mentions complètes : github.com/tilezen/joerd/blob/master/docs/attribution.md.",
+ "corrections": [],
+ "sources": {
+  "figaro": {
+   "nom": "Le Figaro avec AFP, « Accident mortel à Reims : l’autopsie confirme la responsabilité de l’airbag Takata », 17 juin 2025",
+   "domaine": "lefigaro.fr",
+   "url": "https://www.lefigaro.fr/faits-divers/accident-mortel-a-reims-l-autopsie-confirme-la-responsabilite-de-l-airbag-takata-20250617",
+   "langue": "FR"
+  },
+  "progres": {
+   "nom": "Le Progrès, « L’airbag Takata responsable de la mort d’une automobiliste à Reims », 17 juin 2025",
+   "domaine": "leprogres.fr",
+   "url": "https://www.leprogres.fr/faits-divers-justice/2025/06/17/l-airbag-takata-responsable-de-la-mort-d-une-automobiliste-a-reims",
+   "langue": "FR"
+  },
+  "f3": {
+   "nom": "France 3 Champagne-Ardenne, entretien avec le conjoint de la conductrice, 22 juillet 2025 (repris par le cabinet d’avocats de la famille)",
+   "domaine": "acg-avocat.com",
+   "url": "https://www.acg-avocat.com/presse/a-cause-un-airbag-defectueux-j-ai-perdu-ma-conjointe-et-la-mere-de-mes-enfants.html",
+   "langue": "FR"
+  },
+  "finfo": {
+   "nom": "Franceinfo, « Airbags Takata : la famille de la conductrice tuée à Reims témoigne », 22 juillet 2025 (repris par le cabinet d’avocats de la famille)",
+   "domaine": "acg-avocat.com",
+   "url": "https://www.acg-avocat.com/presse/airbags-takata-la-famille-de-la-conductrice-tuee-a-reims-temoigne.html",
+   "langue": "FR"
+  },
+  "minfev": {
+   "nom": "Ministère des Transports, point de situation sur les rappels et les « stop drive » en cours, 21 février 2025",
+   "domaine": "ecologie.gouv.fr",
+   "url": "https://www.ecologie.gouv.fr/presse/airbags-takata-point-situation-du-ministere-charge-transports-rappels-stop-drive-cours",
+   "langue": "FR"
+  },
+  "minjuin": {
+   "nom": "Ministère des Transports, « Airbags Takata défectueux : nouvelles mesures », 24 juin 2025",
+   "domaine": "ecologie.gouv.fr",
+   "url": "https://www.ecologie.gouv.fr/presse/airbags-takata-defectueux-nouvelles-mesures",
+   "langue": "FR"
+  },
+  "minjuil": {
+   "nom": "Ministère des Transports, renforcement des obligations des constructeurs, 29 juillet 2025",
+   "domaine": "ecologie.gouv.fr",
+   "url": "https://www.ecologie.gouv.fr/presse/airbags-takata-ministere-transports-renforce-obligations-securite-charge-constructeurs",
+   "langue": "FR"
+  },
+  "minpage": {
+   "nom": "Ministère des Transports, « Rappel airbag Takata : quelles marques sont concernées ? », mis à jour le 27 octobre 2026",
+   "domaine": "ecologie.gouv.fr",
+   "url": "https://www.ecologie.gouv.fr/rappel-airbag-takata",
+   "langue": "FR"
+  },
+  "insp": {
+   "nom": "IGEDD, « Mission relative aux véhicules équipés d’airbags de la marque Takata », rapport n° 016096-01, juillet 2025",
+   "domaine": "vie-publique.fr",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/299711.pdf",
+   "langue": "FR",
+   "pdf": true
+  },
+  "nhtsabag": {
+   "nom": "NHTSA, « Air Bags », le déploiement",
+   "domaine": "nhtsa.gov",
+   "url": "https://www.nhtsa.gov/vehicle-safety/air-bags",
+   "langue": "EN"
+  },
+  "nhtsaext": {
+   "nom": "NHTSA, l’extension des rappels Takata de mai 2016",
+   "domaine": "nhtsa.gov",
+   "url": "https://www.nhtsa.gov/takata-air-bags/takata-recall-expansion-what-consumers-need-know",
+   "langue": "EN"
+  },
+  "blom": {
+   "nom": "Harold R. Blomquist, rapport d’expertise pour la NHTSA, mai 2016",
+   "domaine": "nhtsa.gov",
+   "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/expert_report-hrblomquist.pdf",
+   "langue": "EN",
+   "pdf": true
+  },
+  "interne": {
+   "nom": "Takata, rapport de l’enquête interne (cabinet Dechert), juin 2016",
+   "domaine": "nhtsa.gov",
+   "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/takata_report_internal_investigation.pdf",
+   "langue": "EN",
+   "pdf": true
+  },
+  "chrono": {
+   "nom": "NHTSA, chronologie des ruptures de générateurs Takata, 22 octobre 2015",
+   "domaine": "nhtsa.gov",
+   "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/nhtsa_historical_timeline_takata_inflators.pdf",
+   "langue": "EN",
+   "pdf": true
+  },
+  "moniteur": {
+   "nom": "Contrôleur indépendant de Takata, « The State of the Takata Airbag Recalls », novembre 2017",
+   "domaine": "nhtsa.gov",
+   "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/the_state_of_the_takata_airbag_recalls-report_of_the_independent_monitor_112217_v3_tag.pdf",
+   "langue": "EN",
+   "pdf": true
+  },
+  "ouverture": {
+   "nom": "NHTSA, ouverture de l’enquête PE14-016, 11 juin 2014",
+   "domaine": "static.nhtsa.gov",
+   "url": "https://static.nhtsa.gov/odi/inv/2014/INOA-PE14016-9724.PDF",
+   "langue": "EN",
+   "pdf": true
+  },
+  "cloture": {
+   "nom": "NHTSA, clôture de l’enquête PE14-016, 2 mars 2015",
+   "domaine": "static.nhtsa.gov",
+   "url": "https://static.nhtsa.gov/odi/inv/2014/INCLA-PE14016-6853.PDF",
+   "langue": "EN",
+   "pdf": true
+  },
+  "r14e073": {
+   "nom": "NHTSA, fiche du rappel 14E-073, générateurs passager SPI, PSPI et PSPI-L, 10 novembre 2014",
+   "domaine": "static.nhtsa.gov",
+   "url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14E073-0222.pdf",
+   "langue": "EN",
+   "pdf": true
+  },
+  "accord": {
+   "nom": "États-Unis contre Takata Corporation, accord de plaider-coupable, affaire n° 16-20810",
+   "domaine": "justice.gov",
+   "url": "https://www.justice.gov/media/876541/dl?inline=",
+   "langue": "EN",
+   "pdf": true
+  },
+  "justice": {
+   "nom": "Ministère américain de la Justice, communiqué du 27 février 2017",
+   "domaine": "justice.gov",
+   "url": "https://www.justice.gov/archives/opa/pr/takata-corporation-pleads-guilty-sentenced-pay-1-billion-criminal-penalties-airbag-scheme",
+   "langue": "EN"
+  },
+  "reuters": {
+   "nom": "Reuters, « Takata’s deadly air bags », enquête de 2014 (dossier des SOPA Awards 2015)",
+   "domaine": "sopawards.com",
+   "url": "https://2015.sopawards.com/wp-content/uploads/2012/11/Takata-s-deadly-air-bags.pdf",
+   "langue": "EN",
+   "pdf": true
+  },
+  "tsr": {
+   "nom": "Tokyo Shoko Research, un an après la faillite de Takata",
+   "domaine": "tsr-net.co.jp",
+   "url": "https://www.tsr-net.co.jp/data/detail/1189150_1527.html",
+   "langue": "JA"
+  },
+  "boston": {
+   "nom": "Boston.com avec AP, la reprise de Takata par Key Safety Systems, 12 avril 2018",
+   "domaine": "boston.com",
+   "url": "https://www.boston.com/cars/car-news/2018/04/12/takata-acquired-by-key-safety-systems-president-resigns/",
+   "langue": "EN"
+  },
+  "accc": {
+   "nom": "ACCC (Australie), le rappel obligatoire des airbags Takata",
+   "domaine": "productsafety.gov.au",
+   "url": "https://www.productsafety.gov.au/business/understand-product-safety-rules/role-of-the-accc-and-government-in-recalls/compulsory-takata-airbag-recall/about-the-compulsory-takata-airbag-recall",
+   "langue": "EN"
+  },
+  "stell2024": {
+   "nom": "Citroën, « Information sur le rappel actuel des airbags Takata », 17 mai 2024",
+   "domaine": "media.stellantis.com",
+   "url": "https://www.media.stellantis.com/fr-fr/citroen/press/information-sur-le-rappel-actuel-des-airbags-takata",
+   "langue": "FR"
+  },
+  "stelleu": {
+   "nom": "Stellantis, l’extension de l’arrêt des C3 et DS3 en Europe, 19 juin 2025",
+   "domaine": "media.stellantis.com",
+   "url": "https://www.media.stellantis.com/em-en/corporate/press/stellantis-extends-stop-drive-action-in-europe-for-citroen-c3-and-ds3-vehicles-manufactured-between-2009-and-2019",
+   "langue": "EN"
+  },
+  "stellfr": {
+   "nom": "Stellantis, l’extension de l’arrêt dans la moitié nord de la France, 19 juin 2025",
+   "domaine": "media.stellantis.com",
+   "url": "https://www.media.stellantis.com/fr-fr/citroen/press/stellantis-etend-la-mesure-de-stop-drive-a-certaines-citroen-c3-et-ds3-produites-entre-2014-et-2019-et-commercialisees-dans-la-moitie-nord-de-la-france",
+   "langue": "FR"
+  },
+  "parisienfev": {
+   "nom": "Le Parisien, entretien avec Thierry Koskas, directeur général de Citroën, 17 février 2025",
+   "domaine": "leparisien.fr",
+   "url": "https://www.leparisien.fr/automobile/airbags-takata-defectueux-250-000-citroen-doivent-etre-mises-a-larret-des-maintenant-17-02-2025-TE4PFICVQBCIRLX5C535OYFYSU.php",
+   "langue": "FR"
+  },
+  "parisiennov": {
+   "nom": "Le Parisien avec AFP, « Airbags Takata : Stellantis et l’équipementier Joyson Safety Systems France perquisitionnés », 26 novembre 2026",
+   "domaine": "leparisien.fr",
+   "url": "https://www.leparisien.fr/automobile/airbags-takata-stellantis-et-lequipementier-joyson-safety-systems-france-perquisitionnes-26-11-2026-UVMYCHUMDBF6PKSVTJUUIGBSVA.php",
+   "langue": "FR"
+  },
+  "rci": {
+   "nom": "RCI, « Airbags Takata : Stellantis et Joyson perquisitionnés, 20 morts recensés en Outre-mer », 27 novembre 2026",
+   "domaine": "rci.fm",
+   "url": "https://rci.fm/deuxiles/infos/Justice/Airbags-Takata-Stellantis-et-Joyson-perquisitionnes-20-morts-recenses-en-Outre-mer",
+   "langue": "FR"
+  },
+  "bfm17": {
+   "nom": "BFM avec AFP, « Citroën demande l’immobilisation en Europe de toutes les C3 et DS3 concernées par un rappel », 17 juin 2025",
+   "domaine": "bfmtv.com",
+   "url": "https://www.bfmtv.com/auto/airbags-takata-le-ministre-des-transports-demande-l-immobilisation-de-toutes-les-citroen-c3-concernees-par-un-rappel_AD-202506170527.html",
+   "langue": "FR"
+  },
+  "bfm18": {
+   "nom": "BFM, « Pourquoi, malgré le rappel géant de Citroën, 30 % des voitures n’ont pas encore été réparées », 18 juin 2025",
+   "domaine": "bfmtv.com",
+   "url": "https://www.bfmtv.com/auto/airbags-takata-pourquoi-malgre-le-rappel-geant-de-citroen-30-des-voitures-n-ont-pas-encore-ete-reparees_AV-202506180443.html",
+   "langue": "FR"
+  },
+  "largus": {
+   "nom": "L’Argus, « Citroën impose un stop drive à 410 000 Citroën C3 et DS3 en Europe », juin 2025",
+   "domaine": "largus.fr",
+   "url": "https://www.largus.fr/actualite-automobile/airbags-takata-toutes-les-c3-et-ds3-visees-par-un-rappel-immobilisees-sur-demande-du-ministre-des-transports-30040862.html",
+   "langue": "FR"
+  }
+ }
+}
